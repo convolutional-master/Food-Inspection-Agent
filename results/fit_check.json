@@ -1,0 +1,231 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 4060 Ti",
+  "steps": [
+    {
+      "step": "start (Qwen unloaded)",
+      "used_mib": 1014,
+      "total_mib": 16380
+    },
+    {
+      "step": "Qwen3-VL loaded",
+      "used_mib": 9162,
+      "total_mib": 16380,
+      "qwen": {
+        "size_gb": 6.59,
+        "vram_gb": 6.59,
+        "on_gpu_share": 1.0
+      },
+      "answer": "2021.08.03",
+      "seconds": 5.0
+    },
+    {
+      "step": "LLaVA + adapter loaded next to Qwen",
+      "used_mib": 13531,
+      "total_mib": 16380,
+      "seconds": 28.0,
+      "torch_allocated_mib": 4034,
+      "torch_reserved_mib": 4244
+    },
+    {
+      "step": "LLaVA read 8 full images, one at a time",
+      "used_mib": 14041,
+      "total_mib": 16380,
+      "seconds_per_image": 1.38,
+      "torch_peak_mib": 4497,
+      "exact": 0.625
+    },
+    {
+      "step": "LLaVA read 8 crop images, one at a time",
+      "used_mib": 14041,
+      "total_mib": 16380,
+      "seconds_per_image": 1.21,
+      "torch_peak_mib": 4497,
+      "exact": 0.875
+    },
+    {
+      "step": "Qwen3-VL answers with LLaVA loaded",
+      "used_mib": 14041,
+      "total_mib": 16380,
+      "qwen": {
+        "size_gb": 6.59,
+        "vram_gb": 6.59,
+        "on_gpu_share": 1.0
+      },
+      "answer": "2021.08.03",
+      "seconds": 0.3
+    },
+    {
+      "step": "LLaVA read 8 full images in one batch (not used by the agent)",
+      "used_mib": 15943,
+      "total_mib": 16380,
+      "seconds_per_image": 3.62,
+      "torch_peak_mib": 7408
+    }
+  ],
+  "peak_used_mib": 14041,
+  "headroom_mib": 2339,
+  "fits_together": true,
+  "readings": [
+    {
+      "source": "test_00001.jpg",
+      "view": "full",
+      "answer": "2021.08.03",
+      "pred": "2021.08.03",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00002.jpg",
+      "view": "full",
+      "answer": "11/11/21",
+      "pred": "11/11/21",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00003.jpg",
+      "view": "full",
+      "answer": "2021.01.16",
+      "pred": "2021.01.16",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00004.jpg",
+      "view": "full",
+      "answer": "2021.02.04",
+      "pred": "2021.02.04",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00005.jpg",
+      "view": "full",
+      "answer": "2021.03.27",
+      "pred": "2021.02.27",
+      "exact": 0.0,
+      "digits": 0.0,
+      "cer": 0.1,
+      "same_date": 0.0
+    },
+    {
+      "source": "test_00006.jpg",
+      "view": "full",
+      "answer": "2021.06.09",
+      "pred": "2021.12.06",
+      "exact": 0.0,
+      "digits": 0.0,
+      "cer": 0.3,
+      "same_date": 0.0
+    },
+    {
+      "source": "test_00007.jpg",
+      "view": "full",
+      "answer": "2021.08.14",
+      "pred": "2021.08.14",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00008.jpg",
+      "view": "full",
+      "answer": "21.12.22",
+      "pred": "12.2021",
+      "exact": 0.0,
+      "digits": 0.0,
+      "cer": 0.625,
+      "same_date": 0.0
+    },
+    {
+      "source": "test_00001.jpg",
+      "view": "crop",
+      "answer": "2021.08.03",
+      "pred": "2021.08.03",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00002.jpg",
+      "view": "crop",
+      "answer": "11/11/21",
+      "pred": "11/11/21",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00003.jpg",
+      "view": "crop",
+      "answer": "2021.01.16",
+      "pred": "2021.01.16",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00004.jpg",
+      "view": "crop",
+      "answer": "2021.02.04",
+      "pred": "2021.02.04",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00005.jpg",
+      "view": "crop",
+      "answer": "2021.03.27",
+      "pred": "2021.03.27",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00006.jpg",
+      "view": "crop",
+      "answer": "2021.06.09",
+      "pred": "2021.06.09",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00007.jpg",
+      "view": "crop",
+      "answer": "2021.08.14",
+      "pred": "2021.08.14",
+      "exact": 1.0,
+      "digits": 1.0,
+      "cer": 0.0,
+      "same_date": 1.0
+    },
+    {
+      "source": "test_00008.jpg",
+      "view": "crop",
+      "answer": "21.12.22",
+      "pred": "2021.12.22",
+      "exact": 0.0,
+      "digits": 0.0,
+      "cer": 0.25,
+      "same_date": 0.0
+    }
+  ],
+  "batch_of_8_used_mib": 15943
+}

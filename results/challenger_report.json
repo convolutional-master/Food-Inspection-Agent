@@ -1,0 +1,84 @@
+{
+ "model": "InternVL3.5-4B",
+ "spoilage_dev": {
+  "n": 213,
+  "ways": {
+   "planner alone": {
+    "found": 0.8110236220472441,
+    "false_alarm": 0.011627906976744186,
+    "errors": 25
+   },
+   "challenger alone": {
+    "found": 0.6141732283464567,
+    "false_alarm": 0.046511627906976744,
+    "errors": 53
+   },
+   "either says yes": {
+    "found": 0.8110236220472441,
+    "false_alarm": 0.05813953488372093,
+    "errors": 29
+   },
+   "both say yes": {
+    "found": 0.6141732283464567,
+    "false_alarm": 0.0,
+    "errors": 49
+   }
+  }
+ },
+ "dates": {
+  "n": 50,
+  "challenger_alone": {
+   "n": 50,
+   "exact": 0.06,
+   "digits": 0.98,
+   "cer": 4.486492063492062,
+   "same_date": 0.98
+  },
+  "agent_same_date": 0.98,
+  "ways": {
+   "agent as built (2 of 3 sources)": {
+    "confirmed_share": 0.9,
+    "confirmed_and_wrong": 0,
+    "sent_to_a_person": 5
+   },
+   "challenger as a fourth source (2 of 4)": {
+    "confirmed_share": 0.96,
+    "confirmed_and_wrong": 0,
+    "sent_to_a_person": 2
+   },
+   "challenger must also agree (veto)": {
+    "confirmed_share": 0.88,
+    "confirmed_and_wrong": 0,
+    "sent_to_a_person": 6
+   }
+  }
+ },
+ "dates_fresh": {
+  "n": 100,
+  "challenger_alone": {
+   "n": 100,
+   "exact": 0.03,
+   "digits": 0.94,
+   "cer": 4.299055194805196,
+   "same_date": 0.94
+  },
+  "agent_same_date": 0.99,
+  "ways": {
+   "agent as built (2 of 3 sources)": {
+    "confirmed_share": 0.95,
+    "confirmed_and_wrong": 1,
+    "sent_to_a_person": 5
+   },
+   "challenger as a fourth source (2 of 4)": {
+    "confirmed_share": 0.99,
+    "confirmed_and_wrong": 1,
+    "sent_to_a_person": 1
+   },
+   "challenger must also agree (veto)": {
+    "confirmed_share": 0.91,
+    "confirmed_and_wrong": 1,
+    "sent_to_a_person": 9
+   }
+  }
+ }
+}

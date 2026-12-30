@@ -1,0 +1,346 @@
+{
+ "split": "dev",
+ "n": 213,
+ "outline_flag_at": 0.05,
+ "rule_used": "second_look",
+ "overall": {
+  "n_spoiled": 127,
+  "n_clean": 86,
+  "masks": {
+   "found": 0.7716535433070866,
+   "false_alarm": 0.3372093023255814,
+   "errors": 58
+  },
+  "second_look": {
+   "found": 0.8110236220472441,
+   "false_alarm": 0.011627906976744186,
+   "errors": 25
+  },
+  "either": {
+   "found": 0.8818897637795275,
+   "false_alarm": 0.3372093023255814,
+   "errors": 44
+  },
+  "both": {
+   "found": 0.7007874015748031,
+   "false_alarm": 0.011627906976744186,
+   "errors": 39
+  }
+ },
+ "kinds": {
+  "apple halves": {
+   "n_spoiled": 43,
+   "n_clean": 17,
+   "masks": {
+    "found": 0.9534883720930233,
+    "false_alarm": 0.0,
+    "errors": 2
+   },
+   "second_look": {
+    "found": 0.8604651162790697,
+    "false_alarm": 0.0,
+    "errors": 6
+   },
+   "either": {
+    "found": 0.9767441860465116,
+    "false_alarm": 0.0,
+    "errors": 1
+   },
+   "both": {
+    "found": 0.8372093023255814,
+    "false_alarm": 0.0,
+    "errors": 7
+   }
+  },
+  "lemons": {
+   "n_spoiled": 45,
+   "n_clean": 30,
+   "masks": {
+    "found": 0.6,
+    "false_alarm": 0.3333333333333333,
+    "errors": 28
+   },
+   "second_look": {
+    "found": 0.6888888888888889,
+    "false_alarm": 0.0,
+    "errors": 14
+   },
+   "either": {
+    "found": 0.7333333333333333,
+    "false_alarm": 0.3333333333333333,
+    "errors": 22
+   },
+   "both": {
+    "found": 0.5555555555555556,
+    "false_alarm": 0.0,
+    "errors": 20
+   }
+  },
+  "whole fruit": {
+   "n_spoiled": 39,
+   "n_clean": 39,
+   "masks": {
+    "found": 0.7692307692307693,
+    "false_alarm": 0.48717948717948717,
+    "errors": 28
+   },
+   "second_look": {
+    "found": 0.8974358974358975,
+    "false_alarm": 0.02564102564102564,
+    "errors": 5
+   },
+   "either": {
+    "found": 0.9487179487179487,
+    "false_alarm": 0.48717948717948717,
+    "errors": 21
+   },
+   "both": {
+    "found": 0.717948717948718,
+    "false_alarm": 0.02564102564102564,
+    "errors": 12
+   }
+  }
+ },
+ "groups": {
+  "apple halves, day-step 00": {
+   "n_spoiled": 0,
+   "n_clean": 12,
+   "masks": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   },
+   "second_look": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   },
+   "either": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   },
+   "both": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   }
+  },
+  "apple halves, day-step 05": {
+   "n_spoiled": 7,
+   "n_clean": 5,
+   "masks": {
+    "found": 0.8571428571428571,
+    "false_alarm": 0.0,
+    "errors": 1
+   },
+   "second_look": {
+    "found": 0.2857142857142857,
+    "false_alarm": 0.0,
+    "errors": 5
+   },
+   "either": {
+    "found": 0.8571428571428571,
+    "false_alarm": 0.0,
+    "errors": 1
+   },
+   "both": {
+    "found": 0.2857142857142857,
+    "false_alarm": 0.0,
+    "errors": 5
+   }
+  },
+  "apple halves, day-step 10": {
+   "n_spoiled": 12,
+   "n_clean": 0,
+   "masks": {
+    "found": 0.9166666666666666,
+    "false_alarm": null,
+    "errors": 1
+   },
+   "second_look": {
+    "found": 0.9166666666666666,
+    "false_alarm": null,
+    "errors": 1
+   },
+   "either": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "both": {
+    "found": 0.8333333333333334,
+    "false_alarm": null,
+    "errors": 2
+   }
+  },
+  "apple halves, day-step 15": {
+   "n_spoiled": 12,
+   "n_clean": 0,
+   "masks": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "second_look": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "either": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "both": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   }
+  },
+  "apple halves, day-step 19": {
+   "n_spoiled": 12,
+   "n_clean": 0,
+   "masks": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "second_look": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "either": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   },
+   "both": {
+    "found": 1.0,
+    "false_alarm": null,
+    "errors": 0
+   }
+  },
+  "lemon, clean": {
+   "n_spoiled": 0,
+   "n_clean": 30,
+   "masks": {
+    "found": null,
+    "false_alarm": 0.3333333333333333,
+    "errors": 10
+   },
+   "second_look": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   },
+   "either": {
+    "found": null,
+    "false_alarm": 0.3333333333333333,
+    "errors": 10
+   },
+   "both": {
+    "found": null,
+    "false_alarm": 0.0,
+    "errors": 0
+   }
+  },
+  "lemon, gangrene": {
+   "n_spoiled": 15,
+   "n_clean": 0,
+   "masks": {
+    "found": 0.26666666666666666,
+    "false_alarm": null,
+    "errors": 11
+   },
+   "second_look": {
+    "found": 0.2,
+    "false_alarm": null,
+    "errors": 12
+   },
+   "either": {
+    "found": 0.3333333333333333,
+    "false_alarm": null,
+    "errors": 10
+   },
+   "both": {
+    "found": 0.13333333333333333,
+    "false_alarm": null,
+    "errors": 13
+   }
+  },
+  "lemon, mould": {
+   "n_spoiled": 30,
+   "n_clean": 0,
+   "masks": {
+    "found": 0.7666666666666667,
+    "false_alarm": null,
+    "errors": 7
+   },
+   "second_look": {
+    "found": 0.9333333333333333,
+    "false_alarm": null,
+    "errors": 2
+   },
+   "either": {
+    "found": 0.9333333333333333,
+    "false_alarm": null,
+    "errors": 2
+   },
+   "both": {
+    "found": 0.7666666666666667,
+    "false_alarm": null,
+    "errors": 7
+   }
+  },
+  "whole fruit, fresh": {
+   "n_spoiled": 0,
+   "n_clean": 39,
+   "masks": {
+    "found": null,
+    "false_alarm": 0.48717948717948717,
+    "errors": 19
+   },
+   "second_look": {
+    "found": null,
+    "false_alarm": 0.02564102564102564,
+    "errors": 1
+   },
+   "either": {
+    "found": null,
+    "false_alarm": 0.48717948717948717,
+    "errors": 19
+   },
+   "both": {
+    "found": null,
+    "false_alarm": 0.02564102564102564,
+    "errors": 1
+   }
+  },
+  "whole fruit, rotten": {
+   "n_spoiled": 39,
+   "n_clean": 0,
+   "masks": {
+    "found": 0.7692307692307693,
+    "false_alarm": null,
+    "errors": 9
+   },
+   "second_look": {
+    "found": 0.8974358974358975,
+    "false_alarm": null,
+    "errors": 4
+   },
+   "either": {
+    "found": 0.9487179487179487,
+    "false_alarm": null,
+    "errors": 2
+   },
+   "both": {
+    "found": 0.717948717948718,
+    "false_alarm": null,
+    "errors": 11
+   }
+  }
+ }
+}

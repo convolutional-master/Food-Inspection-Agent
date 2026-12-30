@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Inspection Agent</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%232f6f44'/%3E%3Cpath d='M9 17l5 5 9-11' fill='none' stroke='%23fffdf7' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#inspect">
+      <svg class="mark" viewBox="0 0 44 44" aria-hidden="true">
+        <path d="M22 4c9 2 15 8 15 18 0 10-7 17-15 18C14 39 7 32 7 22 7 12 13 6 22 4z" fill="var(--green)"/>
+        <path d="M22 9v26M22 17c-4-1-7-3-9-6M22 24c4-1 7-3 9-6M22 30c-3-1-6-2-8-5" fill="none" stroke="var(--card)" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand-name">Food Inspection Agent</span>
+        <span class="brand-sub">Reads the printed date, marks visible spoilage, and says when a person should look.</span>
+      </span>
+    </a>
+    <div class="status" id="status" title="Model status"><span class="dot"></span><span id="status-text">Connecting</span></div>
+  </div>
+  <nav class="wrap tabs" aria-label="Sections">
+    <a href="#inspect" data-tab="inspect">Inspect</a>
+    <a href="#history" data-tab="history">History <span class="count" id="history-count"></span></a>
+    <a href="#results" data-tab="results">Measured results</a>
+    <a href="#failures" data-tab="failures">Failure cases</a>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ============================== Inspect ============================== -->
+  <section id="view-inspect" class="view">
+    <div class="inspect-grid">
+      <form class="card" id="form">
+        <h2>Photos</h2>
+        <div class="drops">
+          <label class="drop" id="drop-label">
+            <input type="file" name="label" accept="image/*" hidden>
+            <img alt="" hidden>
+            <span class="drop-empty">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="8" y="12" width="32" height="24" rx="3"/><path d="M14 20h12M14 26h20M14 31h8"/></svg>
+              <b>Label photo</b>
+              <span>The side with the printed date. Drop a photo here or click.</span>
+            </span>
+            <button type="button" class="clear" hidden aria-label="Remove label photo">Remove</button>
+          </label>
+          <label class="drop" id="drop-food">
+            <input type="file" name="food" accept="image/*" hidden>
+            <img alt="" hidden>
+            <span class="drop-empty">
+              <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 14c-7-4-14 1-14 9 0 8 6 15 14 15s14-7 14-15c0-8-7-13-14-9z"/><path d="M24 14c0-4 2-7 5-8"/></svg>
+              <b>Food photo <i>(optional)</i></b>
+              <span>The food itself, out of the pack, to check for mould or rot.</span>
+            </span>
+            <button type="button" class="clear" hidden aria-label="Remove food photo">Remove</button>
+          </label>
+        </div>
+        <div class="controls">
+          <label class="field">Compare the date with
+            <input type="date" name="compare_with" id="compare">
+          </label>
+          <label class="check"><input type="checkbox" id="spoilage" checked> Check for visible spoilage</label>
+          <button class="primary" id="go" type="submit" disabled>Inspect</button>
+        </div>
+        <p class="form-note" id="form-note"></p>
+
+        <div class="samples-head">
+          <h3>Or try a real photo</h3>
+          <span>From the test data. Each sets its own compare date.</span>
+        </div>
+        <div class="samples" id="samples"></div>
+      </form>
+
+      <div class="card result" id="result" aria-live="polite">
+        <div class="empty" id="result-empty">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="28" cy="28" r="17"/><path d="M41 41l14 14M21 28l5 5 9-10"/></svg>
+          <p>The verdict, the reasons and the marked-up photos appear here.</p>
+        </div>
+        <div id="progress" hidden>
+          <h2>Inspecting</h2>
+          <ol class="steps">
+            <li data-stage="date"><span class="bullet"></span>Reading the date</li>
+            <li data-stage="food"><span class="bullet"></span>Checking the food</li>
+            <li data-stage="report"><span class="bullet"></span>Writing the report</li>
+          </ol>
+          <p class="stage" id="stage-text"></p>
+        </div>
+        <div id="report" hidden></div>
+      </div>
+    </div>
+    <p class="limits" id="limits"></p>
+  </section>
+
+  <!-- ============================== History ============================== -->
+  <section id="view-history" class="view" hidden>
+    <div class="head-row">
+      <div><h2>History</h2><p class="lede">Every inspection is saved on this computer with its photos and full report.</p></div>
+      <div class="filters" id="history-filters"></div>
+    </div>
+    <div class="history" id="history"></div>
+    <div class="card" id="history-detail" hidden></div>
+  </section>
+
+  <!-- ============================== Results ============================== -->
+  <section id="view-results" class="view" hidden>
+    <h2>Measured results</h2>
+    <p class="lede">Measured on this machine. Each block says which photos it used.</p>
+    <div id="results"></div>
+  </section>
+
+  <!-- ============================== Failures ============================== -->
+  <section id="view-failures" class="view" hidden>
+    <h2>Failure cases</h2>
+    <p class="lede">Where it goes wrong, shown rather than hidden.</p>
+    <div id="failures"></div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden><img alt=""><button aria-label="Close">Close</button></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

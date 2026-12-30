@@ -1,0 +1,1212 @@
+{
+ "model": "InternVL3.5-4B",
+ "summary": {
+  "n": 100,
+  "exact": 0.03,
+  "digits": 0.94,
+  "cer": 4.299055194805196,
+  "same_date": 0.94
+ },
+ "rows": [
+  {
+   "source": "test_00004.jpg",
+   "answer": "2021.02.04",
+   "pred": "The expiry date printed on the product is 2021.02.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.81
+  },
+  {
+   "source": "test_00007.jpg",
+   "answer": "2021.08.14",
+   "pred": "The expiry date printed on the product is 2021.08.14.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00011.jpg",
+   "answer": "2022.04",
+   "pred": "The expiry date printed on this product is 2022 04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 6.285714285714286,
+    "same_date": 1.0
+   },
+   "seconds": 4.17
+  },
+  {
+   "source": "test_00014.jpg",
+   "answer": "2020.12.21",
+   "pred": "The expiry date printed on the product is 2020.12.24.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 4.3,
+    "same_date": 0.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00025.jpg",
+   "answer": "2023.03.15",
+   "pred": "The expiry date printed on the product is 2023.03.15.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00029.jpg",
+   "answer": "2021.03.28",
+   "pred": "The expiry date printed on the product is 2021.03.28.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00032.jpg",
+   "answer": "2021.02.06",
+   "pred": "The expiry date printed on the product is 2021.02.06.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00033.jpg",
+   "answer": "2021.08.16",
+   "pred": "The expiry date printed on this product is 2021.08.16.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00034.jpg",
+   "answer": "2021.04.18",
+   "pred": "The expiry date printed on this product is 2021.04.18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.46
+  },
+  {
+   "source": "test_00038.jpg",
+   "answer": "2021.01.27",
+   "pred": "The expiry date printed on this product is 2021.01.27.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00048.jpg",
+   "answer": "2021.10.06",
+   "pred": "The expiry date printed on this product is 14-9.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 4.7,
+    "same_date": 0.0
+   },
+   "seconds": 3.98
+  },
+  {
+   "source": "test_00061.jpg",
+   "answer": "2022.01.19",
+   "pred": "The expiry date printed on this product is 2022.01.19.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00069.jpg",
+   "answer": "19/12/2021",
+   "pred": "The expiry date printed on this product is 19/12/2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00094.jpg",
+   "answer": "2021.11.17",
+   "pred": "The expiry date printed on this product is 2021.11.17.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00106.jpg",
+   "answer": "2022/10/22",
+   "pred": "The expiry date printed on this product is 2022/10/22.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00112.jpg",
+   "answer": "17/11/23",
+   "pred": "The expiry date printed on this product is 17/11/23.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.375,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00114.jpg",
+   "answer": "2022.01.17",
+   "pred": "The expiry date printed on the product is 2022.01.17.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00120.jpg",
+   "answer": "2022.05.04",
+   "pred": "The expiry date printed on this product is 2022.05.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00130.jpg",
+   "answer": "2022.02.03",
+   "pred": "The expiry date printed on this product is 2022.02.03.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00133.jpg",
+   "answer": "2021.12.04",
+   "pred": "The expiry date printed on the product is 2021.12.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00142.jpg",
+   "answer": "2021.08.18",
+   "pred": "The expiry date printed on the product is 2021.08.18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00149.jpg",
+   "answer": "2021-08-18",
+   "pred": "The expiry date printed on this product is 2021-08-18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00180.jpg",
+   "answer": "07-12-21",
+   "pred": "The expiry date printed on the product is 07-12-21.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.25,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00185.jpg",
+   "answer": "2021/05/12",
+   "pred": "The expiry date printed on this product is 2021/05/12.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00187.jpg",
+   "answer": "20.11.2022",
+   "pred": "The expiry date printed on this product is 20.11.2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00190.jpg",
+   "answer": "01 09 2023",
+   "pred": "The expiry date printed on this product is 01 09 2023.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00203.jpg",
+   "answer": "06.05.2022",
+   "pred": "The expiry date printed on this product is 06.05.2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00207.jpg",
+   "answer": "18/04/2021",
+   "pred": "The expiry date printed on this product is 18/04/2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 2.19
+  },
+  {
+   "source": "test_00218.jpg",
+   "answer": "10.01.21",
+   "pred": "The expiry date printed on this product is 10.01.21.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.375,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00225.jpg",
+   "answer": "20/02/2022",
+   "pred": "The expiry date printed on this product is 20/02/2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 2.19
+  },
+  {
+   "source": "test_00229.jpg",
+   "answer": "29/05/2021",
+   "pred": "The expiry date printed on this product is 05/97.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 4.7,
+    "same_date": 0.0
+   },
+   "seconds": 4.05
+  },
+  {
+   "source": "test_00236.jpg",
+   "answer": "16.03.2021",
+   "pred": "The expiry date printed on this product is 16.03.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00239.jpg",
+   "answer": "22/03/2021",
+   "pred": "The expiry date printed on this product is 22/03/2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00242.jpg",
+   "answer": "2021-10-08",
+   "pred": "The expiry date printed on this product is 2021-10-03.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 4.4,
+    "same_date": 0.0
+   },
+   "seconds": 4.34
+  },
+  {
+   "source": "test_00247.jpg",
+   "answer": "18-04-2021",
+   "pred": "The expiry date printed on this product is 18-04-2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00249.jpg",
+   "answer": "2021/04/03",
+   "pred": "The expiry date printed on this product is 2021/04/03.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00252.jpg",
+   "answer": "2022/10/05",
+   "pred": "The expiry date printed on the product is 2022/10/05.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00253.jpg",
+   "answer": "18 07 2021",
+   "pred": "The expiry date printed on this product is 18 07 2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00254.jpg",
+   "answer": "2021.03.18",
+   "pred": "The expiry date printed on the product is 2021.03.18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00265.jpg",
+   "answer": "2021.06.28",
+   "pred": "The expiry date printed on this product is 2021.06.28.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00280.jpg",
+   "answer": "21.04.04",
+   "pred": "The expiry date printed on the product is 21.04.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.25,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00292.jpg",
+   "answer": "2021.07.05",
+   "pred": "The expiry date printed on the product is 2021.07.05.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00295.jpg",
+   "answer": "11.08.2021",
+   "pred": "The expiry date printed on this product is 11.08.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00310.jpg",
+   "answer": "2021.12.22",
+   "pred": "The expiry date printed on the product is 2021.12.22.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.34
+  },
+  {
+   "source": "test_00317.jpg",
+   "answer": "2021.07.15",
+   "pred": "The expiry date printed on the product is 2021.07.15.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00326.jpg",
+   "answer": "03/2023",
+   "pred": "The expiry date printed on this product is 08/2023.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 6.285714285714286,
+    "same_date": 0.0
+   },
+   "seconds": 4.17
+  },
+  {
+   "source": "test_00333.jpg",
+   "answer": "2020.11.18",
+   "pred": "The expiry date printed on this product is 2020.11.18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00338.jpg",
+   "answer": "12.09.2021",
+   "pred": "The expiry date printed on this product is 12.09.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00350.jpg",
+   "answer": "2021.03.24",
+   "pred": "The expiry date printed on this product is 2021.03.24.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00366.jpg",
+   "answer": "2022.11.04",
+   "pred": "The expiry date printed on the product is 2022.11.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00379.jpg",
+   "answer": "2021.07.07",
+   "pred": "The expiry date printed on this product is 2021.07.07.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00380.jpg",
+   "answer": "2022.11.14",
+   "pred": "The expiry date printed on the product is 2022.11.14.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00388.jpg",
+   "answer": "2021.05.01",
+   "pred": "The expiry date printed on the product is 2021.05.01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00403.jpg",
+   "answer": "2022.01.06",
+   "pred": "The expiry date printed on the product is 2022.01.05.",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 4.3,
+    "same_date": 0.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00407.jpg",
+   "answer": "18/11/2022",
+   "pred": "The expiry date printed on this product is 18/11/2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00412.jpg",
+   "answer": "2022.07.01",
+   "pred": "The expiry date printed on the product is 2022.07.01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00418.jpg",
+   "answer": "2021.03.23",
+   "pred": "The expiry date printed on the product is 2021.03.23.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 2.18
+  },
+  {
+   "source": "test_00420.jpg",
+   "answer": "2021.11.01",
+   "pred": "The expiry date printed on the product is 2021.11.01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00422.jpg",
+   "answer": "21.04.10",
+   "pred": "The expiry date printed on this product is 21.04.10.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.375,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00429.jpg",
+   "answer": "12.04.2021",
+   "pred": "The expiry date printed on this product is 12.04.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00433.jpg",
+   "answer": "2021.02.18",
+   "pred": "The expiry date printed on this product is 2021.02.18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00434.jpg",
+   "answer": "2021.03.01",
+   "pred": "The expiry date printed on this product is 2021.03.01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00444.jpg",
+   "answer": "2021.03.06",
+   "pred": "The expiry date printed on this product is 2021.03.06.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00446.jpg",
+   "answer": "2021.10.04",
+   "pred": "The expiry date printed on the product is 2021.10.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00457.jpg",
+   "answer": "17.09.2021",
+   "pred": "The expiry date printed on this product is 17.09.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00459.jpg",
+   "answer": "21.12.13",
+   "pred": "The expiry date printed on this product is 21.12.13.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.375,
+    "same_date": 1.0
+   },
+   "seconds": 4.22
+  },
+  {
+   "source": "test_00465.jpg",
+   "answer": "15-09-2021",
+   "pred": "The expiry date printed on this product is 15-09-2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 2.19
+  },
+  {
+   "source": "test_00469.jpg",
+   "answer": "2021.04.12",
+   "pred": "The expiry date printed on this product is 2021.04.12.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00476.jpg",
+   "answer": "2021.01.11",
+   "pred": "The expiry date printed on this product is 2021.01.11.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00481.jpg",
+   "answer": "02/02/21",
+   "pred": "02/02/21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "seconds": 3.62
+  },
+  {
+   "source": "test_00482.jpg",
+   "answer": "2021.09.25",
+   "pred": "The expiry date printed on this product is 2021.09.25.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00491.jpg",
+   "answer": "2022.03.30",
+   "pred": "The expiry date printed on this product is 2022.03.30.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 1.3
+  },
+  {
+   "source": "test_00495.jpg",
+   "answer": "2022.01.09",
+   "pred": "The expiry date printed on the product is 2022.01.09.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00507.jpg",
+   "answer": "2021.07.11",
+   "pred": "The expiry date printed on the product is 2021.07.11.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00518.jpg",
+   "answer": "2023/07/18",
+   "pred": "The expiry date printed on this product is 2023/07/18.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 1.29
+  },
+  {
+   "source": "test_00521.jpg",
+   "answer": "10.10.21",
+   "pred": "The expiry date printed on this product is 10.10.21.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.375,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00530.jpg",
+   "answer": "05/2022",
+   "pred": "The expiry date printed on the product is 05/2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 6.0,
+    "same_date": 1.0
+   },
+   "seconds": 4.17
+  },
+  {
+   "source": "test_00531.jpg",
+   "answer": "25.05.2021",
+   "pred": "The expiry date printed on this product is 25.05.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00539.jpg",
+   "answer": "2021.05.14",
+   "pred": "The expiry date printed on the product is 2021.05.14.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00541.jpg",
+   "answer": "JUN 28 2021",
+   "pred": "The expiry date printed on the product is \"JUN 28 2021\".",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.0,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00548.jpg",
+   "answer": "2021.12.13",
+   "pred": "The expiry date printed on this product is 2021.12.13.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 2.19
+  },
+  {
+   "source": "test_00552.jpg",
+   "answer": "21.09.2022",
+   "pred": "21.09.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "seconds": 1.69
+  },
+  {
+   "source": "test_00553.jpg",
+   "answer": "10/2021",
+   "pred": "The expiry date printed on the product is 10/2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 6.0,
+    "same_date": 1.0
+   },
+   "seconds": 4.17
+  },
+  {
+   "source": "test_00555.jpg",
+   "answer": "2023/06/26",
+   "pred": "The expiry date printed on this product is 2023/06/26.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00558.jpg",
+   "answer": "2022/12/02",
+   "pred": "The expiry date printed on this product is 2022/12/02.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00560.jpg",
+   "answer": "AUG 11 2021",
+   "pred": "The expiry date printed on this product is AUG 11 2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 3.909090909090909,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00561.jpg",
+   "answer": "2022/08/25",
+   "pred": "The expiry date printed on the product is 2022/08/25.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00569.jpg",
+   "answer": "28.02.2022",
+   "pred": "The expiry date printed on this product is 28.02.2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00577.jpg",
+   "answer": "21.04.04",
+   "pred": "The expiry date printed on the product is 21.04.04.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 5.25,
+    "same_date": 1.0
+   },
+   "seconds": 4.23
+  },
+  {
+   "source": "test_00584.jpg",
+   "answer": "02/06/2022",
+   "pred": "02/06/2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "seconds": 3.74
+  },
+  {
+   "source": "test_00599.jpg",
+   "answer": "10 02 2022",
+   "pred": "The expiry date printed on the product is 10 02 2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00602.jpg",
+   "answer": "2021.05.27",
+   "pred": "The expiry date printed on the product is 2021.05.27.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00611.jpg",
+   "answer": "07.07.2021",
+   "pred": "The expiry date printed on this product is 07.07.2021.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00614.jpg",
+   "answer": "2021/08/20",
+   "pred": "The expiry date printed on this product is 2021/08/20.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00621.jpg",
+   "answer": "2022.12.21",
+   "pred": "The expiry date printed on the product is 2022.12.21.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00630.jpg",
+   "answer": "05.05.2022",
+   "pred": "The expiry date printed on the product is 05.05.2022.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00635.jpg",
+   "answer": "2023/06/11",
+   "pred": "The expiry date printed on this product is 2023/06/11.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00642.jpg",
+   "answer": "2020-09-01",
+   "pred": "The expiry date printed on this product is 2020-09-01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.3,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  },
+  {
+   "source": "test_00652.jpg",
+   "answer": "2021.09.01",
+   "pred": "The expiry date printed on the product is 2021.09.01.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.35
+  },
+  {
+   "source": "test_00660.jpg",
+   "answer": "2021/07/02",
+   "pred": "The expiry date printed on the product is 2021/07/02.",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 4.2,
+    "same_date": 1.0
+   },
+   "seconds": 4.36
+  }
+ ]
+}

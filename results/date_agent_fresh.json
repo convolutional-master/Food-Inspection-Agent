@@ -1,0 +1,4708 @@
+{
+ "n": 100,
+ "max_steps": 8,
+ "reference_date": "2026-12-30",
+ "summary": {
+  "n": 100,
+  "exact": 0.98,
+  "digits": 0.99,
+  "cer": 0.005,
+  "same_date": 0.99,
+  "sec_per_photo": 15.369188000000003,
+  "mean_steps": 3.5,
+  "ended": {
+   "answer": 98,
+   "step_limit": 2
+  },
+  "date_box_on_label": 0.92,
+  "confident_share": 0.95,
+  "exact_when_confident": 0.9789473684210527,
+  "same_date_when_confident": 0.9894736842105263,
+  "tool_calls": {
+   "first_look": 100,
+   "find_text": 110,
+   "answer": 98,
+   "read_date": 77,
+   "zoom": 56,
+   "enhance": 9,
+   "(code check)": 7,
+   "(trim answer)": 6
+  }
+ },
+ "baselines": {
+  "qwen_first_look": {
+   "n": 100,
+   "exact": 0.88,
+   "digits": 0.98,
+   "cer": 0.04450000000000001,
+   "same_date": 0.99
+  }
+ },
+ "rows": [
+  {
+   "source": "test_00004.jpg",
+   "answer": "2021.02.04",
+   "pred": "2021.02.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.02.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    443,
+    587,
+    720,
+    652
+   ],
+   "box_on_label": true,
+   "seconds": 7.9382,
+   "planner_tokens": 5323
+  },
+  {
+   "source": "test_00007.jpg",
+   "answer": "2021.08.14",
+   "pred": "2021.08.14",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.08.14",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    414,
+    397,
+    557,
+    462
+   ],
+   "box_on_label": true,
+   "seconds": 8.1516,
+   "planner_tokens": 5288
+  },
+  {
+   "source": "test_00011.jpg",
+   "answer": "2022.04",
+   "pred": "2022.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    369,
+    743,
+    616,
+    802
+   ],
+   "box_on_label": true,
+   "seconds": 16.7691,
+   "planner_tokens": 6013
+  },
+  {
+   "source": "test_00014.jpg",
+   "answer": "2020.12.21",
+   "pred": "2020.12.21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2020.12.21",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 7,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer",
+    "(code check)"
+   ],
+   "readings": [
+    "2020.12.28",
+    "2020.12.28",
+    "2020.12.28"
+   ],
+   "ocr_dates": [
+    "2020.12.21"
+   ],
+   "date_box": [
+    258,
+    341,
+    459,
+    389
+   ],
+   "box_on_label": true,
+   "seconds": 19.8662,
+   "planner_tokens": 22504
+  },
+  {
+   "source": "test_00025.jpg",
+   "answer": "2023.03.15",
+   "pred": "2023.03.15",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2023.03.15",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    350,
+    605,
+    543,
+    642
+   ],
+   "box_on_label": true,
+   "seconds": 8.204699999999999,
+   "planner_tokens": 5509
+  },
+  {
+   "source": "test_00029.jpg",
+   "answer": "2021.03.28",
+   "pred": "2021.03.28",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.28",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2022.03.28",
+    "2021.03.28"
+   ],
+   "ocr_dates": [
+    "202109.287AA",
+    "202105.28TAA"
+   ],
+   "date_box": [
+    340,
+    318,
+    620,
+    395
+   ],
+   "box_on_label": true,
+   "seconds": 17.671,
+   "planner_tokens": 23342
+  },
+  {
+   "source": "test_00032.jpg",
+   "answer": "2021.02.06",
+   "pred": "2021.02.06",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.02.06",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    273,
+    715,
+    528,
+    776
+   ],
+   "box_on_label": true,
+   "seconds": 8.434899999999999,
+   "planner_tokens": 5398
+  },
+  {
+   "source": "test_00033.jpg",
+   "answer": "2021.08.16",
+   "pred": "2021.08.16",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.08.16",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    171,
+    717,
+    549,
+    783
+   ],
+   "box_on_label": false,
+   "seconds": 17.2314,
+   "planner_tokens": 6104
+  },
+  {
+   "source": "test_00034.jpg",
+   "answer": "2021.04.18",
+   "pred": "2021.04.18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.04.18 까지 14:39",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 0.9,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    346,
+    751,
+    498,
+    788
+   ],
+   "box_on_label": true,
+   "seconds": 7.442500000000001,
+   "planner_tokens": 5121
+  },
+  {
+   "source": "test_00038.jpg",
+   "answer": "2021.01.27",
+   "pred": "2021.01.27",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.01.27까지",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    352,
+    414,
+    681,
+    499
+   ],
+   "box_on_label": true,
+   "seconds": 10.815,
+   "planner_tokens": 5726
+  },
+  {
+   "source": "test_00048.jpg",
+   "answer": "2021.10.06",
+   "pred": "2021.10.06",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.10.06",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    314,
+    1050,
+    579,
+    1101
+   ],
+   "box_on_label": true,
+   "seconds": 14.5572,
+   "planner_tokens": 6042
+  },
+  {
+   "source": "test_00061.jpg",
+   "answer": "2022.01.19",
+   "pred": "2022.01.19",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.01.19",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    351,
+    1118,
+    578,
+    1167
+   ],
+   "box_on_label": true,
+   "seconds": 12.4931,
+   "planner_tokens": 6203
+  },
+  {
+   "source": "test_00069.jpg",
+   "answer": "19/12/2021",
+   "pred": "19/12/2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "19/12/2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    553,
+    1005,
+    927,
+    1060
+   ],
+   "box_on_label": false,
+   "seconds": 15.081500000000002,
+   "planner_tokens": 6329
+  },
+  {
+   "source": "test_00094.jpg",
+   "answer": "2021.11.17",
+   "pred": "2021.11.17",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.11.17",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 6,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.12.17",
+    "2021.11.17"
+   ],
+   "ocr_dates": [
+    "2021.1117"
+   ],
+   "date_box": [
+    228,
+    632,
+    427,
+    685
+   ],
+   "box_on_label": true,
+   "seconds": 17.8505,
+   "planner_tokens": 18704
+  },
+  {
+   "source": "test_00106.jpg",
+   "answer": "2022/10/22",
+   "pred": "2022/10/22",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022/10/22",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 7,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2022/08/28",
+    "2022/11/22",
+    "2022/11/22"
+   ],
+   "ocr_dates": [
+    "2022/10/22"
+   ],
+   "date_box": [
+    372,
+    874,
+    518,
+    924
+   ],
+   "box_on_label": true,
+   "seconds": 23.989800000000002,
+   "planner_tokens": 25797
+  },
+  {
+   "source": "test_00112.jpg",
+   "answer": "17/11/23",
+   "pred": "17/11/23",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "step_limit",
+   "first_look": "17/11/23",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "enhance",
+    "read_date",
+    "(code check)"
+   ],
+   "readings": [
+    "17/12/22",
+    "02.2032",
+    "17/12/22"
+   ],
+   "ocr_dates": [
+    "17/11/23"
+   ],
+   "date_box": [
+    493,
+    850,
+    640,
+    897
+   ],
+   "box_on_label": true,
+   "seconds": 38.1152,
+   "planner_tokens": 30073
+  },
+  {
+   "source": "test_00114.jpg",
+   "answer": "2022.01.17",
+   "pred": "2022.01.17",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.01.17",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2022.01.17"
+   ],
+   "ocr_dates": [
+    "2022.01.17AH"
+   ],
+   "date_box": [
+    513,
+    850,
+    914,
+    929
+   ],
+   "box_on_label": true,
+   "seconds": 17.405,
+   "planner_tokens": 12266
+  },
+  {
+   "source": "test_00120.jpg",
+   "answer": "2022.05.04",
+   "pred": "2022.05.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.05.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2022.05.04",
+    "2022.05.04"
+   ],
+   "ocr_dates": [
+    "2022.05.04"
+   ],
+   "date_box": [
+    346,
+    433,
+    722,
+    501
+   ],
+   "box_on_label": true,
+   "seconds": 23.0434,
+   "planner_tokens": 18149
+  },
+  {
+   "source": "test_00130.jpg",
+   "answer": "2022.02.03",
+   "pred": "2022.02.03",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.02.03",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    511,
+    899,
+    709,
+    947
+   ],
+   "box_on_label": true,
+   "seconds": 15.9971,
+   "planner_tokens": 6397
+  },
+  {
+   "source": "test_00133.jpg",
+   "answer": "2021.12.04",
+   "pred": "2021.12.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.12.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    420,
+    997,
+    617,
+    1042
+   ],
+   "box_on_label": true,
+   "seconds": 9.5694,
+   "planner_tokens": 5636
+  },
+  {
+   "source": "test_00142.jpg",
+   "answer": "2021.08.18",
+   "pred": "2021.08.18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.08.18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    470,
+    925,
+    690,
+    971
+   ],
+   "box_on_label": true,
+   "seconds": 8.137,
+   "planner_tokens": 5300
+  },
+  {
+   "source": "test_00149.jpg",
+   "answer": "2021-08-18",
+   "pred": "2021-08-18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021-08-18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    366,
+    1074,
+    569,
+    1121
+   ],
+   "box_on_label": true,
+   "seconds": 16.2228,
+   "planner_tokens": 6348
+  },
+  {
+   "source": "test_00180.jpg",
+   "answer": "07-12-21",
+   "pred": "07-12-21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "07-12-21",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "07-12-21"
+   ],
+   "ocr_dates": [
+    "07-12-2117:51"
+   ],
+   "date_box": [
+    519,
+    694,
+    815,
+    753
+   ],
+   "box_on_label": true,
+   "seconds": 23.058,
+   "planner_tokens": 12322
+  },
+  {
+   "source": "test_00185.jpg",
+   "answer": "2021/05/12",
+   "pred": "2021/05/12",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021/05/12",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    626,
+    999,
+    838,
+    1045
+   ],
+   "box_on_label": true,
+   "seconds": 17.2527,
+   "planner_tokens": 6268
+  },
+  {
+   "source": "test_00187.jpg",
+   "answer": "20.11.2022",
+   "pred": "20.11.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "20.11.2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "20.11.2022"
+   ],
+   "ocr_dates": [
+    "EP12.1.2024"
+   ],
+   "date_box": [
+    282,
+    761,
+    537,
+    843
+   ],
+   "box_on_label": true,
+   "seconds": 17.2997,
+   "planner_tokens": 12869
+  },
+  {
+   "source": "test_00190.jpg",
+   "answer": "01 09 2023",
+   "pred": "01 09 2023",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "01 09 2023",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    591,
+    321,
+    758,
+    359
+   ],
+   "box_on_label": true,
+   "seconds": 14.2731,
+   "planner_tokens": 6082
+  },
+  {
+   "source": "test_00203.jpg",
+   "answer": "06.05.2022",
+   "pred": "06.05.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "step_limit",
+   "first_look": "06.05.2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": false,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "zoom",
+    "find_text",
+    "read_date",
+    "(code check)"
+   ],
+   "readings": [
+    "08.05.22",
+    "08.05.22",
+    "08.05.22"
+   ],
+   "ocr_dates": [
+    "EXP 06.052022T030"
+   ],
+   "date_box": [
+    345,
+    628,
+    718,
+    683
+   ],
+   "box_on_label": true,
+   "seconds": 17.1812,
+   "planner_tokens": 22955
+  },
+  {
+   "source": "test_00207.jpg",
+   "answer": "18/04/2021",
+   "pred": "18/04/2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "18/04/2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 7,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "19/04/2021",
+    "16/04/2021",
+    "18/04/2021"
+   ],
+   "ocr_dates": [
+    "18/04/2021"
+   ],
+   "date_box": [
+    634,
+    329,
+    910,
+    370
+   ],
+   "box_on_label": true,
+   "seconds": 23.921799999999998,
+   "planner_tokens": 25294
+  },
+  {
+   "source": "test_00218.jpg",
+   "answer": "10.01.21",
+   "pred": "10.01.21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "10.01.21",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "10.01.21",
+    "10.01.21"
+   ],
+   "ocr_dates": [
+    "10.01.21"
+   ],
+   "date_box": [
+    460,
+    490,
+    591,
+    544
+   ],
+   "box_on_label": true,
+   "seconds": 21.344299999999997,
+   "planner_tokens": 17561
+  },
+  {
+   "source": "test_00225.jpg",
+   "answer": "20/02/2022",
+   "pred": "20/02/2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "20/02/2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "20/02/2022"
+   ],
+   "ocr_dates": [
+    "EXP:20/02/2022120159"
+   ],
+   "date_box": [
+    656,
+    462,
+    1059,
+    506
+   ],
+   "box_on_label": true,
+   "seconds": 10.7466,
+   "planner_tokens": 10870
+  },
+  {
+   "source": "test_00229.jpg",
+   "answer": "29/05/2021",
+   "pred": "29/05/2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "29/05/2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "29/05/2021"
+   ],
+   "ocr_dates": [
+    "29/05/2021"
+   ],
+   "date_box": [
+    833,
+    1499,
+    1045,
+    1557
+   ],
+   "box_on_label": true,
+   "seconds": 21.5454,
+   "planner_tokens": 14213
+  },
+  {
+   "source": "test_00236.jpg",
+   "answer": "16.03.2021",
+   "pred": "16.03.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "16.03.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    399,
+    648,
+    576,
+    676
+   ],
+   "box_on_label": true,
+   "seconds": 8.0776,
+   "planner_tokens": 5207
+  },
+  {
+   "source": "test_00239.jpg",
+   "answer": "22/03/2021",
+   "pred": "22/03/2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "22/03/2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    414,
+    614,
+    622,
+    652
+   ],
+   "box_on_label": true,
+   "seconds": 8.3233,
+   "planner_tokens": 5600
+  },
+  {
+   "source": "test_00242.jpg",
+   "answer": "2021-10-08",
+   "pred": "2021-10-03",
+   "score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 0.1,
+    "same_date": 0.0
+   },
+   "ended": "answer",
+   "first_look": "2021-10-03",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 0.0,
+    "cer": 0.1,
+    "same_date": 0.0
+   },
+   "n_steps": 7,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "read_date",
+    "answer",
+    "(code check)"
+   ],
+   "readings": [
+    "2021-10-03",
+    "2024 05 02",
+    "2024 05 02"
+   ],
+   "ocr_dates": [
+    "BEST BY 2021-10-08"
+   ],
+   "date_box": [
+    256,
+    337,
+    463,
+    377
+   ],
+   "box_on_label": true,
+   "seconds": 22.301099999999998,
+   "planner_tokens": 23834
+  },
+  {
+   "source": "test_00247.jpg",
+   "answer": "18-04-2021",
+   "pred": "18-04-2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "18-04-2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    106,
+    554,
+    210,
+    581
+   ],
+   "box_on_label": true,
+   "seconds": 15.4301,
+   "planner_tokens": 6152
+  },
+  {
+   "source": "test_00249.jpg",
+   "answer": "2021/04/03",
+   "pred": "2021/04/03",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021/04/03",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.05.14",
+    "2021/04/03"
+   ],
+   "ocr_dates": [
+    "Best Before: 2021/04/03"
+   ],
+   "date_box": [
+    480,
+    1307,
+    819,
+    1356
+   ],
+   "box_on_label": false,
+   "seconds": 25.8557,
+   "planner_tokens": 18170
+  },
+  {
+   "source": "test_00252.jpg",
+   "answer": "2022/10/05",
+   "pred": "2022/10/05",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022/10/05",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    280,
+    866,
+    426,
+    899
+   ],
+   "box_on_label": true,
+   "seconds": 7.3188,
+   "planner_tokens": 5448
+  },
+  {
+   "source": "test_00253.jpg",
+   "answer": "18 07 2021",
+   "pred": "18 07 2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "18 07 2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    490,
+    425,
+    632,
+    462
+   ],
+   "box_on_label": true,
+   "seconds": 16.7883,
+   "planner_tokens": 6040
+  },
+  {
+   "source": "test_00254.jpg",
+   "answer": "2021.03.18",
+   "pred": "2021.03.18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    257,
+    362,
+    460,
+    399
+   ],
+   "box_on_label": true,
+   "seconds": 8.6312,
+   "planner_tokens": 5155
+  },
+  {
+   "source": "test_00265.jpg",
+   "answer": "2021.06.28",
+   "pred": "2021.06.28",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.06.28",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.01.28",
+    "2021.01.29",
+    "2021.01.29"
+   ],
+   "ocr_dates": [
+    "2021.01.29"
+   ],
+   "date_box": [
+    170,
+    720,
+    331,
+    759
+   ],
+   "box_on_label": true,
+   "seconds": 30.1779,
+   "planner_tokens": 30040
+  },
+  {
+   "source": "test_00280.jpg",
+   "answer": "21.04.04",
+   "pred": "21.04.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.04.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    231,
+    626,
+    666,
+    802
+   ],
+   "box_on_label": true,
+   "seconds": 8.8178,
+   "planner_tokens": 5276
+  },
+  {
+   "source": "test_00292.jpg",
+   "answer": "2021.07.05",
+   "pred": "2021.07.05",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.07.05",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    294,
+    700,
+    429,
+    739
+   ],
+   "box_on_label": true,
+   "seconds": 9.7012,
+   "planner_tokens": 5258
+  },
+  {
+   "source": "test_00295.jpg",
+   "answer": "11.08.2021",
+   "pred": "11.08.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "11.08.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "11/08/2021",
+    "11.08.2021"
+   ],
+   "ocr_dates": [
+    "EXP: 11.08.2021"
+   ],
+   "date_box": [
+    126,
+    607,
+    343,
+    643
+   ],
+   "box_on_label": true,
+   "seconds": 21.9805,
+   "planner_tokens": 17683
+  },
+  {
+   "source": "test_00310.jpg",
+   "answer": "2021.12.22",
+   "pred": "2021.12.22",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.12.22",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    357,
+    639,
+    577,
+    680
+   ],
+   "box_on_label": true,
+   "seconds": 8.4967,
+   "planner_tokens": 5075
+  },
+  {
+   "source": "test_00317.jpg",
+   "answer": "2021.07.15",
+   "pred": "2021.07.15",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.07.15",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    284,
+    432,
+    463,
+    478
+   ],
+   "box_on_label": true,
+   "seconds": 10.3167,
+   "planner_tokens": 5674
+  },
+  {
+   "source": "test_00326.jpg",
+   "answer": "03/2023",
+   "pred": "03/2023",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "03/2023",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": false,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer",
+    "(code check)"
+   ],
+   "readings": [
+    "2023.08.01",
+    "2023.08.01"
+   ],
+   "ocr_dates": [
+    "STB 0BX202308511:01",
+    "STL082023085 11:01"
+   ],
+   "date_box": [
+    470,
+    1014,
+    1314,
+    1144
+   ],
+   "box_on_label": true,
+   "seconds": 20.865499999999997,
+   "planner_tokens": 24660
+  },
+  {
+   "source": "test_00333.jpg",
+   "answer": "2020.11.18",
+   "pred": "2020.11.18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2020.11.18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2020.11.18",
+    "2020.11.18"
+   ],
+   "ocr_dates": [
+    "2020.11.18"
+   ],
+   "date_box": [
+    331,
+    678,
+    528,
+    731
+   ],
+   "box_on_label": true,
+   "seconds": 19.668,
+   "planner_tokens": 16780
+  },
+  {
+   "source": "test_00338.jpg",
+   "answer": "12.09.2021",
+   "pred": "12.09.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "12.09.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    330,
+    791,
+    577,
+    840
+   ],
+   "box_on_label": true,
+   "seconds": 8.0456,
+   "planner_tokens": 5787
+  },
+  {
+   "source": "test_00350.jpg",
+   "answer": "2021.03.24",
+   "pred": "2021.03.24",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.24",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.02.24",
+    "2021.03.24"
+   ],
+   "ocr_dates": [
+    "2021.03.24"
+   ],
+   "date_box": [
+    277,
+    320,
+    461,
+    360
+   ],
+   "box_on_label": true,
+   "seconds": 14.521999999999998,
+   "planner_tokens": 14162
+  },
+  {
+   "source": "test_00366.jpg",
+   "answer": "2022.11.04",
+   "pred": "2022.11.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022. 11. 04",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    217,
+    1753,
+    416,
+    1809
+   ],
+   "box_on_label": true,
+   "seconds": 16.435200000000002,
+   "planner_tokens": 5679
+  },
+  {
+   "source": "test_00379.jpg",
+   "answer": "2021.07.07",
+   "pred": "2021.07.07",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.07.07",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    187,
+    330,
+    355,
+    384
+   ],
+   "box_on_label": true,
+   "seconds": 10.7193,
+   "planner_tokens": 5600
+  },
+  {
+   "source": "test_00380.jpg",
+   "answer": "2022.11.14",
+   "pred": "2022.11.14",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.11.14",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    632,
+    1284,
+    929,
+    1372
+   ],
+   "box_on_label": true,
+   "seconds": 12.6824,
+   "planner_tokens": 5793
+  },
+  {
+   "source": "test_00388.jpg",
+   "answer": "2021.05.01",
+   "pred": "2021.05.01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.05.01",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    250,
+    716,
+    440,
+    774
+   ],
+   "box_on_label": true,
+   "seconds": 11.1832,
+   "planner_tokens": 5599
+  },
+  {
+   "source": "test_00403.jpg",
+   "answer": "2022.01.06",
+   "pred": "2022.01.06",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.01.06",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2022.08.15",
+    "2022.01.06"
+   ],
+   "ocr_dates": [
+    "2022.01.06"
+   ],
+   "date_box": [
+    378,
+    416,
+    591,
+    473
+   ],
+   "box_on_label": true,
+   "seconds": 16.895,
+   "planner_tokens": 16536
+  },
+  {
+   "source": "test_00407.jpg",
+   "answer": "18/11/2022",
+   "pred": "18 / 11 / 2022",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.4,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "18 / 11 / 2022",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.4,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "read_date",
+    "zoom",
+    "answer",
+    "(code check)"
+   ],
+   "readings": [
+    "2020.11.18",
+    "2020.11.18"
+   ],
+   "ocr_dates": [
+    "20221118"
+   ],
+   "date_box": [
+    1462,
+    451,
+    1630,
+    500
+   ],
+   "box_on_label": false,
+   "seconds": 32.0908,
+   "planner_tokens": 30262
+  },
+  {
+   "source": "test_00412.jpg",
+   "answer": "2022.07.01",
+   "pred": "2022.07.01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.07.01",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    153,
+    696,
+    392,
+    758
+   ],
+   "box_on_label": true,
+   "seconds": 14.3825,
+   "planner_tokens": 6014
+  },
+  {
+   "source": "test_00418.jpg",
+   "answer": "2021.03.23",
+   "pred": "2021.03.23",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.23",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    255,
+    715,
+    430,
+    757
+   ],
+   "box_on_label": true,
+   "seconds": 11.7677,
+   "planner_tokens": 5751
+  },
+  {
+   "source": "test_00420.jpg",
+   "answer": "2021.11.01",
+   "pred": "2021.11.01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.11.01",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    349,
+    849,
+    720,
+    941
+   ],
+   "box_on_label": true,
+   "seconds": 11.5748,
+   "planner_tokens": 5494
+  },
+  {
+   "source": "test_00422.jpg",
+   "answer": "21.04.10",
+   "pred": "21.04.10",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.04.10까지",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.25,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "21.04.10",
+    "21.04.10"
+   ],
+   "ocr_dates": [
+    "21.04.10"
+   ],
+   "date_box": [
+    371,
+    380,
+    571,
+    435
+   ],
+   "box_on_label": true,
+   "seconds": 16.0368,
+   "planner_tokens": 15084
+  },
+  {
+   "source": "test_00429.jpg",
+   "answer": "12.04.2021",
+   "pred": "12.04.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "EXP.12.04.2021",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.4,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": false,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer",
+    "(code check)"
+   ],
+   "readings": [
+    "12-14-2021",
+    "12-14-2021"
+   ],
+   "ocr_dates": [
+    "EXP12-04-202135",
+    "EXP·12-04-202135"
+   ],
+   "date_box": [
+    746,
+    295,
+    963,
+    337
+   ],
+   "box_on_label": true,
+   "seconds": 33.2594,
+   "planner_tokens": 33081
+  },
+  {
+   "source": "test_00433.jpg",
+   "answer": "2021.02.18",
+   "pred": "2021.02.18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.02.18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    336,
+    363,
+    529,
+    409
+   ],
+   "box_on_label": true,
+   "seconds": 10.99,
+   "planner_tokens": 5772
+  },
+  {
+   "source": "test_00434.jpg",
+   "answer": "2021.03.01",
+   "pred": "2021.03.01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.01까지",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [
+    "2021.03.01"
+   ],
+   "ocr_dates": [
+    "2021.03.0171"
+   ],
+   "date_box": [
+    579,
+    520,
+    744,
+    563
+   ],
+   "box_on_label": true,
+   "seconds": 19.426000000000002,
+   "planner_tokens": 13766
+  },
+  {
+   "source": "test_00444.jpg",
+   "answer": "2021.03.06",
+   "pred": "2021.03.06",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.03.06",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": false,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.03.05",
+    "2021.03.08"
+   ],
+   "ocr_dates": [
+    "2021.0306F3",
+    "2021.03.061F3"
+   ],
+   "date_box": [
+    377,
+    193,
+    645,
+    260
+   ],
+   "box_on_label": true,
+   "seconds": 24.7068,
+   "planner_tokens": 29391
+  },
+  {
+   "source": "test_00446.jpg",
+   "answer": "2021.10.04",
+   "pred": "2021.10.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.10.04까지",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": false,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [
+    "2021.03.04",
+    "2021.03.04"
+   ],
+   "ocr_dates": [
+    "2021.10.047",
+    "2021.10.041"
+   ],
+   "date_box": [
+    239,
+    749,
+    497,
+    808
+   ],
+   "box_on_label": true,
+   "seconds": 19.374,
+   "planner_tokens": 24924
+  },
+  {
+   "source": "test_00457.jpg",
+   "answer": "17.09.2021",
+   "pred": "17.09.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "17.09.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    569,
+    427,
+    686,
+    466
+   ],
+   "box_on_label": true,
+   "seconds": 13.2985,
+   "planner_tokens": 6025
+  },
+  {
+   "source": "test_00459.jpg",
+   "answer": "21.12.13",
+   "pred": "21.12.13",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.12.13",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    105,
+    563,
+    291,
+    612
+   ],
+   "box_on_label": true,
+   "seconds": 9.861899999999999,
+   "planner_tokens": 5882
+  },
+  {
+   "source": "test_00465.jpg",
+   "answer": "15-09-2021",
+   "pred": "15-09-2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "15-09-2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    516,
+    116,
+    637,
+    142
+   ],
+   "box_on_label": true,
+   "seconds": 12.743299999999998,
+   "planner_tokens": 5644
+  },
+  {
+   "source": "test_00469.jpg",
+   "answer": "2021.04.12",
+   "pred": "2021.04.12",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.04.12",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    159,
+    192,
+    352,
+    247
+   ],
+   "box_on_label": true,
+   "seconds": 7.0253,
+   "planner_tokens": 5032
+  },
+  {
+   "source": "test_00476.jpg",
+   "answer": "2021.01.11",
+   "pred": "2021.01.11",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.01.11",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    128,
+    627,
+    283,
+    671
+   ],
+   "box_on_label": true,
+   "seconds": 6.8923000000000005,
+   "planner_tokens": 5137
+  },
+  {
+   "source": "test_00481.jpg",
+   "answer": "02/02/21",
+   "pred": "02/02/21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "02/02/21",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    106,
+    471,
+    207,
+    504
+   ],
+   "box_on_label": true,
+   "seconds": 8.1646,
+   "planner_tokens": 5525
+  },
+  {
+   "source": "test_00482.jpg",
+   "answer": "2021.09.25",
+   "pred": "2021.09.25",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.09.25",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    297,
+    1222,
+    934,
+    1301
+   ],
+   "box_on_label": false,
+   "seconds": 13.5608,
+   "planner_tokens": 5885
+  },
+  {
+   "source": "test_00491.jpg",
+   "answer": "2022.03.30",
+   "pred": "2022.03.30",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022. 03. 30",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    188,
+    689,
+    446,
+    737
+   ],
+   "box_on_label": true,
+   "seconds": 11.8582,
+   "planner_tokens": 5663
+  },
+  {
+   "source": "test_00495.jpg",
+   "answer": "2022.01.09",
+   "pred": "2022.01.09",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.01.09",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2023.01.09",
+    "2022.01.09"
+   ],
+   "ocr_dates": [
+    "2022.01.09"
+   ],
+   "date_box": [
+    280,
+    400,
+    405,
+    438
+   ],
+   "box_on_label": true,
+   "seconds": 20.089799999999997,
+   "planner_tokens": 17148
+  },
+  {
+   "source": "test_00507.jpg",
+   "answer": "2021.07.11",
+   "pred": "2021.07.11",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.07.11",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    269,
+    590,
+    408,
+    627
+   ],
+   "box_on_label": true,
+   "seconds": 7.01,
+   "planner_tokens": 4997
+  },
+  {
+   "source": "test_00518.jpg",
+   "answer": "2023/07/18",
+   "pred": "2023/07/18",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2023/07/18",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    427,
+    346,
+    543,
+    390
+   ],
+   "box_on_label": true,
+   "seconds": 6.978899999999999,
+   "planner_tokens": 5141
+  },
+  {
+   "source": "test_00521.jpg",
+   "answer": "10.10.21",
+   "pred": "10.10.21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "10.10.21",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    376,
+    908,
+    528,
+    987
+   ],
+   "box_on_label": true,
+   "seconds": 7.4035,
+   "planner_tokens": 5468
+  },
+  {
+   "source": "test_00530.jpg",
+   "answer": "05/2022",
+   "pred": "05/2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "05/2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    520,
+    1320,
+    808,
+    1384
+   ],
+   "box_on_label": true,
+   "seconds": 8.973600000000001,
+   "planner_tokens": 5487
+  },
+  {
+   "source": "test_00531.jpg",
+   "answer": "25.05.2021",
+   "pred": "25.05.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "25.05.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "29.05.2021",
+    "25.05.2021"
+   ],
+   "ocr_dates": [
+    "25.05.2021"
+   ],
+   "date_box": [
+    549,
+    708,
+    684,
+    749
+   ],
+   "box_on_label": true,
+   "seconds": 21.026200000000003,
+   "planner_tokens": 18130
+  },
+  {
+   "source": "test_00539.jpg",
+   "answer": "2021.05.14",
+   "pred": "2021.05.14",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.05.14",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    298,
+    728,
+    570,
+    777
+   ],
+   "box_on_label": true,
+   "seconds": 10.395199999999999,
+   "planner_tokens": 5881
+  },
+  {
+   "source": "test_00541.jpg",
+   "answer": "JUN 28 2021",
+   "pred": "JUN 28 2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "JUN 28 2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 6,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "09 08 2021",
+    "JUN 28 2021"
+   ],
+   "ocr_dates": [
+    "BEST JF USED BY JUN282021"
+   ],
+   "date_box": [
+    417,
+    1177,
+    1110,
+    1262
+   ],
+   "box_on_label": false,
+   "seconds": 15.1548,
+   "planner_tokens": 16653
+  },
+  {
+   "source": "test_00548.jpg",
+   "answer": "2021.12.13",
+   "pred": "2021.12.13",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.12.13",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    293,
+    346,
+    436,
+    383
+   ],
+   "box_on_label": true,
+   "seconds": 9.793099999999999,
+   "planner_tokens": 5491
+  },
+  {
+   "source": "test_00552.jpg",
+   "answer": "21.09.2022",
+   "pred": "21.09.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.09.2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "21.09.2022"
+   ],
+   "ocr_dates": [
+    "21.092022"
+   ],
+   "date_box": [
+    229,
+    452,
+    360,
+    502
+   ],
+   "box_on_label": true,
+   "seconds": 17.1584,
+   "planner_tokens": 13623
+  },
+  {
+   "source": "test_00553.jpg",
+   "answer": "10/2021",
+   "pred": "10/2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "10/2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    240,
+    585,
+    482,
+    649
+   ],
+   "box_on_label": true,
+   "seconds": 7.0728,
+   "planner_tokens": 5002
+  },
+  {
+   "source": "test_00555.jpg",
+   "answer": "2023/06/26",
+   "pred": "2023/06/26",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "Best Before:2023/06/26",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 1.2,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    301,
+    389,
+    616,
+    452
+   ],
+   "box_on_label": false,
+   "seconds": 6.3355,
+   "planner_tokens": 4957
+  },
+  {
+   "source": "test_00558.jpg",
+   "answer": "2022/12/02",
+   "pred": "2022/12/02",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022/12/02",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    224,
+    873,
+    571,
+    922
+   ],
+   "box_on_label": true,
+   "seconds": 18.1225,
+   "planner_tokens": 6319
+  },
+  {
+   "source": "test_00560.jpg",
+   "answer": "AUG 11 2021",
+   "pred": "AUG 11 2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "AUG 11 2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "AUG 11 2021"
+   ],
+   "ocr_dates": [
+    "AUG 11_2021"
+   ],
+   "date_box": [
+    564,
+    301,
+    790,
+    350
+   ],
+   "box_on_label": true,
+   "seconds": 10.189,
+   "planner_tokens": 10898
+  },
+  {
+   "source": "test_00561.jpg",
+   "answer": "2022/08/25",
+   "pred": "2022/08/25",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022/08/25",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    298,
+    490,
+    532,
+    542
+   ],
+   "box_on_label": true,
+   "seconds": 10.1419,
+   "planner_tokens": 5528
+  },
+  {
+   "source": "test_00569.jpg",
+   "answer": "28.02.2022",
+   "pred": "28.02.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "28.02.2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    609,
+    1261,
+    879,
+    1339
+   ],
+   "box_on_label": true,
+   "seconds": 19.7631,
+   "planner_tokens": 6311
+  },
+  {
+   "source": "test_00577.jpg",
+   "answer": "21.04.04",
+   "pred": "21.04.04",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.04.04",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 8,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "zoom",
+    "find_text",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "21.04.14",
+    "21.04.02",
+    "21.04.02"
+   ],
+   "ocr_dates": [
+    "21.04.04 UCa"
+   ],
+   "date_box": [
+    418,
+    517,
+    874,
+    621
+   ],
+   "box_on_label": true,
+   "seconds": 31.966700000000003,
+   "planner_tokens": 30366
+  },
+  {
+   "source": "test_00584.jpg",
+   "answer": "02/06/2022",
+   "pred": "02/06/2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "02/06/2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    249,
+    818,
+    673,
+    881
+   ],
+   "box_on_label": true,
+   "seconds": 14.1936,
+   "planner_tokens": 6333
+  },
+  {
+   "source": "test_00599.jpg",
+   "answer": "10 02 2022",
+   "pred": "10 02 2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "10 02 2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "10.02.22"
+   ],
+   "ocr_dates": [
+    "1002 2022 B1"
+   ],
+   "date_box": [
+    611,
+    128,
+    1158,
+    198
+   ],
+   "box_on_label": true,
+   "seconds": 11.851099999999999,
+   "planner_tokens": 11444
+  },
+  {
+   "source": "test_00602.jpg",
+   "answer": "2021.05.27",
+   "pred": "2021.05.27",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.05.27",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    1197,
+    791,
+    1618,
+    851
+   ],
+   "box_on_label": true,
+   "seconds": 10.021799999999999,
+   "planner_tokens": 5399
+  },
+  {
+   "source": "test_00611.jpg",
+   "answer": "07.07.2021",
+   "pred": "07.07.2021",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "07.07.2021",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "07.07.2021"
+   ],
+   "ocr_dates": [
+    "07.07.2021"
+   ],
+   "date_box": [
+    484,
+    1021,
+    753,
+    1079
+   ],
+   "box_on_label": true,
+   "seconds": 27.964,
+   "planner_tokens": 14593
+  },
+  {
+   "source": "test_00614.jpg",
+   "answer": "2021/08/20",
+   "pred": "2021/08/20",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021/08/20",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    561,
+    946,
+    741,
+    996
+   ],
+   "box_on_label": true,
+   "seconds": 18.7284,
+   "planner_tokens": 6346
+  },
+  {
+   "source": "test_00621.jpg",
+   "answer": "2022.12.21",
+   "pred": "2022.12.21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2022.12.21까지",
+   "first_look_score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.2,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer",
+    "(trim answer)"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    523,
+    1259,
+    1014,
+    1388
+   ],
+   "box_on_label": true,
+   "seconds": 22.1256,
+   "planner_tokens": 6301
+  },
+  {
+   "source": "test_00630.jpg",
+   "answer": "05.05.2022",
+   "pred": "05.05.2022",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "05.05.2022",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    482,
+    1072,
+    890,
+    1159
+   ],
+   "box_on_label": true,
+   "seconds": 11.046800000000001,
+   "planner_tokens": 5467
+  },
+  {
+   "source": "test_00635.jpg",
+   "answer": "2023/06/11",
+   "pred": "2023/06/11",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2023/06/11",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2023/06/11"
+   ],
+   "ocr_dates": [
+    "2023/06/11"
+   ],
+   "date_box": [
+    574,
+    1304,
+    787,
+    1353
+   ],
+   "box_on_label": true,
+   "seconds": 17.6375,
+   "planner_tokens": 13272
+  },
+  {
+   "source": "test_00642.jpg",
+   "answer": "2020-09-01",
+   "pred": "2020-09-01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2020-09-01",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2020-09-01",
+    "2020-09-01"
+   ],
+   "ocr_dates": [
+    "2020-09-01"
+   ],
+   "date_box": [
+    822,
+    159,
+    1104,
+    232
+   ],
+   "box_on_label": true,
+   "seconds": 27.751,
+   "planner_tokens": 17894
+  },
+  {
+   "source": "test_00652.jpg",
+   "answer": "2021.09.01",
+   "pred": "2021.09.01",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.09.01",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.09.01"
+   ],
+   "ocr_dates": [
+    "09.01"
+   ],
+   "date_box": [
+    568,
+    1175,
+    835,
+    1277
+   ],
+   "box_on_label": true,
+   "seconds": 13.470300000000002,
+   "planner_tokens": 11956
+  },
+  {
+   "source": "test_00660.jpg",
+   "answer": "2021/07/02",
+   "pred": "2021/07/02",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021/07/02",
+   "first_look_score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "n_steps": 7,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "enhance",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021/07/08",
+    "2020/07/02",
+    "2022/07/02"
+   ],
+   "ocr_dates": [
+    "11:37 L20184 2021/07/02"
+   ],
+   "date_box": [
+    456,
+    472,
+    1166,
+    588
+   ],
+   "box_on_label": false,
+   "seconds": 22.697499999999998,
+   "planner_tokens": 20282
+  }
+ ]
+}

@@ -1,0 +1,1497 @@
+{
+ "split": "dev",
+ "model": "InternVL3.5-4B",
+ "rows": [
+  {
+   "kind": "goldendot",
+   "id": "20210807010048",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and stem\"}",
+   "seconds": 1.55
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110048",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean apple slice with seeds and stem\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010048",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, soft areas on the surface\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110048",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"greyish, soft, and dark areas on the surface\"}",
+   "seconds": 1.2
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110048",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"blue and brown patches on the surface\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000053",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean, yellow apple slice with a small stem\"}",
+   "seconds": 1.2
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100053",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow apple with some brown spots and natural marks\"}",
+   "seconds": 1.17
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000053",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the surface\"}",
+   "seconds": 1.2
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100053",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, soft, and cracked area in the center\"}",
+   "seconds": 1.15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100053",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey powdery substance in the center\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721000030",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a small brown spot in the center\"}",
+   "seconds": 1.34
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723100030",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown spots on the apple\"}",
+   "seconds": 0.94
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726000030",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"blue and brown patches on the fruit\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728100030",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey powdery substance in the center\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730100030",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"rusty and corroded surface with a spider design\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721010033",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a star-shaped core\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723110033",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and stem\"}",
+   "seconds": 1.06
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726010033",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, sunken areas on the apple\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728110033",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, wet areas on the apple\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730110033",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and brown rot areas\"}",
+   "seconds": 0.95
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210807010047",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean, cut apple with seeds and stem visible\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110047",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a few brown spots on the apple\"}",
+   "seconds": 1.02
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010047",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, soft areas on the apple slice\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110047",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown and dark patches on the surface\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110047",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"blue and brown patches on the mushroom cap\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000097",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds in the center\"}",
+   "seconds": 1.12
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100097",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a brown center\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000097",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and stem\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100097",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a small brown spot on the apple\"}",
+   "seconds": 1.05
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100097",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery blue and brown spots on the apple\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220803000133",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds in the center\"}",
+   "seconds": 1.11
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220805100133",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a few brown spots on the apple\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220808000133",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown and black patches on the fruit\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220810100133",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey and greenish patches, dark areas\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220812100133",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white and green patches\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025010084",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a central core\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027110084",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a stem\"}",
+   "seconds": 1.11
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030010084",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"some brown spots on the apple\"}",
+   "seconds": 1.0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101110084",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"powdery sugar on a glazed donut\"}",
+   "seconds": 1.11
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103110084",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the surface\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830010059",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with a stem and seeds in the center\"}",
+   "seconds": 1.25
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901110059",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean apple slice with seeds and stem\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904010059",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"two small brown spots on the apple\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906110059",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, wet area on the apple\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908110059",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, wet area on the fruit\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000050",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean, round apple slice with seeds and stem\"}",
+   "seconds": 1.18
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100050",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean, cut apple with natural color and markings\"}",
+   "seconds": 1.17
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000050",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"browning spots on the apple\"}",
+   "seconds": 1.01
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100050",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the apple\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100050",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the surface\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210920010068",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and a star-shaped core\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210922110068",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown spots on the apple\"}",
+   "seconds": 0.95
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210925010068",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, soft areas on the apple\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210927110068",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery blue patches on the fruit\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210929110068",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the surface\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112010096",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean cut apple with seeds and stem\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114110096",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a clean apple with a star-shaped core and natural color\"}",
+   "seconds": 1.22
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117010096",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"small brown spots and seeds\"}",
+   "seconds": 0.94
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119110096",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, soft areas on the fruit\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121110096",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots and brown areas indicating rot\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "lemon",
+   "id": 5763,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"yellow and grey rock with natural color and texture\"}\n```",
+   "seconds": 1.32
+  },
+  {
+   "kind": "lemon",
+   "id": 5478,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"greyish, wrinkled areas on the surface\"}",
+   "seconds": 1.13
+  },
+  {
+   "kind": "lemon",
+   "id": 6017,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black, soft, sunken area on the fruit\"}",
+   "seconds": 1.17
+  },
+  {
+   "kind": "lemon",
+   "id": 1396,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots on the lemon\"}",
+   "seconds": 0.96
+  },
+  {
+   "kind": "lemon",
+   "id": 5701,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey patch on the lemon\"}",
+   "seconds": 0.97
+  },
+  {
+   "kind": "lemon",
+   "id": 5473,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a dark, soft, and wrinkled area on the fruit\"}",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 5493,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, soft, and sunken area on the surface\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "lemon",
+   "id": 5494,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, soft, and sunken area on the fruit\"}",
+   "seconds": 1.23
+  },
+  {
+   "kind": "lemon",
+   "id": 6087,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"yellow fruit with a greenish patch on top\"}",
+   "seconds": 1.13
+  },
+  {
+   "kind": "lemon",
+   "id": 5495,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, soft, and sunken area on the fruit\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "lemon",
+   "id": 5447,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey patch on the side\"}",
+   "seconds": 0.95
+  },
+  {
+   "kind": "lemon",
+   "id": 5488,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"blue and brown areas on the fruit\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "lemon",
+   "id": 6084,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, textured area on the bottom of the lemon\"}",
+   "seconds": 1.15
+  },
+  {
+   "kind": "lemon",
+   "id": 5757,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black patch on the surface\"}",
+   "seconds": 0.95
+  },
+  {
+   "kind": "lemon",
+   "id": 6090,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "lemon",
+   "id": 5722,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 6031,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a brown, wet area at the bottom of the lemon\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "lemon",
+   "id": 6005,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, soft, and wrinkled areas on the fruit\"}",
+   "seconds": 1.22
+  },
+  {
+   "kind": "lemon",
+   "id": 6048,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and grey patches on top\"}",
+   "seconds": 1.01
+  },
+  {
+   "kind": "lemon",
+   "id": 1973,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the lemon\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 5487,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"greyish area near the stem\"}",
+   "seconds": 0.99
+  },
+  {
+   "kind": "lemon",
+   "id": 6057,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"white, powdery patches on top\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 5746,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow fruit with some natural blemishes and a small dark spot\"}",
+   "seconds": 1.36
+  },
+  {
+   "kind": "lemon",
+   "id": 6024,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and brown spots on the surface\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "lemon",
+   "id": 6080,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"grey, wrinkled area on the bottom\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 5764,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"yellow and grey areas with some texture changes\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 5731,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 6043,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"yellow and dark areas on the surface\"}",
+   "seconds": 1.06
+  },
+  {
+   "kind": "lemon",
+   "id": 5774,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and green patches on the top\"}",
+   "seconds": 1.05
+  },
+  {
+   "kind": "lemon",
+   "id": 5772,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a rock with a yellow and gray color\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 1919,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2185,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 5110,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and small blemishes\"}",
+   "seconds": 1.21
+  },
+  {
+   "kind": "lemon",
+   "id": 5105,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and small dark spots\"}",
+   "seconds": 1.17
+  },
+  {
+   "kind": "lemon",
+   "id": 2413,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 1972,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"white patches on the lemon\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 498,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2162,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 3781,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and marks\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 2163,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and marks\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 4597,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.27
+  },
+  {
+   "kind": "lemon",
+   "id": 4528,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a few brown spots on the lemon\"}",
+   "seconds": 1.04
+  },
+  {
+   "kind": "lemon",
+   "id": 3707,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and marks\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "lemon",
+   "id": 1929,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural marks and speckles\"}",
+   "seconds": 1.18
+  },
+  {
+   "kind": "lemon",
+   "id": 4598,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 976,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 393,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 927,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "lemon",
+   "id": 910,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 603,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "lemon",
+   "id": 344,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 341,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 155,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "lemon",
+   "id": 274,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow fruit with natural color and texture\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 888,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 253,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 923,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.27
+  },
+  {
+   "kind": "lemon",
+   "id": 2439,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 175,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 1875,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.27
+  },
+  {
+   "kind": "lemon",
+   "id": 207,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 1343,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 2702,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2418,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 638,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2840,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.1
+  },
+  {
+   "kind": "lemon",
+   "id": 451,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 973,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2812,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 434,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}\n```",
+   "seconds": 1.28
+  },
+  {
+   "kind": "lemon",
+   "id": 2411,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.25
+  },
+  {
+   "kind": "lemon",
+   "id": 2113,
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white patches on the lemon\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "lemon",
+   "id": 345,
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural texture and color\"}\n```",
+   "seconds": 1.26
+  },
+  {
+   "kind": "lemon",
+   "id": 1805,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with a small brown stem\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "lemon",
+   "id": 268,
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow lemon with natural color and texture\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-65729.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a few dark spots and a brown area on the apple\"}",
+   "seconds": 4.93
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/WhatsApp Image 2024-06-21 at 11.09.40 PM (1).jpeg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a red and yellow apple with natural color and speckles\"}",
+   "seconds": 4.91
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/IMG-20240612-WA0102.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a single apple with natural color and speckles\"}",
+   "seconds": 4.79
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71193.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a brown, sunken area on the fruit\"}",
+   "seconds": 4.73
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71080.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"A small, dark, dried area in the center of the fruit.\"}",
+   "seconds": 5.05
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/6102784868896325322.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a brown fruit with natural color and small speckles\"}",
+   "seconds": 4.86
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-64994.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow banana with some brown spots and marks\"}",
+   "seconds": 4.73
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (36)_1.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots and blemishes on the banana\"}",
+   "seconds": 2.41
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (13)_2.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots on the banana\"}",
+   "seconds": 1.27
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68808.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown and dark spots on the banana\"}",
+   "seconds": 4.6
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68923.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"burnt and discolored areas on the fruit\"}",
+   "seconds": 4.79
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/_. (6)_10.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and yellow areas with some dark spots\"}",
+   "seconds": 2.37
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63631.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green, smooth, oval-shaped object with some small brown spots\"}",
+   "seconds": 4.97
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63595.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green fruit with some small brown spots and a small wet area at the bottom\"}",
+   "seconds": 5.16
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-66416.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green fruit with a few small spots\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64125.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a green, soft, and slightly discolored area on the food\"}",
+   "seconds": 5.04
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65942.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"white patch on the food item\"}",
+   "seconds": 4.54
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65094.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green fruit with some brown spots\"}",
+   "seconds": 4.61
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240612-WA0254.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green fruit with natural color and texture\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/_. (3)_4.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow mango with natural black speckles and seeds\"}",
+   "seconds": 2.52
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240613-WA0186.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"green fruit with natural color and small dark spots\"}",
+   "seconds": 4.73
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6158706318047820674.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"The object appears to be a seed or nut with natural color variations and some dark spots, but no visible mould or rot.\"}",
+   "seconds": 5.72
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6181750922124836405.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown and dark spots on the fruit\"}",
+   "seconds": 4.6
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862092.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and brown spots on the fruit\"}",
+   "seconds": 4.6
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-63959.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a single orange with natural color and texture\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-65258.jpg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a single orange fruit with natural color and texture\"}\n```",
+   "seconds": 4.98
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-21 at 11.10.23 PM.jpeg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a single orange fruit with natural color and texture\"}\n```",
+   "seconds": 4.97
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862791.jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"small dark and dry patches near the stem area\"}",
+   "seconds": 4.73
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862918.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a few brown spots and natural marks on the orange\"}",
+   "seconds": 4.79
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521915.jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"small brown spots and natural texture\"}",
+   "seconds": 4.54
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (91).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a red and yellow apple with natural color and marks\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (59).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"two apples with natural color and some spots\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (163).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a red apple with a yellowish spot and natural color variations\"}",
+   "seconds": 1.25
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (14).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, sunken area on the apple\"}",
+   "seconds": 1.08
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (71).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a dark, sunken area on the fruit\"}",
+   "seconds": 1.13
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (4).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, wet area on the apple\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (144).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a bunch of yellow bananas with some dark spots and marks\"}",
+   "seconds": 1.22
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (143).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"bananas with natural brown spots and marks\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (179).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"bananas with some brown spots and marks\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (45).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"bananas with dark spots and some brown areas\"}",
+   "seconds": 4.72
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (64).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"rot on the bananas\"}",
+   "seconds": 0.9
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (20).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black and brown spots on the bananas\"}",
+   "seconds": 1.03
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (182).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a bunch of green grapes with natural color and some minor blemishes\"}",
+   "seconds": 5.04
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (13).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow fruit with small black speckles and a stem\"}",
+   "seconds": 1.37
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (168).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"green grapes with stems and natural marks\"}",
+   "seconds": 2.32
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (137).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots on one of the green pods\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (176).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots on the grapes\"}",
+   "seconds": 4.48
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (52).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black spots on the seeds\"}",
+   "seconds": 0.94
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (151).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green lime with natural color and texture\"}",
+   "seconds": 1.07
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (192).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"green limes with a leaf and stem, natural color and marks\"}",
+   "seconds": 4.98
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (57).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a green fruit with leaves and stem, no visible mould or rot\"}",
+   "seconds": 4.97
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (43).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"a dark, sunken area on the fruit\"}",
+   "seconds": 1.12
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (118).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"brown, wet, and dark areas on the fruit\"}",
+   "seconds": 1.17
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (95).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a few brown spots on a green fruit\"}",
+   "seconds": 1.06
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (77).jpg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"four apples with natural colors and no visible mould or rot\"}\n```",
+   "seconds": 5.1
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (178).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow fruit with natural color and speckles\"}",
+   "seconds": 4.79
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (169).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a yellow fruit with natural color and marks\"}",
+   "seconds": 4.67
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (84).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"an orange snail shell with natural color and speckles\"}",
+   "seconds": 2.56
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (128).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"powdery white substance around the tomato\"}",
+   "seconds": 2.36
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (7).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"two pears with natural color and some brown spots\"}",
+   "seconds": 1.18
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (99).jpg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a single orange with natural color and texture\"}\n```",
+   "seconds": 4.91
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (25).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"Two oranges with a small fly on the bottom one\"}",
+   "seconds": 4.79
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (47).jpg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a few small dark spots on an orange\"}\n```",
+   "seconds": 1.24
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (122).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"A small, dark, sunken area on the orange.\"}",
+   "seconds": 4.92
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (190).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"an orange fruit with a clean cut surface and some natural marks\"}",
+   "seconds": 1.25
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (104).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a whole orange with a natural color and texture\"}",
+   "seconds": 1.12
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (183).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"natural color and marks on pears\"}",
+   "seconds": 4.61
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (27).jpg",
+   "says_spoiled": false,
+   "text": "```json\n{\"spoilage_visible\": false, \"what\": \"a red pomegranate with natural color and marks\"}\n```",
+   "seconds": 1.38
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (170).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"natural color and marks on the fruit\"}",
+   "seconds": 4.6
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (176).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"black, soft, sunken area on the fruit\"}",
+   "seconds": 1.22
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (151).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, sunken area on the fruit\"}",
+   "seconds": 1.09
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (91).jpg",
+   "says_spoiled": true,
+   "text": "{\"spoilage_visible\": true, \"what\": \"dark, wet areas on the surface\"}",
+   "seconds": 4.61
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (109).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"Strawberries with some dark spots and leaves.\"}",
+   "seconds": 4.78
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (73).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a fresh strawberry with seeds and a green stem\"}",
+   "seconds": 2.43
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (146).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"strawberries with natural color and some green leaves\"}",
+   "seconds": 1.16
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (194).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"a ripe strawberry with seeds and leaves\"}",
+   "seconds": 4.61
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (108).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"several strawberries with natural color and some dried leaves\"}",
+   "seconds": 4.78
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (39).jpg",
+   "says_spoiled": false,
+   "text": "{\"spoilage_visible\": false, \"what\": \"strawberries with natural color and some minor blemishes\"}",
+   "seconds": 1.25
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "n": 6,
+ "max_steps": 8,
+ "reference_date": "2026-12-30",
+ "summary": {
+  "n": 6,
+  "exact": 0.8333333333333334,
+  "digits": 1.0,
+  "cer": 0.09523809523809523,
+  "same_date": 1.0,
+  "sec_per_photo": 18.123583333333332,
+  "mean_steps": 3.5,
+  "ended": {
+   "answer": 6
+  },
+  "date_box_on_label": 0.5,
+  "confident_share": 1.0,
+  "exact_when_confident": 0.8333333333333334,
+  "same_date_when_confident": 1.0,
+  "tool_calls": {
+   "first_look": 6,
+   "find_text": 7,
+   "zoom_region": 3,
+   "read_date": 4,
+   "answer": 6,
+   "zoom": 1
+  }
+ },
+ "rows": [
+  {
+   "source": "test_00002.jpg",
+   "answer": "11/11/21",
+   "pred": "11/11/21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "11/11/21",
+   "n_steps": 4,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom_region",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "11/11/21"
+   ],
+   "ocr_dates": [],
+   "date_box": [
+    270,
+    0,
+    1080,
+    991
+   ],
+   "box_on_label": false,
+   "seconds": 19.620199999999997,
+   "planner_tokens": 12064
+  },
+  {
+   "source": "test_00015.jpg",
+   "answer": "05/2022",
+   "pred": "EXP 05/2022",
+   "score": {
+    "exact": 0.0,
+    "digits": 1.0,
+    "cer": 0.5714285714285714,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "05/2022",
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    393,
+    890,
+    580,
+    939
+   ],
+   "box_on_label": true,
+   "seconds": 13.063500000000001,
+   "planner_tokens": 5732
+  },
+  {
+   "source": "test_00042.jpg",
+   "answer": "2021.08.21",
+   "pred": "2021.08.21",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.08.21",
+   "n_steps": 6,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": false,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "zoom_region",
+    "find_text",
+    "zoom_region",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "2021.08.21"
+   ],
+   "ocr_dates": [],
+   "date_box": [
+    442,
+    207,
+    940,
+    549
+   ],
+   "box_on_label": false,
+   "seconds": 35.0801,
+   "planner_tokens": 19736
+  },
+  {
+   "source": "test_00064.jpg",
+   "answer": "JUN 2023",
+   "pred": "JUN 2023",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "JUN 2023",
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    657,
+    579,
+    767,
+    607
+   ],
+   "box_on_label": true,
+   "seconds": 11.8159,
+   "planner_tokens": 5771
+  },
+  {
+   "source": "test_00076.jpg",
+   "answer": "21.01.22",
+   "pred": "21.01.22",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "21.01.22",
+   "n_steps": 5,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": true,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "read_date",
+    "zoom",
+    "read_date",
+    "answer"
+   ],
+   "readings": [
+    "21.01.22",
+    "21.01.22"
+   ],
+   "ocr_dates": [
+    "Best Before: 21.01.22"
+   ],
+   "date_box": [
+    164,
+    430,
+    513,
+    491
+   ],
+   "box_on_label": false,
+   "seconds": 19.2056,
+   "planner_tokens": 17224
+  },
+  {
+   "source": "test_00096.jpg",
+   "answer": "2021.01.07",
+   "pred": "2021.01.07",
+   "score": {
+    "exact": 1.0,
+    "digits": 1.0,
+    "cer": 0.0,
+    "same_date": 1.0
+   },
+   "ended": "answer",
+   "first_look": "2021.01.07",
+   "n_steps": 2,
+   "confident": true,
+   "support": {
+    "first_look_agrees": true,
+    "reader_agrees": false,
+    "ocr_agrees": true,
+    "parses_as_date": true
+   },
+   "tools": [
+    "first_look",
+    "find_text",
+    "answer"
+   ],
+   "readings": [],
+   "ocr_dates": [],
+   "date_box": [
+    339,
+    921,
+    500,
+    989
+   ],
+   "box_on_label": true,
+   "seconds": 9.956199999999999,
+   "planner_tokens": 5466
+  }
+ ]
+}

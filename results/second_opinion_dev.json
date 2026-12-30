@@ -1,0 +1,1999 @@
+{
+ "split": "dev",
+ "model": "qwen3-vl:8b-instruct",
+ "overall": {
+  "goldendot": {
+   "n": 60,
+   "found": 0.8604651162790697,
+   "false_alarm": 0.0
+  },
+  "lemon": {
+   "n": 75,
+   "found": 0.6888888888888889,
+   "false_alarm": 0.0
+  },
+  "fruit": {
+   "n": 78,
+   "found": 0.8974358974358975,
+   "false_alarm": 0.02564102564102564
+  },
+  "all": {
+   "n": 213,
+   "found": 0.8110236220472441,
+   "false_alarm": 0.011627906976744186,
+   "no_answer": 0,
+   "sec_per_photo": 2.149593440375587
+  }
+ },
+ "groups": {
+  "apple halves, day-step 00": {
+   "n": 12,
+   "found": null,
+   "false_alarm": 0.0
+  },
+  "apple halves, day-step 05": {
+   "n": 12,
+   "found": 0.2857142857142857,
+   "false_alarm": 0.0
+  },
+  "apple halves, day-step 10": {
+   "n": 12,
+   "found": 0.9166666666666666,
+   "false_alarm": null
+  },
+  "apple halves, day-step 15": {
+   "n": 12,
+   "found": 1.0,
+   "false_alarm": null
+  },
+  "apple halves, day-step 19": {
+   "n": 12,
+   "found": 1.0,
+   "false_alarm": null
+  },
+  "lemon, clean": {
+   "n": 30,
+   "found": null,
+   "false_alarm": 0.0
+  },
+  "lemon, gangrene": {
+   "n": 15,
+   "found": 0.2,
+   "false_alarm": null
+  },
+  "lemon, mould": {
+   "n": 30,
+   "found": 0.9333333333333333,
+   "false_alarm": null
+  },
+  "whole fruit, fresh": {
+   "n": 39,
+   "found": null,
+   "false_alarm": 0.02564102564102564
+  },
+  "whole fruit, rotten": {
+   "n": 39,
+   "found": 0.8974358974358975,
+   "false_alarm": null
+  }
+ },
+ "rows": [
+  {
+   "kind": "goldendot",
+   "id": "20210807010048",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice with star-shaped core",
+   "seconds": 6.2097027
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110048",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0624974
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010048",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and brown spots",
+   "seconds": 2.2713491
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110048",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and blue-grey mould patches",
+   "seconds": 2.3266118
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110048",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue-grey mould",
+   "seconds": 2.0356133
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000053",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.1002863
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100053",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural browning around the core",
+   "seconds": 2.2820904
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000053",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "white powdery mold",
+   "seconds": 2.2546119
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100053",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mold",
+   "seconds": 2.0969645
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100053",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey mold",
+   "seconds": 2.1531948
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721000030",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1167024
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723100030",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown spots and blemishes",
+   "seconds": 2.2668689
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726000030",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue-grey mould",
+   "seconds": 2.1625963
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728100030",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey mould",
+   "seconds": 2.1864789
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730100030",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "gray powdery mold",
+   "seconds": 2.2143726
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721010033",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple with no mould or rot",
+   "seconds": 2.3190748
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723110033",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural seeds and cut surface",
+   "seconds": 2.3503592
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726010033",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue-green mould and brown rot spots",
+   "seconds": 2.3035995
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728110033",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "mold and rot on apple slice",
+   "seconds": 2.2480597
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730110033",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-grey mould and brown rot",
+   "seconds": 2.2977968
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210807010047",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.0659084
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110047",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.2389606
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010047",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould and brown rot spots",
+   "seconds": 2.2649784
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110047",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue-grey mould",
+   "seconds": 2.3129011
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110047",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-grey mould patches",
+   "seconds": 2.2146011
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000097",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0675319
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100097",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1253826
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000097",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.2254652
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100097",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "a soft, sunken, orange-brown area",
+   "seconds": 2.3176017
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100097",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-green mold on the flesh",
+   "seconds": 2.2108457
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220803000133",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0872728
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220805100133",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.2312228
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220808000133",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and brown patches",
+   "seconds": 2.1059213
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220810100133",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "mold and rot with fuzzy white, green, and brown patches",
+   "seconds": 2.4683446
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220812100133",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and green mould",
+   "seconds": 2.0765006
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025010084",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.0998323
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027110084",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural apple flesh and seeds",
+   "seconds": 2.2841658
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030010084",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown spots and discoloration",
+   "seconds": 2.1863252
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101110084",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould",
+   "seconds": 2.2162983
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103110084",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "white powdery mold",
+   "seconds": 2.061286
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830010059",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.0797719
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901110059",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.2351852
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904010059",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "two brown spots on the apple slice",
+   "seconds": 2.2452199
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906110059",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown rot with white powdery mold",
+   "seconds": 2.2755658
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908110059",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mold on brown rot",
+   "seconds": 2.1971168
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000050",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.1609295
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100050",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "clean cut apple slice",
+   "seconds": 2.0826435
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000050",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould and brown rot spots",
+   "seconds": 2.2251752
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100050",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-grey powdery mould",
+   "seconds": 2.2243939
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100050",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-green powdery mold",
+   "seconds": 2.2757825
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210920010068",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0607158
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210922110068",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "a small brownish spot on the flesh",
+   "seconds": 2.3016148
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210925010068",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and brown patches",
+   "seconds": 2.1752588
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210927110068",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-grey powdery mould",
+   "seconds": 2.1508988
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210929110068",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-grey powdery mould",
+   "seconds": 2.161176
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112010096",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0777377
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114110096",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural star pattern and slight browning",
+   "seconds": 2.5086767
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117010096",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown spots and soft areas",
+   "seconds": 2.2571106
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119110096",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown sunken spots",
+   "seconds": 2.1933111
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121110096",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and dark patches",
+   "seconds": 2.2291871
+  },
+  {
+   "kind": "lemon",
+   "id": 5763,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy green and white mould",
+   "seconds": 1.9911131
+  },
+  {
+   "kind": "lemon",
+   "id": 5478,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-green mould on the lemon",
+   "seconds": 2.0117649
+  },
+  {
+   "kind": "lemon",
+   "id": 6017,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy green and black mould",
+   "seconds": 2.0526244
+  },
+  {
+   "kind": "lemon",
+   "id": 1396,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white patches",
+   "seconds": 2.0105474
+  },
+  {
+   "kind": "lemon",
+   "id": 5701,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey mould on one side",
+   "seconds": 1.9681911
+  },
+  {
+   "kind": "lemon",
+   "id": 5473,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "mold and rot",
+   "seconds": 1.993733
+  },
+  {
+   "kind": "lemon",
+   "id": 5493,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and green mould",
+   "seconds": 2.0069807
+  },
+  {
+   "kind": "lemon",
+   "id": 5494,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey and white mould",
+   "seconds": 2.0095568
+  },
+  {
+   "kind": "lemon",
+   "id": 6087,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy greenish-grey mould on top",
+   "seconds": 2.1018294
+  },
+  {
+   "kind": "lemon",
+   "id": 5495,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and gray mold",
+   "seconds": 2.0220075
+  },
+  {
+   "kind": "lemon",
+   "id": 5447,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "blue-green mould patches",
+   "seconds": 1.9399425
+  },
+  {
+   "kind": "lemon",
+   "id": 5488,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue and white mould",
+   "seconds": 2.0021356
+  },
+  {
+   "kind": "lemon",
+   "id": 6084,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould on bottom",
+   "seconds": 2.0623421
+  },
+  {
+   "kind": "lemon",
+   "id": 5757,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy greyish-black mould",
+   "seconds": 1.9811703
+  },
+  {
+   "kind": "lemon",
+   "id": 6090,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy greenish-grey mold on top",
+   "seconds": 2.111187
+  },
+  {
+   "kind": "lemon",
+   "id": 5722,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9682542
+  },
+  {
+   "kind": "lemon",
+   "id": 6031,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould on lower half",
+   "seconds": 2.0805165
+  },
+  {
+   "kind": "lemon",
+   "id": 6005,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey-blue mould",
+   "seconds": 2.0360134
+  },
+  {
+   "kind": "lemon",
+   "id": 6048,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "mold on top",
+   "seconds": 1.983126
+  },
+  {
+   "kind": "lemon",
+   "id": 1973,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white patches",
+   "seconds": 2.018655
+  },
+  {
+   "kind": "lemon",
+   "id": 5487,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy blue-green mould",
+   "seconds": 2.003669
+  },
+  {
+   "kind": "lemon",
+   "id": 6057,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey mold on top",
+   "seconds": 2.0138855
+  },
+  {
+   "kind": "lemon",
+   "id": 5746,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and dark patches",
+   "seconds": 2.0527408
+  },
+  {
+   "kind": "lemon",
+   "id": 6024,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and gray mold",
+   "seconds": 2.1430154
+  },
+  {
+   "kind": "lemon",
+   "id": 6080,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy greyish mould on lower half",
+   "seconds": 2.0604714
+  },
+  {
+   "kind": "lemon",
+   "id": 5764,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and green mould",
+   "seconds": 1.9977016
+  },
+  {
+   "kind": "lemon",
+   "id": 5731,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9889602
+  },
+  {
+   "kind": "lemon",
+   "id": 6043,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy grey and yellow patches",
+   "seconds": 2.0643732
+  },
+  {
+   "kind": "lemon",
+   "id": 5774,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "mould and rot",
+   "seconds": 1.9841256
+  },
+  {
+   "kind": "lemon",
+   "id": 5772,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "moldy lemon with fuzzy grayish patches",
+   "seconds": 2.1549275
+  },
+  {
+   "kind": "lemon",
+   "id": 1919,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "a small dark sunken area near the stem",
+   "seconds": 2.0806687
+  },
+  {
+   "kind": "lemon",
+   "id": 2185,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0094012
+  },
+  {
+   "kind": "lemon",
+   "id": 5110,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white patches",
+   "seconds": 2.041486
+  },
+  {
+   "kind": "lemon",
+   "id": 5105,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9527982
+  },
+  {
+   "kind": "lemon",
+   "id": 2413,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0634888
+  },
+  {
+   "kind": "lemon",
+   "id": 1972,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white patches",
+   "seconds": 2.0176516
+  },
+  {
+   "kind": "lemon",
+   "id": 498,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9447391
+  },
+  {
+   "kind": "lemon",
+   "id": 2162,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0697968
+  },
+  {
+   "kind": "lemon",
+   "id": 3781,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0202163
+  },
+  {
+   "kind": "lemon",
+   "id": 2163,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0639782
+  },
+  {
+   "kind": "lemon",
+   "id": 4597,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1711992
+  },
+  {
+   "kind": "lemon",
+   "id": 4528,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "natural blemishes and texture",
+   "seconds": 1.919402
+  },
+  {
+   "kind": "lemon",
+   "id": 3707,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0262853
+  },
+  {
+   "kind": "lemon",
+   "id": 1929,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "natural speckles and texture",
+   "seconds": 1.9784908
+  },
+  {
+   "kind": "lemon",
+   "id": 4598,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0435079
+  },
+  {
+   "kind": "lemon",
+   "id": 976,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9975406
+  },
+  {
+   "kind": "lemon",
+   "id": 393,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0355077
+  },
+  {
+   "kind": "lemon",
+   "id": 927,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.959027
+  },
+  {
+   "kind": "lemon",
+   "id": 910,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0081298
+  },
+  {
+   "kind": "lemon",
+   "id": 603,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0355439
+  },
+  {
+   "kind": "lemon",
+   "id": 344,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0454589
+  },
+  {
+   "kind": "lemon",
+   "id": 341,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0677717
+  },
+  {
+   "kind": "lemon",
+   "id": 155,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9376119
+  },
+  {
+   "kind": "lemon",
+   "id": 274,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0292128
+  },
+  {
+   "kind": "lemon",
+   "id": 888,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9857355
+  },
+  {
+   "kind": "lemon",
+   "id": 253,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0864323
+  },
+  {
+   "kind": "lemon",
+   "id": 923,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0779993
+  },
+  {
+   "kind": "lemon",
+   "id": 2439,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9892448
+  },
+  {
+   "kind": "lemon",
+   "id": 175,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0425636
+  },
+  {
+   "kind": "lemon",
+   "id": 1875,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0114763
+  },
+  {
+   "kind": "lemon",
+   "id": 207,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.001024
+  },
+  {
+   "kind": "lemon",
+   "id": 1343,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0343199
+  },
+  {
+   "kind": "lemon",
+   "id": 2702,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0513509
+  },
+  {
+   "kind": "lemon",
+   "id": 2418,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9744158
+  },
+  {
+   "kind": "lemon",
+   "id": 638,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0144916
+  },
+  {
+   "kind": "lemon",
+   "id": 2840,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0889797
+  },
+  {
+   "kind": "lemon",
+   "id": 451,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9960389
+  },
+  {
+   "kind": "lemon",
+   "id": 973,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0281746
+  },
+  {
+   "kind": "lemon",
+   "id": 2812,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9614702
+  },
+  {
+   "kind": "lemon",
+   "id": 434,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0207577
+  },
+  {
+   "kind": "lemon",
+   "id": 2411,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0068829
+  },
+  {
+   "kind": "lemon",
+   "id": 2113,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "white powdery substance on surface",
+   "seconds": 2.0807604
+  },
+  {
+   "kind": "lemon",
+   "id": 345,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 1.9526902
+  },
+  {
+   "kind": "lemon",
+   "id": 1805,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0201223
+  },
+  {
+   "kind": "lemon",
+   "id": 268,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1018856
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-65729.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural color and speckles",
+   "seconds": 2.0770099
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/WhatsApp Image 2024-06-21 at 11.09.40 PM (1).jpeg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "apple with natural red and yellow coloration",
+   "seconds": 2.1301063
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/IMG-20240612-WA0102.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "apple with natural red speckles",
+   "seconds": 2.122297
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71193.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brown rot spot",
+   "seconds": 2.0031668
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71080.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, wet-looking rot on the surface",
+   "seconds": 2.2033788
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/6102784868896325322.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark sunken areas and a hole",
+   "seconds": 2.1414434
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-64994.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural brown spots and speckles",
+   "seconds": 2.1286068
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (36)_1.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "dark spots and speckles",
+   "seconds": 2.0724716
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (13)_2.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural brown spots and speckles",
+   "seconds": 2.1725309
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68808.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown rot spots",
+   "seconds": 2.0515039
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68923.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown and black spots indicating rot",
+   "seconds": 2.0974867
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/_. (6)_10.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, wrinkled, soft rot",
+   "seconds": 2.1124201
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63631.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "a single green grape with natural speckles",
+   "seconds": 2.2230454
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63595.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "a single green grape with natural speckles and a slight reflection",
+   "seconds": 2.3290842
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-66416.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "a single green grape with natural speckles and a stem",
+   "seconds": 2.1960133
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64125.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "brownish discolored spot",
+   "seconds": 2.0735919
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65942.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mould and brown rot",
+   "seconds": 2.1529309
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65094.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "a single grape with natural color variation and minor blemishes",
+   "seconds": 2.3263213
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240612-WA0254.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "green mango with natural speckles",
+   "seconds": 2.087394
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/_. (3)_4.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural speckles and color variation",
+   "seconds": 2.1014823
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240613-WA0186.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "green mango with natural speckles",
+   "seconds": 2.1613183
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6158706318047820674.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy black and white patches",
+   "seconds": 2.1920463
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6181750922124836405.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown and yellowish patches with some wet-looking areas",
+   "seconds": 2.2202262
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862092.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and dark patches",
+   "seconds": 2.1493643
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-63959.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1249731
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-65258.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0983069
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-21 at 11.10.23 PM.jpeg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0412993
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862791.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white mold near stem",
+   "seconds": 2.1131329
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862918.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken, wrinkled rot around stem",
+   "seconds": 2.1905429
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521915.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white patches",
+   "seconds": 1.985439
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (91).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "red and yellow striped apple with natural speckles and stem",
+   "seconds": 2.3556771
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (59).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural speckles and color variation",
+   "seconds": 2.1306793
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (163).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural color and speckles",
+   "seconds": 2.3689051
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (14).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken rot area",
+   "seconds": 2.1492068
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (71).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "a dark, sunken, wet-looking area",
+   "seconds": 2.2096738
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (4).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken rot spot",
+   "seconds": 2.12079
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (144).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural speckles and marks",
+   "seconds": 2.1854186
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (143).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural brown spots and speckles",
+   "seconds": 2.1731596
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (179).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "natural brown spots and speckles",
+   "seconds": 2.1158779
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (45).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown spots and wrinkled skin",
+   "seconds": 2.1794805
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (64).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown rot with no visible mould",
+   "seconds": 2.2695769
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (20).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown and black spots indicating rot",
+   "seconds": 2.1241531
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (182).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.063417
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (13).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "a single green grape with natural speckles",
+   "seconds": 2.3760893
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (168).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0482865
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (137).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "rot and black spots on grapes",
+   "seconds": 2.1582243
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (176).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark sunken rot spots on grapes",
+   "seconds": 2.3107551
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (52).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken, rotting areas on the grapes",
+   "seconds": 2.3177056
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (151).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "green skin with natural speckles",
+   "seconds": 2.163978
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (192).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "two green guavas with a leaf, no visible mould or rot",
+   "seconds": 2.273728
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (57).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0556851
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (43).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken rot on top",
+   "seconds": 2.1733776
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (118).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "fuzzy white and dark brown patches",
+   "seconds": 2.3330188
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (95).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark brown rot on the surface",
+   "seconds": 2.1423237
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (77).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.0509475
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (178).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "yellow fruit with natural speckles",
+   "seconds": 2.1772808
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (169).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1012656
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (84).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "smooth orange skin with natural speckles",
+   "seconds": 2.1693219
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (128).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "soft, sunken, wrinkled, dark areas",
+   "seconds": 2.1652545
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (7).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "two apples with natural color variation and slight wetness",
+   "seconds": 2.2728093
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (99).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1022139
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (25).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1149041
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (47).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "orange with natural texture and speckles",
+   "seconds": 2.0103744
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (122).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "wrinkled, dark, sunken area",
+   "seconds": 2.2039611
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (190).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken, wrinkled areas",
+   "seconds": 2.1707879
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (104).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": false,
+   "what": "a bite taken out of the orange",
+   "seconds": 2.1470489
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (183).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural speckles and color variations",
+   "seconds": 2.3248337
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (27).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1170472
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (170).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot, just natural color variations and minor surface marks",
+   "seconds": 2.4442074
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (176).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken, wet-looking area on top",
+   "seconds": 2.2210474
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (151).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken rot area near stem",
+   "seconds": 2.1994647
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (91).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, sunken, wet areas on both pomegranates",
+   "seconds": 2.3110851
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (109).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": true,
+   "what": "dark, sunken, wet areas on strawberries",
+   "seconds": 2.3849143
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (73).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "no visible mould or rot",
+   "seconds": 2.1026603
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (146).jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "says_spoiled": false,
+   "what": "strawberries with natural speckles and stems",
+   "seconds": 2.1882137
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (194).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "dark, soft, sunken areas with visible seeds",
+   "seconds": 2.2561088
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (108).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "wet, wrinkled, dark areas",
+   "seconds": 2.2216018
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (39).jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "says_spoiled": true,
+   "what": "some strawberries show soft, sunken, dark areas indicating rot",
+   "seconds": 2.4289848
+  }
+ ]
+}

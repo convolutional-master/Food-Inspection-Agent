@@ -1,0 +1,4538 @@
+{
+ "seed": 0,
+ "dev": [
+  {
+   "kind": "goldendot",
+   "id": "20210807010048",
+   "apple": "48",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110048",
+   "apple": "48",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010048",
+   "apple": "48",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110048",
+   "apple": "48",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110048",
+   "apple": "48",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000053",
+   "apple": "53",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100053",
+   "apple": "53",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000053",
+   "apple": "53",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100053",
+   "apple": "53",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100053",
+   "apple": "53",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721000030",
+   "apple": "30",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723100030",
+   "apple": "30",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726000030",
+   "apple": "30",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728100030",
+   "apple": "30",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730100030",
+   "apple": "30",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721010033",
+   "apple": "33",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723110033",
+   "apple": "33",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726010033",
+   "apple": "33",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728110033",
+   "apple": "33",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730110033",
+   "apple": "33",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210807010047",
+   "apple": "47",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110047",
+   "apple": "47",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010047",
+   "apple": "47",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110047",
+   "apple": "47",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110047",
+   "apple": "47",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000097",
+   "apple": "97",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100097",
+   "apple": "97",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000097",
+   "apple": "97",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100097",
+   "apple": "97",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100097",
+   "apple": "97",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220803000133",
+   "apple": "133",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220805100133",
+   "apple": "133",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220808000133",
+   "apple": "133",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220810100133",
+   "apple": "133",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220812100133",
+   "apple": "133",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025010084",
+   "apple": "84",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027110084",
+   "apple": "84",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030010084",
+   "apple": "84",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101110084",
+   "apple": "84",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103110084",
+   "apple": "84",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830010059",
+   "apple": "59",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901110059",
+   "apple": "59",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904010059",
+   "apple": "59",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906110059",
+   "apple": "59",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908110059",
+   "apple": "59",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000050",
+   "apple": "50",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100050",
+   "apple": "50",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000050",
+   "apple": "50",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100050",
+   "apple": "50",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100050",
+   "apple": "50",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210920010068",
+   "apple": "68",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210922110068",
+   "apple": "68",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210925010068",
+   "apple": "68",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210927110068",
+   "apple": "68",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210929110068",
+   "apple": "68",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112010096",
+   "apple": "96",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114110096",
+   "apple": "96",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117010096",
+   "apple": "96",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119110096",
+   "apple": "96",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121110096",
+   "apple": "96",
+   "landmark": 19
+  },
+  {
+   "kind": "lemon",
+   "id": 5763,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5478,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6017,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1396,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5701,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5473,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5493,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5494,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6087,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5495,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5447,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5488,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6084,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5757,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6090,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5722,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6031,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6005,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6048,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1973,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5487,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6057,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5746,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6024,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6080,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5764,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5731,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6043,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5774,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5772,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1919,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2185,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5110,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5105,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2413,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1972,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 498,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2162,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3781,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2163,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4597,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4528,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3707,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1929,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4598,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 976,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 393,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 927,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 910,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 603,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 344,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 341,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 155,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 274,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 888,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 253,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 923,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2439,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 175,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1875,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 207,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1343,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2702,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2418,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 638,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2840,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 451,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 973,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2812,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 434,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2411,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2113,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 345,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1805,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 268,
+   "group": "clean"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-65729.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/WhatsApp Image 2024-06-21 at 11.09.40 PM (1).jpeg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/IMG-20240612-WA0102.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71193.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71080.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/6102784868896325322.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-64994.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (36)_1.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (13)_2.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68808.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68923.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/_. (6)_10.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63631.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63595.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-66416.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64125.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65942.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-65094.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240612-WA0254.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/_. (3)_4.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240613-WA0186.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6158706318047820674.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6181750922124836405.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862092.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-63959.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-65258.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-21 at 11.10.23 PM.jpeg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862791.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862918.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521915.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (91).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (59).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (163).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (14).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (71).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (4).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (144).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (143).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (179).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (45).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (64).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (20).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (182).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (13).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (168).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (137).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (176).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (52).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (151).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (192).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (57).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (43).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (118).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (95).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (77).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (178).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (169).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (84).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (128).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (7).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (99).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (25).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (47).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (122).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (190).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (104).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (183).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (27).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (170).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (176).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (151).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (91).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (109).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (73).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (146).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (194).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (108).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (39).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  }
+ ],
+ "test": [
+  {
+   "kind": "goldendot",
+   "id": "20220616010115",
+   "apple": "115",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220618110115",
+   "apple": "115",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220621010115",
+   "apple": "115",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220623110115",
+   "apple": "115",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220625110115",
+   "apple": "115",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708010024",
+   "apple": "24",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710110024",
+   "apple": "24",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713010024",
+   "apple": "24",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715110024",
+   "apple": "24",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717110024",
+   "apple": "24",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112000089",
+   "apple": "89",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114100089",
+   "apple": "89",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117000089",
+   "apple": "89",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119100089",
+   "apple": "89",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121100089",
+   "apple": "89",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000098",
+   "apple": "98",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100098",
+   "apple": "98",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000098",
+   "apple": "98",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100098",
+   "apple": "98",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100098",
+   "apple": "98",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210627110007",
+   "apple": "7",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210630010007",
+   "apple": "7",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210702110007",
+   "apple": "7",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210705010007",
+   "apple": "7",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210707010007",
+   "apple": "7",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112000085",
+   "apple": "85",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114100085",
+   "apple": "85",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117000085",
+   "apple": "85",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119100085",
+   "apple": "85",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121100085",
+   "apple": "85",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721000028",
+   "apple": "28",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723100028",
+   "apple": "28",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726000028",
+   "apple": "28",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728100028",
+   "apple": "28",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730100028",
+   "apple": "28",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210627100004",
+   "apple": "4",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210630000004",
+   "apple": "4",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210702100004",
+   "apple": "4",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210705000004",
+   "apple": "4",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210707000004",
+   "apple": "4",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708010020",
+   "apple": "20",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710110020",
+   "apple": "20",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713010020",
+   "apple": "20",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715110020",
+   "apple": "20",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717110020",
+   "apple": "20",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025000074",
+   "apple": "74",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027100074",
+   "apple": "74",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030000074",
+   "apple": "74",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101100074",
+   "apple": "74",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103100074",
+   "apple": "74",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211112000090",
+   "apple": "90",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211114100090",
+   "apple": "90",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211117000090",
+   "apple": "90",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211119100090",
+   "apple": "90",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211121100090",
+   "apple": "90",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830010060",
+   "apple": "60",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901110060",
+   "apple": "60",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904010060",
+   "apple": "60",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906110060",
+   "apple": "60",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908110060",
+   "apple": "60",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708010023",
+   "apple": "23",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710110023",
+   "apple": "23",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713010023",
+   "apple": "23",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715110023",
+   "apple": "23",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717110023",
+   "apple": "23",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025000076",
+   "apple": "76",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027100076",
+   "apple": "76",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030000076",
+   "apple": "76",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101100076",
+   "apple": "76",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103100076",
+   "apple": "76",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708010022",
+   "apple": "22",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710110022",
+   "apple": "22",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713010022",
+   "apple": "22",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715110022",
+   "apple": "22",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717110022",
+   "apple": "22",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220616000112",
+   "apple": "112",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220618100112",
+   "apple": "112",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220621000112",
+   "apple": "112",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220623100112",
+   "apple": "112",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220625100112",
+   "apple": "112",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708000015",
+   "apple": "15",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710100015",
+   "apple": "15",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713000015",
+   "apple": "15",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715100015",
+   "apple": "15",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717100015",
+   "apple": "15",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000049",
+   "apple": "49",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100049",
+   "apple": "49",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000049",
+   "apple": "49",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100049",
+   "apple": "49",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100049",
+   "apple": "49",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830010055",
+   "apple": "55",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901110055",
+   "apple": "55",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904010055",
+   "apple": "55",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906110055",
+   "apple": "55",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908110055",
+   "apple": "55",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220704010128",
+   "apple": "128",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220706110128",
+   "apple": "128",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220709010128",
+   "apple": "128",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220711110128",
+   "apple": "128",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220713110128",
+   "apple": "128",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025000077",
+   "apple": "77",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027100077",
+   "apple": "77",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030000077",
+   "apple": "77",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101100077",
+   "apple": "77",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103100077",
+   "apple": "77",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220803010143",
+   "apple": "143",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220805110143",
+   "apple": "143",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220808010143",
+   "apple": "143",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220810110143",
+   "apple": "143",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220812110143",
+   "apple": "143",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000101",
+   "apple": "101",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100101",
+   "apple": "101",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000101",
+   "apple": "101",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100101",
+   "apple": "101",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100101",
+   "apple": "101",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708000018",
+   "apple": "18",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710100018",
+   "apple": "18",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713000018",
+   "apple": "18",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715100018",
+   "apple": "18",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717100018",
+   "apple": "18",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220803010144",
+   "apple": "144",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220805110144",
+   "apple": "144",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220808010144",
+   "apple": "144",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220810110144",
+   "apple": "144",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220812110144",
+   "apple": "144",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721000026",
+   "apple": "26",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723100026",
+   "apple": "26",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726000026",
+   "apple": "26",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728100026",
+   "apple": "26",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730100026",
+   "apple": "26",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210721010035",
+   "apple": "35",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210723110035",
+   "apple": "35",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210726010035",
+   "apple": "35",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210728110035",
+   "apple": "35",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210730110035",
+   "apple": "35",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210807010045",
+   "apple": "45",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110045",
+   "apple": "45",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010045",
+   "apple": "45",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110045",
+   "apple": "45",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110045",
+   "apple": "45",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210830000051",
+   "apple": "51",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210901100051",
+   "apple": "51",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210904000051",
+   "apple": "51",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210906100051",
+   "apple": "51",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210908100051",
+   "apple": "51",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220704000121",
+   "apple": "121",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220706100121",
+   "apple": "121",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220709000121",
+   "apple": "121",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220711100121",
+   "apple": "121",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220713100121",
+   "apple": "121",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211025010083",
+   "apple": "83",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211027110083",
+   "apple": "83",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211030010083",
+   "apple": "83",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211101110083",
+   "apple": "83",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211103110083",
+   "apple": "83",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210807010044",
+   "apple": "44",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110044",
+   "apple": "44",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010044",
+   "apple": "44",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110044",
+   "apple": "44",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110044",
+   "apple": "44",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211127000102",
+   "apple": "102",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211129100102",
+   "apple": "102",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211202000102",
+   "apple": "102",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211204100102",
+   "apple": "102",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20211206100102",
+   "apple": "102",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210627100005",
+   "apple": "5",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210630000005",
+   "apple": "5",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210702100005",
+   "apple": "5",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210705000005",
+   "apple": "5",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210707000005",
+   "apple": "5",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220616000114",
+   "apple": "114",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220618100114",
+   "apple": "114",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220621000114",
+   "apple": "114",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220623100114",
+   "apple": "114",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20220625100114",
+   "apple": "114",
+   "landmark": 19
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210708000017",
+   "apple": "17",
+   "landmark": 0
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210710100017",
+   "apple": "17",
+   "landmark": 5
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210713000017",
+   "apple": "17",
+   "landmark": 10
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210715100017",
+   "apple": "17",
+   "landmark": 15
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210717100017",
+   "apple": "17",
+   "landmark": 19
+  },
+  {
+   "kind": "lemon",
+   "id": 5455,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6027,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1677,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5718,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5740,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5719,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5467,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5779,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6061,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6037,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5791,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6081,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6040,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5793,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6039,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5783,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6047,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5464,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5481,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6030,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1808,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6053,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5761,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6007,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6079,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6060,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6501,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5723,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6099,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5770,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6011,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5484,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6059,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5474,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5477,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6098,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5799,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6055,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5739,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5789,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5445,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5491,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6073,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5703,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5720,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1801,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5748,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6023,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5766,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6062,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5451,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6035,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5778,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5745,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1392,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6020,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5499,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5469,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5479,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5787,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6502,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5711,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5454,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5457,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6049,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5759,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6058,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6054,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6093,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 1690,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5497,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5486,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6056,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6070,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5776,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5792,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6025,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5446,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 5762,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 6029,
+   "group": "mould"
+  },
+  {
+   "kind": "lemon",
+   "id": 3700,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3786,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4585,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3720,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2747,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4555,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5408,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3708,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1657,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2463,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4511,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5163,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3772,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4570,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2197,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4580,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1914,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5120,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1910,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3722,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1189,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1925,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3762,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4503,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2434,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3725,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1944,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1610,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4514,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1927,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2265,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1918,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4590,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2218,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 5727,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4569,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 1658,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 3416,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 4548,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2183,
+   "group": "gangrene"
+  },
+  {
+   "kind": "lemon",
+   "id": 2820,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 273,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1824,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3343,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 633,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1845,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1615,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3387,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 264,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 780,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 254,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3341,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3334,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3362,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 390,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3391,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1317,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 883,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2782,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 893,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 918,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2896,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 5184,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3311,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 880,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 647,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1816,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 894,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 486,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 481,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 197,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 981,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1982,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3329,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2793,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 465,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1839,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 386,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 325,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2788,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1332,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 447,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 427,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 349,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 293,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3435,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 873,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 492,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 5177,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3324,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1367,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1844,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1826,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1341,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 5193,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 5168,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2424,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 879,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1858,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2263,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 387,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3375,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2312,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2436,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1943,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 951,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2127,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 778,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 289,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1351,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 202,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2417,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 1846,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 875,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 2497,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 336,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 340,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 975,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 291,
+   "group": "clean"
+  },
+  {
+   "kind": "lemon",
+   "id": 3394,
+   "group": "clean"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-69556.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-66208.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-69539.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-66167.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-65735.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-69578.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-66107.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-69641.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71220.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-65030.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-65029.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71155.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-69221.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71227.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/6102784868896325429.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-68504.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-69871.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-69702.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (46)_2.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (4)_45.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (30)_3.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-66728.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/msg5170347760-69895.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Fresh/_. (39)_3.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68936.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/6097990237990009910.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68930.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-65603.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68892.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/6097990237990009906.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68834.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Banana/Rotten/msg5170347760-68977.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63753.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63638.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63788.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63496.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-66407.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63682.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63781.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Fresh/msg5170347760-63747.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/6150065028531862733.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/6150065028531862687.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64753.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64775.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/6150065028531862713.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64756.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64127.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Grape/Rotten/msg5170347760-64774.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/msg5170347760-63037.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240615-WA0053.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240615-WA0005.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240615-WA0011.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240612-WA0332.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/msg5170347760-63014.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/_. (4)_1.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Fresh/IMG-20240615-WA0105.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6184002721938521848.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/msg5170347760-68705.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862040.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862099.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6158706318047820662.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6150065028531862093.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/6184002721938521754.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Mango/Rotten/msg5170347760-68691.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Mango"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-69443.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-22 at 10.37.49 PM.jpeg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-63173.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-65205.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-69481.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-22 at 10.37.42 PM.jpeg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/WhatsApp Image 2024-06-22 at 10.37.44 PM.jpeg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Fresh/msg5170347760-65572.jpg",
+   "spoiled": false,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6158706318047820722.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521917.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6174559330100165430.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521930.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6184002721938521890.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862875.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862921.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Orange/Rotten/6150065028531862787.jpg",
+   "spoiled": true,
+   "group": "fruitvision/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (36).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (26).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (133).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (162).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (200).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (66).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (58).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshApple/FreshApple (83).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (58).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (115).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (165).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (196).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (185).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (103).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (112).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenApple/RottenApple (129).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Apple"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (118).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (22).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (10).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (88).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (86).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (152).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (61).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshBanana/FreshBanana (115).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (191).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (165).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (105).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (7).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (140).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (11).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (130).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenBanana/RottenBanana (117).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Banana"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (24).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (122).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (115).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (129).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (131).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (87).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (125).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGrape/FreshGrape (158).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (22).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (120).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (68).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (59).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (166).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (193).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (63).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGrape/RottenGrape (23).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Grape"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (188).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (35).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (20).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (159).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (131).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (108).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (137).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshGuava/FreshGuava (49).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (168).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (9).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (24).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (26).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (13).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (169).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (124).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenGuava/RottenGuava (25).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Guava"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (27).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (67).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (70).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (37).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (176).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (125).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (199).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshJujube/FreshJujube (75).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (140).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (149).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (121).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (9).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (54).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (131).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (99).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenJujube/RottenJujube (4).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Jujube"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (51).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (11).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (115).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (6).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (42).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (158).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (75).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshOrange/FreshOrange (182).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (112).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (92).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (196).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (34).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (26).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (8).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (152).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenOrange/RottenOrange (166).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Orange"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (42).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (158).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (9).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (115).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (149).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (28).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (24).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshPomegranate/FreshPomegranate (10).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (79).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (171).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (94).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (86).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (140).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (115).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (21).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenPomegranate/RottenPomegranate (24).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Pomegranate"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (27).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (37).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (25).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (168).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (41).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (85).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (131).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/FreshStrawberry/FreshStrawberry (74).jpg",
+   "spoiled": false,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (83).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (99).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (124).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (107).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (162).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (47).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (44).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  },
+  {
+   "kind": "fruit",
+   "id": "fresh_rotten_fruits/Original Image/RottenStrawberry/RottenStrawberry (123).jpg",
+   "spoiled": true,
+   "group": "fresh_rotten/Strawberry"
+  }
+ ]
+}

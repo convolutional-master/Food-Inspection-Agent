@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+# dataset photos and models: not redistributed
+datasets/*
+!datasets/README.txt
+*.safetensors
+*.onnx
+*.pt
+# anything generated that shows dataset or user photos
+results/*/
+docs/screenshots/*
+!docs/screenshots/results.png
+!docs/screenshots/results_dark.png

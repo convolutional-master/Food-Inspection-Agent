@@ -1,0 +1,3610 @@
+{
+ "n": 50,
+ "reference_date": "2026-12-30",
+ "summary": {
+  "llava_full": {
+   "n": 50,
+   "exact": 0.32,
+   "digits": 0.38,
+   "cer": 0.13973015873015873,
+   "same_date": 0.38,
+   "sec_per_photo": 3.805087752342224
+  },
+  "fixed_pipeline": {
+   "n": 50,
+   "exact": 0.7,
+   "digits": 0.72,
+   "cer": 0.17205555555555554,
+   "same_date": 0.72,
+   "sec_per_photo": 12.05489882218933,
+   "date_box_found": 0.92,
+   "date_box_on_label": 0.64
+  },
+  "ocr_only": {
+   "n": 50,
+   "exact": 0.54,
+   "digits": 0.62,
+   "cer": 0.3336984126984127,
+   "same_date": 0.62,
+   "sec_per_photo": 7.866926000000001
+  },
+  "qwen_full": {
+   "n": 50,
+   "exact": 0.92,
+   "digits": 1.0,
+   "cer": 0.024,
+   "same_date": 1.0,
+   "sec_per_photo": 2.286836953163147
+  },
+  "llava_true_crop": {
+   "n": 50,
+   "exact": 0.96,
+   "digits": 0.96,
+   "cer": 0.004,
+   "same_date": 0.96,
+   "sec_per_photo": 4.254994521141052
+  }
+ },
+ "rows": [
+  {
+   "source": "test_00002.jpg",
+   "answer": "11/11/21",
+   "size": [
+    1350,
+    1802
+   ],
+   "pred": {
+    "llava_full": "11/11/21",
+    "fixed_pipeline": "11/11/21",
+    "ocr_only": "",
+    "qwen_full": "11/11/21",
+    "llava_true_crop": "11/11/21"
+   },
+   "sec": {
+    "llava_full": 1.7990672588348389,
+    "fixed_pipeline": 9.665623974990844,
+    "ocr_only": 8.110199999999999,
+    "qwen_full": 1.4087409973144531,
+    "llava_true_crop": 1.029222011566162
+   },
+   "pipeline": {
+    "source": "full",
+    "box": null,
+    "crop_box": null,
+    "ocr_text": "",
+    "n_boxes": 16,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00015.jpg",
+   "answer": "05/2022",
+   "size": [
+    983,
+    1311
+   ],
+   "pred": {
+    "llava_full": "05.2022",
+    "fixed_pipeline": "05/2022",
+    "ocr_only": "05/2022",
+    "qwen_full": "05/2022",
+    "llava_true_crop": "05/2022"
+   },
+   "sec": {
+    "llava_full": 0.974428653717041,
+    "fixed_pipeline": 7.153479772567749,
+    "ocr_only": 5.9435,
+    "qwen_full": 4.135905027389526,
+    "llava_true_crop": 1.7443583011627197
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     393,
+     890,
+     580,
+     939
+    ],
+    "crop_box": [
+     206,
+     703,
+     767,
+     1126
+    ],
+    "ocr_text": "EXP05/2022",
+    "n_boxes": 14,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.14285714285714285,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00042.jpg",
+   "answer": "2021.08.21",
+   "size": [
+    1384,
+    1038
+   ],
+   "pred": {
+    "llava_full": "2021.08.21",
+    "fixed_pipeline": "2021.08.21",
+    "ocr_only": "",
+    "qwen_full": "2021.08.21",
+    "llava_true_crop": "2021.08.21"
+   },
+   "sec": {
+    "llava_full": 5.406476259231567,
+    "fixed_pipeline": 14.448776443099977,
+    "ocr_only": 10.600100000000001,
+    "qwen_full": 2.208885431289673,
+    "llava_true_crop": 7.142563581466675
+   },
+   "pipeline": {
+    "source": "full",
+    "box": null,
+    "crop_box": null,
+    "ocr_text": "",
+    "n_boxes": 13,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00064.jpg",
+   "answer": "JUN 2023",
+   "size": [
+    957,
+    733
+   ],
+   "pred": {
+    "llava_full": "JUN 2023",
+    "fixed_pipeline": "JUN 2023",
+    "ocr_only": "JUN 2023",
+    "qwen_full": "JUN 2023",
+    "llava_true_crop": "JUN 2023"
+   },
+   "sec": {
+    "llava_full": 0.8690617084503174,
+    "fixed_pipeline": 6.663389967346191,
+    "ocr_only": 5.2059,
+    "qwen_full": 2.3808765411376953,
+    "llava_true_crop": 1.3241982460021973
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     657,
+     579,
+     767,
+     607
+    ],
+    "crop_box": [
+     547,
+     469,
+     877,
+     717
+    ],
+    "ocr_text": "JUN 2023",
+    "n_boxes": 23,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00076.jpg",
+   "answer": "21.01.22",
+   "size": [
+    903,
+    1202
+   ],
+   "pred": {
+    "llava_full": "21.01.22",
+    "fixed_pipeline": "21.01.22",
+    "ocr_only": "21.01.22",
+    "qwen_full": "21.01.22",
+    "llava_true_crop": "21.01.22"
+   },
+   "sec": {
+    "llava_full": 2.818030595779419,
+    "fixed_pipeline": 8.50794848022461,
+    "ocr_only": 5.065600000000001,
+    "qwen_full": 1.2580692768096924,
+    "llava_true_crop": 4.91849684715271
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     164,
+     430,
+     513,
+     491
+    ],
+    "crop_box": [
+     0,
+     81,
+     862,
+     840
+    ],
+    "ocr_text": "Best Before: 21.01.22",
+    "n_boxes": 29,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00096.jpg",
+   "answer": "2021.01.07",
+   "size": [
+    1126,
+    1501
+   ],
+   "pred": {
+    "llava_full": "2021.02.07",
+    "fixed_pipeline": "2021.01.07",
+    "ocr_only": "2021.01.07",
+    "qwen_full": "2021.01.07",
+    "llava_true_crop": "2021.01.07"
+   },
+   "sec": {
+    "llava_full": 3.9001965522766113,
+    "fixed_pipeline": 11.456648169708252,
+    "ocr_only": 5.646199999999999,
+    "qwen_full": 2.298640251159668,
+    "llava_true_crop": 5.510640621185303
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     339,
+     921,
+     500,
+     989
+    ],
+    "crop_box": [
+     178,
+     760,
+     661,
+     1150
+    ],
+    "ocr_text": "2021.01.07",
+    "n_boxes": 7,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00098.jpg",
+   "answer": "25 08 2023",
+   "size": [
+    917,
+    1222
+   ],
+   "pred": {
+    "llava_full": "05 08 2022",
+    "fixed_pipeline": "25 08 2023",
+    "ocr_only": "25082023",
+    "qwen_full": "25 08 2023",
+    "llava_true_crop": "25 08 2023"
+   },
+   "sec": {
+    "llava_full": 3.297046661376953,
+    "fixed_pipeline": 6.070156777954102,
+    "ocr_only": 2.5936,
+    "qwen_full": 1.4825828075408936,
+    "llava_true_crop": 4.557978391647339
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     339,
+     786,
+     517,
+     831
+    ],
+    "crop_box": [
+     161,
+     608,
+     695,
+     1009
+    ],
+    "ocr_text": "25082023",
+    "n_boxes": 3,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.2,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00102.jpg",
+   "answer": "2023.10.15",
+   "size": [
+    1053,
+    1405
+   ],
+   "pred": {
+    "llava_full": "2023 10 15",
+    "fixed_pipeline": "2023.10.15",
+    "ocr_only": "2023.10",
+    "qwen_full": "2023.10.15",
+    "llava_true_crop": "2023.10.15"
+   },
+   "sec": {
+    "llava_full": 3.0082263946533203,
+    "fixed_pipeline": 13.743964459609986,
+    "ocr_only": 8.3497,
+    "qwen_full": 2.1353859901428223,
+    "llava_true_crop": 7.166962146759033
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     362,
+     935,
+     571,
+     990
+    ],
+    "crop_box": [
+     153,
+     726,
+     780,
+     1199
+    ],
+    "ocr_text": "B.B.2023.10",
+    "n_boxes": 38,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.3,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00104.jpg",
+   "answer": "11/08/23",
+   "size": [
+    1016,
+    1355
+   ],
+   "pred": {
+    "llava_full": "11/08/25",
+    "fixed_pipeline": "2022.02.20",
+    "ocr_only": "031595",
+    "qwen_full": "11/08/23",
+    "llava_true_crop": "11/08/23"
+   },
+   "sec": {
+    "llava_full": 2.869851589202881,
+    "fixed_pipeline": 19.14590531463623,
+    "ocr_only": 13.7712,
+    "qwen_full": 1.9928462505340576,
+    "llava_true_crop": 7.020488500595093
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     283,
+     489,
+     361,
+     524
+    ],
+    "crop_box": [
+     205,
+     411,
+     439,
+     602
+    ],
+    "ocr_text": "(031595-6281",
+    "n_boxes": 68,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00143.jpg",
+   "answer": "2025-11-30",
+   "size": [
+    1536,
+    2048
+   ],
+   "pred": {
+    "llava_full": "2020-12-03",
+    "fixed_pipeline": "2025-11-30",
+    "ocr_only": "2025-11-30",
+    "qwen_full": "2025-11-30",
+    "llava_true_crop": "2025-11-30"
+   },
+   "sec": {
+    "llava_full": 3.0512499809265137,
+    "fixed_pipeline": 20.58925563583374,
+    "ocr_only": 14.8976,
+    "qwen_full": 2.276646852493286,
+    "llava_true_crop": 5.342750787734985
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     814,
+     636,
+     1158,
+     703
+    ],
+    "crop_box": [
+     470,
+     292,
+     1502,
+     1047
+    ],
+    "ocr_text": "2025-11-30",
+    "n_boxes": 52,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.4,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00144.jpg",
+   "answer": "21.03.25",
+   "size": [
+    1408,
+    1876
+   ],
+   "pred": {
+    "llava_full": "21.02.2022",
+    "fixed_pipeline": "21.03.2023",
+    "ocr_only": "21.03.25",
+    "qwen_full": "21.03.25",
+    "llava_true_crop": "21.03.25"
+   },
+   "sec": {
+    "llava_full": 3.6824610233306885,
+    "fixed_pipeline": 9.410165831375123,
+    "ocr_only": 5.736800000000001,
+    "qwen_full": 1.868114948272705,
+    "llava_true_crop": 1.824329137802124
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     611,
+     703,
+     984,
+     836
+    ],
+    "crop_box": [
+     238,
+     330,
+     1357,
+     1209
+    ],
+    "ocr_text": "21.03.25OA6b",
+    "n_boxes": 6,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.375,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00151.jpg",
+   "answer": "09/09/2021",
+   "size": [
+    1055,
+    1406
+   ],
+   "pred": {
+    "llava_full": "08/09/2021",
+    "fixed_pipeline": "09/09/2021",
+    "ocr_only": "09/09/2021",
+    "qwen_full": "09/09/2021",
+    "llava_true_crop": "09/09/2021"
+   },
+   "sec": {
+    "llava_full": 5.330220699310303,
+    "fixed_pipeline": 15.855531214523314,
+    "ocr_only": 11.601299999999998,
+    "qwen_full": 1.7226324081420898,
+    "llava_true_crop": 3.9826979637145996
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     313,
+     875,
+     525,
+     928
+    ],
+    "crop_box": [
+     101,
+     663,
+     737,
+     1140
+    ],
+    "ocr_text": "09/09/2021",
+    "n_boxes": 56,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00210.jpg",
+   "answer": "28.04.2021",
+   "size": [
+    999,
+    1332
+   ],
+   "pred": {
+    "llava_full": "29.04.2021",
+    "fixed_pipeline": "28.04.2021",
+    "ocr_only": "28.04.2021",
+    "qwen_full": "28.04.2021",
+    "llava_true_crop": "28.04.2021"
+   },
+   "sec": {
+    "llava_full": 2.9790804386138916,
+    "fixed_pipeline": 22.08793254966736,
+    "ocr_only": 16.171200000000002,
+    "qwen_full": 2.015533208847046,
+    "llava_true_crop": 6.22930908203125
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     422,
+     785,
+     551,
+     821
+    ],
+    "crop_box": [
+     293,
+     656,
+     680,
+     950
+    ],
+    "ocr_text": "28.04.2021",
+    "n_boxes": 63,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00224.jpg",
+   "answer": "2022.06.15",
+   "size": [
+    933,
+    1244
+   ],
+   "pred": {
+    "llava_full": "2022.06.15",
+    "fixed_pipeline": "2022.06.15",
+    "ocr_only": "2022.06.15",
+    "qwen_full": "2022.06.15까지",
+    "llava_true_crop": "2022.06.15"
+   },
+   "sec": {
+    "llava_full": 3.426856756210327,
+    "fixed_pipeline": 10.465305318450927,
+    "ocr_only": 6.1696,
+    "qwen_full": 3.893195629119873,
+    "llava_true_crop": 3.8837032318115234
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     412,
+     425,
+     719,
+     487
+    ],
+    "crop_box": [
+     105,
+     118,
+     933,
+     794
+    ],
+    "ocr_text": "2022.06.15TIE25",
+    "n_boxes": 12,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00250.jpg",
+   "answer": "06/12/2021",
+   "size": [
+    550,
+    733
+   ],
+   "pred": {
+    "llava_full": "08/12/2021",
+    "fixed_pipeline": "06/12/2021",
+    "ocr_only": "06/12/2021",
+    "qwen_full": "06/12/2021",
+    "llava_true_crop": "06/12/2021"
+   },
+   "sec": {
+    "llava_full": 6.345738172531128,
+    "fixed_pipeline": 8.375162567138672,
+    "ocr_only": 4.164,
+    "qwen_full": 1.332331895828247,
+    "llava_true_crop": 1.6122863292694092
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     177,
+     376,
+     297,
+     401
+    ],
+    "crop_box": [
+     57,
+     256,
+     417,
+     521
+    ],
+    "ocr_text": "06/12/2021",
+    "n_boxes": 10,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00257.jpg",
+   "answer": "2021.09.29",
+   "size": [
+    756,
+    1008
+   ],
+   "pred": {
+    "llava_full": "2021.09.28",
+    "fixed_pipeline": "2021.09.29",
+    "ocr_only": "2021.09.29",
+    "qwen_full": "2021.09.29",
+    "llava_true_crop": "2021.09.29"
+   },
+   "sec": {
+    "llava_full": 3.4752862453460693,
+    "fixed_pipeline": 13.404766070175171,
+    "ocr_only": 9.3018,
+    "qwen_full": 1.9767720699310303,
+    "llava_true_crop": 4.162562608718872
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     282,
+     435,
+     476,
+     481
+    ],
+    "crop_box": [
+     88,
+     241,
+     670,
+     675
+    ],
+    "ocr_text": "2021.09.29",
+    "n_boxes": 23,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00266.jpg",
+   "answer": "2022.01.04",
+   "size": [
+    776,
+    1035
+   ],
+   "pred": {
+    "llava_full": "2022.01.04",
+    "fixed_pipeline": "2022.01.04",
+    "ocr_only": "801005",
+    "qwen_full": "2022.01.04",
+    "llava_true_crop": "2022.01.04"
+   },
+   "sec": {
+    "llava_full": 5.835162162780762,
+    "fixed_pipeline": 13.078638194656373,
+    "ocr_only": 8.9411,
+    "qwen_full": 1.4682292938232422,
+    "llava_true_crop": 1.3907499313354492
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     276,
+     900,
+     418,
+     937
+    ],
+    "crop_box": [
+     134,
+     758,
+     560,
+     1035
+    ],
+    "ocr_text": "801005\"960038",
+    "n_boxes": 26,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.7,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00267.jpg",
+   "answer": "2022.12.01",
+   "size": [
+    991,
+    1321
+   ],
+   "pred": {
+    "llava_full": "2022.12.01",
+    "fixed_pipeline": "2022.12.01",
+    "ocr_only": "2022.12.01",
+    "qwen_full": "2022.12.01",
+    "llava_true_crop": "2022.12.01"
+   },
+   "sec": {
+    "llava_full": 1.6434791088104248,
+    "fixed_pipeline": 11.487891932296753,
+    "ocr_only": 6.2858,
+    "qwen_full": 3.557992458343506,
+    "llava_true_crop": 4.2119057178497314
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     458,
+     865,
+     625,
+     913
+    ],
+    "crop_box": [
+     291,
+     698,
+     792,
+     1080
+    ],
+    "ocr_text": "2022.12.01",
+    "n_boxes": 11,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00289.jpg",
+   "answer": "09.03.2020",
+   "size": [
+    1013,
+    1351
+   ],
+   "pred": {
+    "llava_full": "09/03/2022",
+    "fixed_pipeline": "09.03.2020",
+    "ocr_only": "09.03.2020",
+    "qwen_full": "09.03.2020",
+    "llava_true_crop": "09.03.2020"
+   },
+   "sec": {
+    "llava_full": 5.792365550994873,
+    "fixed_pipeline": 13.810358975982666,
+    "ocr_only": 9.6661,
+    "qwen_full": 1.5369839668273926,
+    "llava_true_crop": 9.102808475494385
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     434,
+     950,
+     595,
+     994
+    ],
+    "crop_box": [
+     273,
+     789,
+     756,
+     1155
+    ],
+    "ocr_text": "09.03.2020",
+    "n_boxes": 35,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.3,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00311.jpg",
+   "answer": "2021.06.21",
+   "size": [
+    1011,
+    1348
+   ],
+   "pred": {
+    "llava_full": "2021.06.04",
+    "fixed_pipeline": "2021.06.21",
+    "ocr_only": "2021.06.21",
+    "qwen_full": "2021.06.21",
+    "llava_true_crop": "2021.06.21"
+   },
+   "sec": {
+    "llava_full": 6.993563890457153,
+    "fixed_pipeline": 8.799247896575928,
+    "ocr_only": 4.8324,
+    "qwen_full": 3.1013503074645996,
+    "llava_true_crop": 5.219189882278442
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     224,
+     382,
+     406,
+     435
+    ],
+    "crop_box": [
+     42,
+     200,
+     588,
+     617
+    ],
+    "ocr_text": "2021.06.21",
+    "n_boxes": 12,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.2,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00318.jpg",
+   "answer": "2021.11.11",
+   "size": [
+    737,
+    982
+   ],
+   "pred": {
+    "llava_full": "2021.11.11",
+    "fixed_pipeline": "2021.11.11",
+    "ocr_only": "2021.11.11",
+    "qwen_full": "2021.11.11",
+    "llava_true_crop": "2021.11.11"
+   },
+   "sec": {
+    "llava_full": 5.850868225097656,
+    "fixed_pipeline": 16.77711017341614,
+    "ocr_only": 10.774700000000001,
+    "qwen_full": 2.1876094341278076,
+    "llava_true_crop": 4.72809100151062
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     205,
+     665,
+     363,
+     693
+    ],
+    "crop_box": [
+     47,
+     507,
+     521,
+     851
+    ],
+    "ocr_text": "2021.11.11",
+    "n_boxes": 23,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00324.jpg",
+   "answer": "2022 08 03",
+   "size": [
+    740,
+    967
+   ],
+   "pred": {
+    "llava_full": "2022.08.02",
+    "fixed_pipeline": "2022 08 03",
+    "ocr_only": "20220803",
+    "qwen_full": "2022 08 03",
+    "llava_true_crop": "2022 08 03"
+   },
+   "sec": {
+    "llava_full": 5.5785815715789795,
+    "fixed_pipeline": 8.320595935440064,
+    "ocr_only": 4.146100000000001,
+    "qwen_full": 2.515144109725952,
+    "llava_true_crop": 4.109544992446899
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     299,
+     367,
+     457,
+     421
+    ],
+    "crop_box": [
+     141,
+     209,
+     615,
+     579
+    ],
+    "ocr_text": "20220803",
+    "n_boxes": 12,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.3,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00339.jpg",
+   "answer": "2021.06.13",
+   "size": [
+    1010,
+    1347
+   ],
+   "pred": {
+    "llava_full": "2021.06.15",
+    "fixed_pipeline": "2021.06.18",
+    "ocr_only": "2021.06.13",
+    "qwen_full": "2021.06.13",
+    "llava_true_crop": "2021.06.13"
+   },
+   "sec": {
+    "llava_full": 6.558230400085449,
+    "fixed_pipeline": 13.49599420928955,
+    "ocr_only": 7.449,
+    "qwen_full": 3.729929208755493,
+    "llava_true_crop": 4.335189342498779
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     251,
+     403,
+     441,
+     453
+    ],
+    "crop_box": [
+     61,
+     213,
+     631,
+     643
+    ],
+    "ocr_text": "2021.06.13",
+    "n_boxes": 21,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00342.jpg",
+   "answer": "04.08",
+   "size": [
+    1536,
+    2048
+   ],
+   "pred": {
+    "llava_full": "04.04",
+    "fixed_pipeline": "2022.02.08",
+    "ocr_only": "1251",
+    "qwen_full": "04.08",
+    "llava_true_crop": "04.08"
+   },
+   "sec": {
+    "llava_full": 3.1157386302948,
+    "fixed_pipeline": 12.074069190979003,
+    "ocr_only": 7.4135,
+    "qwen_full": 3.158357620239258,
+    "llava_true_crop": 3.650207042694092
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     56,
+     778,
+     152,
+     1408
+    ],
+    "crop_box": [
+     0,
+     148,
+     782,
+     2038
+    ],
+    "ocr_text": "125165",
+    "n_boxes": 7,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.2,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.2,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00363.jpg",
+   "answer": "21.11.03",
+   "size": [
+    1027,
+    1370
+   ],
+   "pred": {
+    "llava_full": "21.11.03",
+    "fixed_pipeline": "21.11.03",
+    "ocr_only": "21,11.03",
+    "qwen_full": "21.11.03",
+    "llava_true_crop": "21.11.03"
+   },
+   "sec": {
+    "llava_full": 4.288212776184082,
+    "fixed_pipeline": 15.017281927108765,
+    "ocr_only": 9.0515,
+    "qwen_full": 3.2144775390625,
+    "llava_true_crop": 5.723153829574585
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     352,
+     862,
+     574,
+     941
+    ],
+    "crop_box": [
+     130,
+     640,
+     796,
+     1163
+    ],
+    "ocr_text": "21,11.03",
+    "n_boxes": 19,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.125,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00367.jpg",
+   "answer": "2022.09.25",
+   "size": [
+    1034,
+    1379
+   ],
+   "pred": {
+    "llava_full": "2022.09.25",
+    "fixed_pipeline": "2025/04/26",
+    "ocr_only": "580126",
+    "qwen_full": "2022.09.25",
+    "llava_true_crop": "2022.09.25"
+   },
+   "sec": {
+    "llava_full": 5.97900390625,
+    "fixed_pipeline": 20.000966841888427,
+    "ocr_only": 14.004700000000001,
+    "qwen_full": 3.691267251968384,
+    "llava_true_crop": 4.895349979400635
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     578,
+     913,
+     664,
+     951
+    ],
+    "crop_box": [
+     492,
+     827,
+     750,
+     1037
+    ],
+    "ocr_text": "580126",
+    "n_boxes": 48,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.8,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00395.jpg",
+   "answer": "2022.07.13",
+   "size": [
+    1033,
+    1378
+   ],
+   "pred": {
+    "llava_full": "2022.07.13",
+    "fixed_pipeline": "2022.07.13",
+    "ocr_only": "2022.07.13",
+    "qwen_full": "2022.07.13",
+    "llava_true_crop": "2022.07.13"
+   },
+   "sec": {
+    "llava_full": 2.9385838508605957,
+    "fixed_pipeline": 11.173048251342774,
+    "ocr_only": 7.3656999999999995,
+    "qwen_full": 2.046025276184082,
+    "llava_true_crop": 3.644744634628296
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     259,
+     882,
+     469,
+     945
+    ],
+    "crop_box": [
+     49,
+     672,
+     679,
+     1155
+    ],
+    "ocr_text": "2022.07.13A",
+    "n_boxes": 21,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00409.jpg",
+   "answer": "11 12 2021",
+   "size": [
+    1265,
+    948
+   ],
+   "pred": {
+    "llava_full": "11 12 2021",
+    "fixed_pipeline": "11 12 2021",
+    "ocr_only": "11122021",
+    "qwen_full": "11 12 2021",
+    "llava_true_crop": "11 12 2021"
+   },
+   "sec": {
+    "llava_full": 3.639380931854248,
+    "fixed_pipeline": 14.896407349777222,
+    "ocr_only": 9.1682,
+    "qwen_full": 2.060648202896118,
+    "llava_true_crop": 6.956955671310425
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     866,
+     508,
+     1002,
+     554
+    ],
+    "crop_box": [
+     730,
+     372,
+     1138,
+     690
+    ],
+    "ocr_text": "11122021",
+    "n_boxes": 41,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00415.jpg",
+   "answer": "2023.01.04",
+   "size": [
+    773,
+    996
+   ],
+   "pred": {
+    "llava_full": "2022.01.04",
+    "fixed_pipeline": "2023.01.04",
+    "ocr_only": "2023.01.04",
+    "qwen_full": "2023.01.04",
+    "llava_true_crop": "2022.01.04"
+   },
+   "sec": {
+    "llava_full": 2.9914708137512207,
+    "fixed_pipeline": 5.47498945388794,
+    "ocr_only": 2.0091,
+    "qwen_full": 1.395371675491333,
+    "llava_true_crop": 4.199233770370483
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     216,
+     578,
+     448,
+     612
+    ],
+    "crop_box": [
+     0,
+     346,
+     680,
+     844
+    ],
+    "ocr_text": "2023.01.04",
+    "n_boxes": 2,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    }
+   }
+  },
+  {
+   "source": "test_00431.jpg",
+   "answer": "28 08 2022",
+   "size": [
+    1327,
+    888
+   ],
+   "pred": {
+    "llava_full": "28 02 2022",
+    "fixed_pipeline": "2025/04/20",
+    "ocr_only": "10.56",
+    "qwen_full": "28 08 2022 PX",
+    "llava_true_crop": "28 03 2022"
+   },
+   "sec": {
+    "llava_full": 2.9961137771606445,
+    "fixed_pipeline": 11.569875070190431,
+    "ocr_only": 6.1641,
+    "qwen_full": 1.6470491886138916,
+    "llava_true_crop": 8.08031415939331
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     160,
+     519,
+     453,
+     564
+    ],
+    "crop_box": [
+     0,
+     226,
+     746,
+     857
+    ],
+    "ocr_text": "Net Weight:10.56 oz(300g)",
+    "n_boxes": 23,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.8,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.9,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.3,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    }
+   }
+  },
+  {
+   "source": "test_00445.jpg",
+   "answer": "2022.02.19",
+   "size": [
+    766,
+    1022
+   ],
+   "pred": {
+    "llava_full": "2022.02.18",
+    "fixed_pipeline": "2022.02.19",
+    "ocr_only": "2022.02",
+    "qwen_full": "2022.02.19",
+    "llava_true_crop": "2022.02.19"
+   },
+   "sec": {
+    "llava_full": 2.9891357421875,
+    "fixed_pipeline": 6.09008194656372,
+    "ocr_only": 2.5896999999999997,
+    "qwen_full": 1.5075006484985352,
+    "llava_true_crop": 4.6887712478637695
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     195,
+     644,
+     411,
+     693
+    ],
+    "crop_box": [
+     0,
+     428,
+     627,
+     909
+    ],
+    "ocr_text": "2022.02.197双",
+    "n_boxes": 6,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.3,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00454.jpg",
+   "answer": "2021.08.19",
+   "size": [
+    756,
+    1008
+   ],
+   "pred": {
+    "llava_full": "2021.04.13",
+    "fixed_pipeline": "2021.08.19",
+    "ocr_only": "2021.08.19",
+    "qwen_full": "2021.08.19",
+    "llava_true_crop": "2021.08.19"
+   },
+   "sec": {
+    "llava_full": 3.8892176151275635,
+    "fixed_pipeline": 18.826617473220825,
+    "ocr_only": 13.3111,
+    "qwen_full": 1.2794146537780762,
+    "llava_true_crop": 5.959475755691528
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     350,
+     561,
+     469,
+     602
+    ],
+    "crop_box": [
+     231,
+     442,
+     588,
+     721
+    ],
+    "ocr_text": "2021.08.19",
+    "n_boxes": 38,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.2,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00484.jpg",
+   "answer": "2021.07.10",
+   "size": [
+    2016,
+    1512
+   ],
+   "pred": {
+    "llava_full": "2021.07.18",
+    "fixed_pipeline": "2021.07.10",
+    "ocr_only": "2021.07.10",
+    "qwen_full": "2021.07.10",
+    "llava_true_crop": "2021.07.10"
+   },
+   "sec": {
+    "llava_full": 3.00268292427063,
+    "fixed_pipeline": 9.193254037857056,
+    "ocr_only": 4.7835,
+    "qwen_full": 2.3063290119171143,
+    "llava_true_crop": 3.426055669784546
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     824,
+     737,
+     1097,
+     841
+    ],
+    "crop_box": [
+     551,
+     464,
+     1370,
+     1114
+    ],
+    "ocr_text": "2021.07.10",
+    "n_boxes": 6,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00489.jpg",
+   "answer": "2021.02.16",
+   "size": [
+    756,
+    1008
+   ],
+   "pred": {
+    "llava_full": "2021.02.16",
+    "fixed_pipeline": "2021.02.16",
+    "ocr_only": "2021.02.16",
+    "qwen_full": "2021.02.16",
+    "llava_true_crop": "2021.02.16"
+   },
+   "sec": {
+    "llava_full": 2.961172103881836,
+    "fixed_pipeline": 7.7169369796752925,
+    "ocr_only": 2.2929,
+    "qwen_full": 1.4709956645965576,
+    "llava_true_crop": 7.880871057510376
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     274,
+     364,
+     434,
+     410
+    ],
+    "crop_box": [
+     114,
+     204,
+     594,
+     570
+    ],
+    "ocr_text": "2021.02.16",
+    "n_boxes": 3,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00498.jpg",
+   "answer": "MAR/01/22",
+   "size": [
+    1536,
+    2048
+   ],
+   "pred": {
+    "llava_full": "MAR 01 22",
+    "fixed_pipeline": "2025/09/01",
+    "ocr_only": "220221",
+    "qwen_full": "MAR/01/22",
+    "llava_true_crop": "MAR/01/22"
+   },
+   "sec": {
+    "llava_full": 2.7032816410064697,
+    "fixed_pipeline": 12.594292914199828,
+    "ocr_only": 9.164299999999999,
+    "qwen_full": 1.569596529006958,
+    "llava_true_crop": 2.0799593925476074
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     615,
+     1558,
+     852,
+     1600
+    ],
+    "crop_box": [
+     378,
+     1321,
+     1089,
+     1837
+    ],
+    "ocr_text": "220221",
+    "n_boxes": 30,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2222222222222222,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.7777777777777778,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.7777777777777778,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00506.jpg",
+   "answer": "2021.06.30",
+   "size": [
+    867,
+    1157
+   ],
+   "pred": {
+    "llava_full": "2021.08.30",
+    "fixed_pipeline": "2021.06.30",
+    "ocr_only": "1043",
+    "qwen_full": "2021.06.30",
+    "llava_true_crop": "2021.06.30"
+   },
+   "sec": {
+    "llava_full": 2.9158315658569336,
+    "fixed_pipeline": 14.770399977493286,
+    "ocr_only": 9.3668,
+    "qwen_full": 1.308565378189087,
+    "llava_true_crop": 4.341138124465942
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     252,
+     633,
+     454,
+     663
+    ],
+    "crop_box": [
+     50,
+     431,
+     656,
+     865
+    ],
+    "ocr_text": "8\"801043\"005814\"",
+    "n_boxes": 32,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.7,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00517.jpg",
+   "answer": "2021 02 09",
+   "size": [
+    1360,
+    1020
+   ],
+   "pred": {
+    "llava_full": "2021.06.08",
+    "fixed_pipeline": "2021.02.09",
+    "ocr_only": "2021 02 09",
+    "qwen_full": "2021 02 09",
+    "llava_true_crop": "2021 02 09"
+   },
+   "sec": {
+    "llava_full": 2.9506685733795166,
+    "fixed_pipeline": 7.191367476272584,
+    "ocr_only": 3.7078,
+    "qwen_full": 1.914191722869873,
+    "llava_true_crop": 3.9998717308044434
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     563,
+     756,
+     802,
+     834
+    ],
+    "crop_box": [
+     324,
+     517,
+     1041,
+     1020
+    ],
+    "ocr_text": "2021 02 09",
+    "n_boxes": 7,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.4,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00524.jpg",
+   "answer": "18/04/21",
+   "size": [
+    1045,
+    784
+   ],
+   "pred": {
+    "llava_full": "11/04/21",
+    "fixed_pipeline": "2021/05/09",
+    "ocr_only": "10-2151",
+    "qwen_full": "18 / 04 / 21",
+    "llava_true_crop": "18/04/21"
+   },
+   "sec": {
+    "llava_full": 2.916415214538574,
+    "fixed_pipeline": 17.71506882133484,
+    "ocr_only": 14.1494,
+    "qwen_full": 1.335266351699829,
+    "llava_true_crop": 2.3463194370269775
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     678,
+     412,
+     704,
+     463
+    ],
+    "crop_box": [
+     627,
+     361,
+     755,
+     514
+    ],
+    "ocr_text": "10-215100",
+    "n_boxes": 69,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.875,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.75,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.5,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00534.jpg",
+   "answer": "2021.04.30",
+   "size": [
+    801,
+    1068
+   ],
+   "pred": {
+    "llava_full": "2021.04.20",
+    "fixed_pipeline": "2021.04.30",
+    "ocr_only": "2021.04.30",
+    "qwen_full": "2021.04.30",
+    "llava_true_crop": "2021.04.30"
+   },
+   "sec": {
+    "llava_full": 5.058955907821655,
+    "fixed_pipeline": 7.7806235038757325,
+    "ocr_only": 4.2812,
+    "qwen_full": 1.2536873817443848,
+    "llava_true_crop": 4.496812105178833
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     272,
+     684,
+     426,
+     728
+    ],
+    "crop_box": [
+     118,
+     530,
+     580,
+     882
+    ],
+    "ocr_text": "2021.04.30",
+    "n_boxes": 8,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00546.jpg",
+   "answer": "21.11.19",
+   "size": [
+    756,
+    1008
+   ],
+   "pred": {
+    "llava_full": "21.11.20",
+    "fixed_pipeline": "20.11.19",
+    "ocr_only": "1062",
+    "qwen_full": "21.11.19",
+    "llava_true_crop": "21.11.19"
+   },
+   "sec": {
+    "llava_full": 4.7511796951293945,
+    "fixed_pipeline": 12.894360285568236,
+    "ocr_only": 9.5583,
+    "qwen_full": 1.2091944217681885,
+    "llava_true_crop": 4.830066442489624
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     260,
+     848,
+     429,
+     898
+    ],
+    "crop_box": [
+     91,
+     679,
+     598,
+     1008
+    ],
+    "ocr_text": "\"801062\"005390\"",
+    "n_boxes": 38,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.25,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.875,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00562.jpg",
+   "answer": "12/01/24",
+   "size": [
+    892,
+    1195
+   ],
+   "pred": {
+    "llava_full": "12/11/24",
+    "fixed_pipeline": "12/07/24",
+    "ocr_only": "12/01/24",
+    "qwen_full": "12/01/24",
+    "llava_true_crop": "12/01/24"
+   },
+   "sec": {
+    "llava_full": 3.7261621952056885,
+    "fixed_pipeline": 5.426669009399414,
+    "ocr_only": 4.0057,
+    "qwen_full": 2.3362393379211426,
+    "llava_true_crop": 1.4635584354400635
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     289,
+     740,
+     520,
+     785
+    ],
+    "crop_box": [
+     58,
+     509,
+     751,
+     1016
+    ],
+    "ocr_text": "12/01/24",
+    "n_boxes": 8,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00566.jpg",
+   "answer": "2021 09 13",
+   "size": [
+    1058,
+    1411
+   ],
+   "pred": {
+    "llava_full": "2021.08.04",
+    "fixed_pipeline": "2021.08.04",
+    "ocr_only": "",
+    "qwen_full": "2021 09 13",
+    "llava_true_crop": "2021 09 13"
+   },
+   "sec": {
+    "llava_full": 6.696019887924194,
+    "fixed_pipeline": 8.760029824066162,
+    "ocr_only": 4.0228,
+    "qwen_full": 1.838029146194458,
+    "llava_true_crop": 3.718892812728882
+   },
+   "pipeline": {
+    "source": "full",
+    "box": null,
+    "crop_box": null,
+    "ocr_text": "",
+    "n_boxes": 6,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00574.jpg",
+   "answer": "07/2022",
+   "size": [
+    1461,
+    1948
+   ],
+   "pred": {
+    "llava_full": "07 02 2022",
+    "fixed_pipeline": "07/2022",
+    "ocr_only": "07/2022",
+    "qwen_full": "07/2022",
+    "llava_true_crop": "07/2022"
+   },
+   "sec": {
+    "llava_full": 3.0341765880584717,
+    "fixed_pipeline": 7.484504175186157,
+    "ocr_only": 5.95,
+    "qwen_full": 3.3747377395629883,
+    "llava_true_crop": 1.3620760440826416
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     408,
+     921,
+     995,
+     1017
+    ],
+    "crop_box": [
+     0,
+     334,
+     1461,
+     1604
+    ],
+    "ocr_text": "BEST BY_07/20220068",
+    "n_boxes": 3,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5714285714285714,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00598.jpg",
+   "answer": "28 07 2021",
+   "size": [
+    1723,
+    1292
+   ],
+   "pred": {
+    "llava_full": "26 07 2021",
+    "fixed_pipeline": "2025.09.23",
+    "ocr_only": "060923",
+    "qwen_full": "28 07 2021",
+    "llava_true_crop": "28 07 2021"
+   },
+   "sec": {
+    "llava_full": 4.798413038253784,
+    "fixed_pipeline": 20.804505637359618,
+    "ocr_only": 16.9882,
+    "qwen_full": 1.925715684890747,
+    "llava_true_crop": 3.7906267642974854
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     551,
+     976,
+     668,
+     1023
+    ],
+    "crop_box": [
+     434,
+     859,
+     785,
+     1140
+    ],
+    "ocr_text": "060923",
+    "n_boxes": 51,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.8,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.8,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00617.jpg",
+   "answer": "04.05",
+   "size": [
+    1333,
+    1777
+   ],
+   "pred": {
+    "llava_full": "04.05",
+    "fixed_pipeline": "04.05",
+    "ocr_only": "230766",
+    "qwen_full": "04.05",
+    "llava_true_crop": "04.05"
+   },
+   "sec": {
+    "llava_full": 0.8171329498291016,
+    "fixed_pipeline": 7.933023345184326,
+    "ocr_only": 6.5847,
+    "qwen_full": 8.919085025787354,
+    "llava_true_crop": 1.2852742671966553
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     561,
+     1278,
+     865,
+     1332
+    ],
+    "crop_box": [
+     257,
+     974,
+     1169,
+     1636
+    ],
+    "ocr_text": "E90m5%230766%",
+    "n_boxes": 16,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.2,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00626.jpg",
+   "answer": "2022.12.22",
+   "size": [
+    1254,
+    1672
+   ],
+   "pred": {
+    "llava_full": "2022.12.28",
+    "fixed_pipeline": "2022.12.22",
+    "ocr_only": "2022.12.22",
+    "qwen_full": "2022.12.22",
+    "llava_true_crop": "2022.12.22"
+   },
+   "sec": {
+    "llava_full": 5.825500726699829,
+    "fixed_pipeline": 10.622564492416382,
+    "ocr_only": 6.0952,
+    "qwen_full": 2.1900746822357178,
+    "llava_true_crop": 3.440445899963379
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     428,
+     1019,
+     846,
+     1074
+    ],
+    "crop_box": [
+     10,
+     601,
+     1254,
+     1492
+    ],
+    "ocr_text": "2022.12.22/P",
+    "n_boxes": 6,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00627.jpg",
+   "answer": "2022/12/02",
+   "size": [
+    1505,
+    2007
+   ],
+   "pred": {
+    "llava_full": "2022.03.03",
+    "fixed_pipeline": "2022/12/22",
+    "ocr_only": "2022/12/02",
+    "qwen_full": "E 2022/12/02",
+    "llava_true_crop": "2022/12/02"
+   },
+   "sec": {
+    "llava_full": 3.0098884105682373,
+    "fixed_pipeline": 11.816822468948363,
+    "ocr_only": 6.1972,
+    "qwen_full": 2.298837900161743,
+    "llava_true_crop": 5.313825845718384
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     424,
+     1215,
+     950,
+     1299
+    ],
+    "crop_box": [
+     0,
+     689,
+     1476,
+     1825
+    ],
+    "ocr_text": "E2022/12/02 K1H907:16",
+    "n_boxes": 13,
+    "box_on_label": true
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.5,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.1,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "qwen_full": {
+     "exact": 0.0,
+     "digits": 1.0,
+     "cer": 0.2,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00634.jpg",
+   "answer": "OCT 2022",
+   "size": [
+    1497,
+    1996
+   ],
+   "pred": {
+    "llava_full": "OCT 2023",
+    "fixed_pipeline": "2025/09/14",
+    "ocr_only": "0477",
+    "qwen_full": "Oct 2022",
+    "llava_true_crop": "OCT 2022"
+   },
+   "sec": {
+    "llava_full": 2.7280778884887695,
+    "fixed_pipeline": 24.366399055862427,
+    "ocr_only": 18.9389,
+    "qwen_full": 1.8354699611663818,
+    "llava_true_crop": 2.26593279838562
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     85,
+     1559,
+     443,
+     1621
+    ],
+    "crop_box": [
+     0,
+     1201,
+     801,
+     1979
+    ],
+    "ocr_text": "00169 047798>",
+    "n_boxes": 120,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.125,
+     "same_date": 0.0
+    },
+    "fixed_pipeline": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.125,
+     "same_date": 0.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00641.jpg",
+   "answer": "03/2025",
+   "size": [
+    1924,
+    1443
+   ],
+   "pred": {
+    "llava_full": "03/2025",
+    "fixed_pipeline": "03/2025",
+    "ocr_only": "0888",
+    "qwen_full": "03/2025",
+    "llava_true_crop": "03/2025"
+   },
+   "sec": {
+    "llava_full": 2.803835868835449,
+    "fixed_pipeline": 7.146533352661133,
+    "ocr_only": 5.6718,
+    "qwen_full": 2.7912163734436035,
+    "llava_true_crop": 1.3774356842041016
+   },
+   "pipeline": {
+    "source": "crop",
+    "box": [
+     1365,
+     843,
+     1753,
+     904
+    ],
+    "crop_box": [
+     977,
+     455,
+     1924,
+     1292
+    ],
+    "ocr_text": "8809350 088834",
+    "n_boxes": 11,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 0.8571428571428571,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  },
+  {
+   "source": "test_00656.jpg",
+   "answer": "2021.12.26",
+   "size": [
+    1501,
+    2002
+   ],
+   "pred": {
+    "llava_full": "2021.12.26",
+    "fixed_pipeline": "2021.12.26",
+    "ocr_only": "",
+    "qwen_full": "2021.12.26",
+    "llava_true_crop": "2021.12.26"
+   },
+   "sec": {
+    "llava_full": 5.242604494094849,
+    "fixed_pipeline": 10.59039838218689,
+    "ocr_only": 5.0865,
+    "qwen_full": 1.980104923248291,
+    "llava_true_crop": 6.982330322265625
+   },
+   "pipeline": {
+    "source": "full",
+    "box": null,
+    "crop_box": null,
+    "ocr_text": "",
+    "n_boxes": 5,
+    "box_on_label": false
+   },
+   "score": {
+    "llava_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "fixed_pipeline": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "ocr_only": {
+     "exact": 0.0,
+     "digits": 0.0,
+     "cer": 1.0,
+     "same_date": 0.0
+    },
+    "qwen_full": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    },
+    "llava_true_crop": {
+     "exact": 1.0,
+     "digits": 1.0,
+     "cer": 0.0,
+     "same_date": 1.0
+    }
+   }
+  }
+ ]
+}

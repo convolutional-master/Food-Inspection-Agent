@@ -1,0 +1,306 @@
+{
+ "split": "dev",
+ "device": "cpu",
+ "flag_at": 0.01,
+ "settings": {
+  "food_prompt": "fruit. food.",
+  "spoil_prompt": "mold. rotten spot.",
+  "food_threshold": 0.3,
+  "spoil_threshold": 0.3,
+  "text_threshold": 0.25,
+  "max_box_share_of_food": 0.85,
+  "min_box_on_food": 0.5,
+  "max_spoil_boxes": 12,
+  "max_side": 1024
+ },
+ "overall": {
+  "fruit": {
+   "n": 2,
+   "iou": null,
+   "found": 1.0,
+   "false_alarm": 1.0
+  },
+  "goldendot": {
+   "n": 5,
+   "iou": 5.074596569572719e-05,
+   "found": 0.25,
+   "false_alarm": 1.0
+  },
+  "lemon": {
+   "n": 3,
+   "iou": 0.0,
+   "found": 0.5,
+   "false_alarm": 0.0
+  },
+  "all_with_masks": {
+   "n": 6,
+   "iou": 3.383064379715146e-05
+  },
+  "all": {
+   "n": 10,
+   "found": 0.42857142857142855,
+   "false_alarm": 0.6666666666666666,
+   "sec_per_photo": 31.687715029716493
+  }
+ },
+ "groups": {
+  "apple halves, day-step 00": {
+   "n": 1,
+   "n_spoiled": 0,
+   "n_clean": 1,
+   "iou": null,
+   "found": null,
+   "false_alarm": 1.0,
+   "share_error": 0.03610506488627917,
+   "food_iou": 0.9897847491289474,
+   "no_food_found": 0.0
+  },
+  "apple halves, day-step 05": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.00020298386278290876,
+   "found": 1.0,
+   "false_alarm": null,
+   "share_error": 0.03680236798706375,
+   "food_iou": 0.9867275752601111,
+   "no_food_found": 0.0
+  },
+  "apple halves, day-step 10": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.0,
+   "found": 0.0,
+   "false_alarm": null,
+   "share_error": 0.32495296094681353,
+   "food_iou": 0.988962637249017,
+   "no_food_found": 0.0
+  },
+  "apple halves, day-step 15": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.0,
+   "found": 0.0,
+   "false_alarm": null,
+   "share_error": 0.7457911406521837,
+   "food_iou": 0.988734948714137,
+   "no_food_found": 0.0
+  },
+  "apple halves, day-step 19": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.0,
+   "found": 0.0,
+   "false_alarm": null,
+   "share_error": 0.8813997576098006,
+   "food_iou": 0.9880683118904812,
+   "no_food_found": 0.0
+  },
+  "lemon, clean": {
+   "n": 1,
+   "n_spoiled": 0,
+   "n_clean": 1,
+   "iou": null,
+   "found": null,
+   "false_alarm": 0.0,
+   "share_error": null,
+   "food_iou": null,
+   "no_food_found": 0.0
+  },
+  "lemon, gangrene": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.0,
+   "found": 1.0,
+   "false_alarm": null,
+   "share_error": null,
+   "food_iou": null,
+   "no_food_found": 0.0
+  },
+  "lemon, mould": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": 0.0,
+   "found": 0.0,
+   "false_alarm": null,
+   "share_error": null,
+   "food_iou": null,
+   "no_food_found": 0.0
+  },
+  "whole fruit, fresh": {
+   "n": 1,
+   "n_spoiled": 0,
+   "n_clean": 1,
+   "iou": null,
+   "found": null,
+   "false_alarm": 1.0,
+   "share_error": null,
+   "food_iou": null,
+   "no_food_found": 0.0
+  },
+  "whole fruit, rotten": {
+   "n": 1,
+   "n_spoiled": 1,
+   "n_clean": 0,
+   "iou": null,
+   "found": 1.0,
+   "false_alarm": null,
+   "share_error": null,
+   "food_iou": null,
+   "no_food_found": 0.0
+  }
+ },
+ "rows": [
+  {
+   "kind": "goldendot",
+   "id": "20210807010048",
+   "group": "apple halves, day-step 00",
+   "truth_spoiled": false,
+   "food_found": true,
+   "pred_share": 0.03610506488627917,
+   "flagged": true,
+   "boxes_kept": 1,
+   "boxes_dropped": 1,
+   "seconds": 24.737693548202515,
+   "truth_px": 0,
+   "iou": 0.0,
+   "truth_share": 0.0,
+   "food_iou": 0.9897847491289474
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210809110048",
+   "group": "apple halves, day-step 05",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.046164269482123446,
+   "flagged": true,
+   "boxes_kept": 1,
+   "boxes_dropped": 2,
+   "seconds": 33.22154450416565,
+   "truth_px": 3357,
+   "iou": 0.00020298386278290876,
+   "truth_share": 0.009361901495059693,
+   "food_iou": 0.9867275752601111
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210812010048",
+   "group": "apple halves, day-step 10",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.0,
+   "flagged": false,
+   "boxes_kept": 0,
+   "boxes_dropped": 2,
+   "seconds": 30.425756454467773,
+   "truth_px": 113121,
+   "iou": 0.0,
+   "truth_share": 0.32495296094681353,
+   "food_iou": 0.988962637249017
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210814110048",
+   "group": "apple halves, day-step 15",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.0,
+   "flagged": false,
+   "boxes_kept": 0,
+   "boxes_dropped": 2,
+   "seconds": 32.514901876449585,
+   "truth_px": 250776,
+   "iou": 0.0,
+   "truth_share": 0.7457911406521837,
+   "food_iou": 0.988734948714137
+  },
+  {
+   "kind": "goldendot",
+   "id": "20210816110048",
+   "group": "apple halves, day-step 19",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.0,
+   "flagged": false,
+   "boxes_kept": 0,
+   "boxes_dropped": 2,
+   "seconds": 32.1194109916687,
+   "truth_px": 288721,
+   "iou": 0.0,
+   "truth_share": 0.8813997576098006,
+   "food_iou": 0.9880683118904812
+  },
+  {
+   "kind": "lemon",
+   "id": 5763,
+   "group": "lemon, mould",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.0,
+   "flagged": false,
+   "boxes_kept": 0,
+   "boxes_dropped": 2,
+   "seconds": 32.662285566329956,
+   "truth_px": 123227,
+   "iou": 0.0
+  },
+  {
+   "kind": "lemon",
+   "id": 1919,
+   "group": "lemon, gangrene",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.01946450999807282,
+   "flagged": true,
+   "boxes_kept": 1,
+   "boxes_dropped": 1,
+   "seconds": 27.71241021156311,
+   "truth_px": 2877,
+   "iou": 0.0
+  },
+  {
+   "kind": "lemon",
+   "id": 976,
+   "group": "lemon, clean",
+   "truth_spoiled": false,
+   "food_found": true,
+   "pred_share": 0.0,
+   "flagged": false,
+   "boxes_kept": 0,
+   "boxes_dropped": 1,
+   "seconds": 30.28882908821106,
+   "truth_px": 0,
+   "iou": 1.0
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Fresh/msg5170347760-65729.jpg",
+   "group": "whole fruit, fresh",
+   "truth_spoiled": false,
+   "food_found": true,
+   "pred_share": 0.010731317544844467,
+   "flagged": true,
+   "boxes_kept": 2,
+   "boxes_dropped": 2,
+   "seconds": 36.780954122543335
+  },
+  {
+   "kind": "fruit",
+   "id": "fruitvision/Fruits Original/Apple/Rotten/msg5170347760-71193.jpg",
+   "group": "whole fruit, rotten",
+   "truth_spoiled": true,
+   "food_found": true,
+   "pred_share": 0.2660082477739529,
+   "flagged": true,
+   "boxes_kept": 1,
+   "boxes_dropped": 2,
+   "seconds": 36.41336393356323
+  }
+ ]
+}
