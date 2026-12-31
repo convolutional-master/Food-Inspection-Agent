@@ -34,7 +34,7 @@ from fastapi.staticfiles import StaticFiles
 from PIL import Image, ImageOps
 
 from food_agent import config, store
-from food_agent.samples import demo_cases, test_cases
+from food_agent.samples import demo_cases, expected_on, test_cases
 from food_agent.verdict import LIMITS
 
 WEB = config.PROJECT_ROOT / "web"
@@ -132,6 +132,7 @@ def status():
     waiting = sum(1 for j in JOBS.values() if j["status"] in ("queued", "running"))
     return {"status": STATE["status"], "error": STATE["error"], "loaded_seconds": STATE["loaded_seconds"],
             "queue": waiting, "spoilage_device": SPOILAGE_DEVICE, "limits": LIMITS,
+            "today": date.today().isoformat(),
             "models": {"planner": config.QWEN_TAG, "reader": "LLaVA-1.5-7B + expiry-date adapter v2",
                        "text": "PP-OCRv5", "spoilage": "Grounding DINO + SAM"}}
 
@@ -139,12 +140,22 @@ def status():
 @app.post("/api/inspect")
 async def inspect(label: UploadFile | None = File(None), food: UploadFile | None = File(None),
                   sample: str = Form(""), compare_with: str = Form(""), check_spoilage: str = Form("true")):
-    """Queue an inspection. Give photos, or the id of a sample case."""
+    """Queue an inspection. Give photos, or the id of a sample case.
+
+    The printed date is compared with today's date. ``compare_with`` is for test scripts only:
+    it backdates the comparison, and the saved record is marked as a test run.
+    """
     if STATE["status"] == "error":
         raise HTTPException(503, f"The models did not load: {STATE['error']}")
     if STATE["status"] == "view-only":
         raise HTTPException(503, "The app was started in view-only mode, so it cannot inspect. "
                                  "Restart it without FOOD_AGENT_VIEW_ONLY.")
+    real_today = date.today()
+    try:
+        today = date.fromisoformat(compare_with) if compare_with else real_today
+    except ValueError:
+        raise HTTPException(400, "compare_with must be a date like 2026-12-30.")
+    backdated = today != real_today
     meta: dict = {}
     if sample:
         case = next((c for c in test_cases() if c["id"] == sample), None)
@@ -152,20 +163,18 @@ async def inspect(label: UploadFile | None = File(None), food: UploadFile | None
             raise HTTPException(404, "No such sample.")
         label_img = _open(Path(case["label_path"]).read_bytes())
         food_img = _open(Path(case["food_path"]).read_bytes()) if case["food_path"] else None
-        compare_with = compare_with or case["compare_with"]
-        meta = {"sample": case["id"], "title": case["title"], "label_answer": case["label_answer"],
+        meta = {"sample": case["id"], "title": case["title"] if backdated else case["page_title"],
+                "label_answer": case["label_answer"],
                 "food_kind": case["food_kind"], "food_truth_spoiled": case["food_truth_spoiled"],
-                "expected_verdict": case["expected_verdict"] if compare_with == case["compare_with"] else None}
+                "expected_verdict": expected_on(case, today)}
     else:
         label_img, food_img = await _read_upload(label), await _read_upload(food)
         meta = {"label_name": label.filename if label and label.filename else None,
                 "food_name": food.filename if food and food.filename else None}
     if label_img is None and food_img is None:
         raise HTTPException(400, "Upload at least one photo.")
-    try:
-        today = date.fromisoformat(compare_with) if compare_with else date.today()
-    except ValueError:
-        raise HTTPException(400, "compare_with must be a date like 2026-12-30.")
+    meta["run_on"] = real_today.isoformat()
+    meta["test_date"] = backdated
 
     job_id = uuid.uuid4().hex[:12]
     JOBS[job_id] = {"status": "queued", "stage": "Waiting for the models" if STATE["status"] != "ready"
@@ -211,8 +220,9 @@ def delete_inspection(inspection_id: str):
 
 @app.get("/api/samples")
 def samples():
-    return [{"id": c["id"], "title": c["title"], "label_answer": c["label_answer"], "food_kind": c["food_kind"],
-             "compare_with": c["compare_with"], "expected_verdict": c["expected_verdict"],
+    today = date.today()
+    return [{"id": c["id"], "title": c["page_title"], "label_answer": c["label_answer"], "food_kind": c["food_kind"],
+             "compare_with": today.isoformat(), "expected_verdict": expected_on(c, today),
              "label_url": f"/api/samples/{c['id']}/label", "food_url": f"/api/samples/{c['id']}/food"
              if c["food_path"] else None} for c in demo_cases()]
 
@@ -274,6 +284,7 @@ def results():
     if e2e:
         out["end_to_end"] = {"summary": e2e["summary"], "cases": e2e["cases"]}
     out["challenger"] = _json("challenger_report.json")
+    out["today_check"] = _json("today_check.json")
     return out
 
 

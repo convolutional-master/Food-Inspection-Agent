@@ -1,5 +1,5 @@
 import unittest
-from datetime import date
+from datetime import date, timedelta
 
 from food_agent.dates import parse_printed_date
 from food_agent.verdict import EXPIRED, IN_DATE, LIMITS, REVIEW, SpoilageFinding, decide
@@ -145,6 +145,41 @@ class SecondLook(unittest.TestCase):
 
     def test_no_answer_changes_nothing(self):
         self.assertEqual(run("2027.08.03", SpoilageFinding(checked=True, opinion=None)).verdict, IN_DATE)
+
+
+class AgainstTheRealToday(unittest.TestCase):
+    """The page never sends a compare date, so the rule is checked against the real today."""
+
+    def setUp(self):
+        self.today = date.today()
+
+    def verdict(self, offset_days, fmt="%Y.%m.%d", spoilage=CLEAN):
+        day = self.today + timedelta(days=offset_days)
+        return decide(parse_printed_date(day.strftime(fmt), self.today), None, spoilage).verdict
+
+    def test_a_date_before_today_is_never_in_date(self):
+        for offset in (-1, -2, -7, -30, -365, -2000):
+            for fmt in ("%Y.%m.%d", "%Y-%m-%d", "%d %b %Y", "%d/%m/%Y", "%d.%m.%y", "%m/%Y"):
+                for spoilage in (None, CLEAN, MOULDY):
+                    day = self.today + timedelta(days=offset)
+                    if fmt == "%m/%Y" and (day.year, day.month) == (self.today.year, self.today.month):
+                        continue          # a month-only date runs to the end of that month
+                    with self.subTest(offset=offset, fmt=fmt):
+                        self.assertNotEqual(self.verdict(offset, fmt, spoilage), IN_DATE)
+
+    def test_today_and_later_are_in_date(self):
+        for offset in (0, 1, 30, 400):
+            for fmt in ("%Y.%m.%d", "%Y-%m-%d", "%d %b %Y"):
+                with self.subTest(offset=offset, fmt=fmt):
+                    self.assertEqual(self.verdict(offset, fmt), IN_DATE)
+
+    def test_yesterday_is_expired(self):
+        self.assertEqual(self.verdict(-1), EXPIRED)
+
+    def test_no_compare_date_means_today(self):
+        old = parse_printed_date("05/2022", self.today)
+        self.assertEqual(decide(old, None, CLEAN).verdict, EXPIRED)
+        self.assertEqual(decide(old, self.today, CLEAN).verdict, EXPIRED)
 
 
 if __name__ == "__main__":

@@ -55,8 +55,9 @@ def run_case(base: str, case: dict, upload: bool) -> dict:
         resp = requests.post(f"{base}/api/inspect", files=files, data={"compare_with": case["compare_with"]},
                              timeout=60)
     else:
-        # A multipart form with no files, which is what the page sends for "try a sample".
-        resp = requests.post(f"{base}/api/inspect", files={"sample": (None, case["id"])}, timeout=60)
+        # By sample id. The compare date is always sent: without it the app uses today's date.
+        resp = requests.post(f"{base}/api/inspect", files={"sample": (None, case["id"]),
+                                                           "compare_with": (None, case["compare_with"])}, timeout=60)
     resp.raise_for_status()
     job = resp.json()["job"]
     while True:

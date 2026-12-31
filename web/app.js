@@ -66,6 +66,7 @@ async function pollStatus() {
       : s.status === "view-only" ? "View only" : "Models failed to load";
     box.title = s.error || `Planner ${s.models.planner}; spoilage on ${s.spoilage_device}`;
     $("#limits").textContent = s.limits;
+    if (s.today) $("#today").textContent = s.today;
   } catch (e) {
     ready = false;
     box.className = "status error";
@@ -162,7 +163,6 @@ $("#form").addEventListener("submit", e => {
   const body = new FormData();
   if (files.label) body.append("label", files.label);
   if (files.food) body.append("food", files.food);
-  body.append("compare_with", $("#compare").value);
   body.append("check_spoilage", $("#spoilage").checked);
   runInspection(body, $("#spoilage").checked);
 });
@@ -171,7 +171,7 @@ async function loadSamples() {
   try {
     const list = await api("/api/samples");
     $("#samples").replaceChildren(...list.map(s => h("button", {
-      type: "button", class: "sample", title: `Printed date ${s.label_answer}, compared with ${s.compare_with}`,
+      type: "button", class: "sample", title: `Printed date ${s.label_answer}, checked against today`,
       onclick: () => {
         const body = new FormData();
         body.append("sample", s.id);
@@ -233,9 +233,16 @@ function shot(url, originalUrl, caption, keys) {
       toggle));
 }
 
+// A run whose compare date is not the day it was made: only test scripts can do that.
+function ranOn(r) { return (r.meta && r.meta.run_on) || (r.created || "").slice(0, 10); }
+function isTestDate(r) { return !!r.compared_with && !!ranOn(r) && r.compared_with !== ranOn(r); }
+
 function renderReport(r) {
   const root = h("div", {});
   const expected = r.meta && r.meta.expected_verdict;
+  if (isTestDate(r)) root.append(h("div", { class: "test-banner" },
+    h("b", {}, "Test run with a set date. "),
+    `The printed date was compared with ${r.compared_with}, not with ${ranOn(r)}, the day it was run. The verdict below holds for that set date only.`));
   root.append(h("div", { class: "verdict-row" }, stamp(r.verdict),
     h("div", { class: "summary" },
       // The stamp already states the verdict, so the lead the code put in front is not repeated.
@@ -252,7 +259,7 @@ function renderReport(r) {
   root.append(h("div", { class: "facts" },
     h("div", { class: "fact" }, h("span", {}, "Date as read"), h("b", {}, r.date_read || "none")),
     h("div", { class: "fact" }, h("span", {}, "Means"), h("b", {}, (r.date_readings && r.date_readings.length) ? r.date_readings.join(" or ") : "unclear")),
-    h("div", { class: "fact" }, h("span", {}, "Compared with"), h("b", {}, r.compared_with)),
+    h("div", { class: `fact${isTestDate(r) ? " warn" : ""}` }, h("span", {}, isTestDate(r) ? "Compared with (set date)" : "Compared with (day of the check)"), h("b", {}, r.compared_with)),
     h("div", { class: "fact" }, h("span", {}, "Reading confirmed"), h("b", {}, r.date_confident ? "yes" : "no")),
     h("div", { class: "fact" }, h("span", {}, "Visible spoilage"), h("b", {}, looked ? (r.spoilage_seen ? "seen" : "none seen") : "not checked")),
     r.spoilage_seen ? h("div", { class: "fact" }, h("span", {}, "Outlined share of food"), h("b", {}, !share ? "none outlined" : share >= 0.6 ? "unclear" : pct(share))) : null));
@@ -294,7 +301,7 @@ document.addEventListener("keydown", e => { if (e.key === "Escape") $("#lightbox
 /* ------------------------------------------------------------------ history */
 let historyFilter = "all";
 async function refreshHistoryCount() {
-  try { const list = await api("/api/inspections"); $("#history-count").textContent = list.length || ""; return list; }
+  try { const list = await api("/api/inspections"); $("#history-count").textContent = list.filter(r => !isTestDate(r)).length || ""; return list; }
   catch (e) { return []; }
 }
 
@@ -302,14 +309,21 @@ async function loadHistory() {
   const list = await refreshHistoryCount();
   const grid = $("#history"), detail = $("#history-detail");
   detail.hidden = true; grid.hidden = false; $("#history-filters").hidden = false;
-  const kinds = ["all", "in date", "expired", "needs human review"];
+  // Runs made with a set date are test runs. They are kept apart so that a verdict in the main
+  // list always means "against the day it was checked".
+  const real = list.filter(r => !isTestDate(r)), tests = list.filter(isTestDate);
+  const kinds = ["all", "in date", "expired", "needs human review", ...(tests.length ? ["test runs"] : [])];
+  if (!kinds.includes(historyFilter)) historyFilter = "all";
+  const label = k => k === "all" ? `All (${real.length})` : k === "test runs" ? `Test runs with a set date (${tests.length})`
+    : `${k[0].toUpperCase()}${k.slice(1)} (${real.filter(r => r.verdict === k).length})`;
   $("#history-filters").replaceChildren(...kinds.map(k => h("button", {
     type: "button", class: `chip${historyFilter === k ? " on" : ""}`,
     onclick: () => { historyFilter = k; loadHistory(); },
-  }, k === "all" ? `All (${list.length})` : `${k[0].toUpperCase()}${k.slice(1)} (${list.filter(r => r.verdict === k).length})`)));
-  const shown = list.filter(r => historyFilter === "all" || r.verdict === historyFilter);
+  }, label(k))));
+  const shown = historyFilter === "test runs" ? tests : real.filter(r => historyFilter === "all" || r.verdict === historyFilter);
   if (!shown.length) {
-    grid.replaceChildren(h("p", { class: "lede" }, list.length ? "Nothing with that verdict yet." : "No inspections yet. Run one from the Inspect tab."));
+    grid.replaceChildren(h("p", { class: "lede" }, real.length ? "Nothing with that verdict yet."
+      : tests.length ? "No inspections against today's date yet. Run one from the Inspect tab." : "No inspections yet. Run one from the Inspect tab."));
     return;
   }
   grid.replaceChildren(...shown.map(r => {
@@ -319,6 +333,7 @@ async function loadHistory() {
       h("img", { src: thumb, alt: "", loading: "lazy" }),
       h("span", { class: "row" }, stamp(r.verdict, true), h("span", { class: "when" }, when(r.created))),
       h("span", { class: "title" }, title),
+      isTestDate(r) ? h("span", { class: "testpill" }, `set date ${r.compared_with}`) : null,
       h("span", { class: "row" }, h("span", { class: "mono" }, r.date_read || "no date"),
         h("span", { class: "when" }, r.spoilage_seen ? "spoilage seen" : (r.spoilage_checked || r.second_look_says_spoiled === false) ? "no spoilage seen" : "")));
   }));
@@ -370,18 +385,39 @@ async function loadResults() {
   try { d = await api("/api/results"); } catch (e) { box.replaceChildren(h("p", { class: "err" }, e.message)); return; }
   const out = [];
 
+  if (d.today_check) {
+    const t = d.today_check, bad = t.real.wrongly_in_date + t.generated.wrongly_in_date;
+    const days = n => n === 0 ? "today" : `${Math.abs(n)} day${Math.abs(n) === 1 ? "" : "s"} ${n < 0 ? "ago" : "ahead"}`;
+    out.push(h("div", { class: "card block" },
+      h("h3", {}, "Against today's date"),
+      h("p", { class: "note" }, `Run on ${t.today} through this app with no compare date sent, exactly as the page does. A printed date before that day must never come back "in date".`),
+      h("div", { class: "tiles" },
+        h("div", { class: `tile ${bad === 0 ? "good" : "warn"}` }, h("b", {}, String(bad)), h("span", {}, `past dates wrongly called "in date" (of ${t.real.n + t.generated.n} checks)`)),
+        h("div", { class: `tile ${t.real.as_expected === t.real.n ? "good" : "warn"}` }, h("b", {}, `${t.real.as_expected} / ${t.real.n}`), h("span", {}, "real label photos (all dates in the past) with the expected verdict")),
+        h("div", { class: `tile ${t.generated.as_expected === t.generated.n ? "good" : "warn"}` }, h("b", {}, `${t.generated.as_expected} / ${t.generated.n}`), h("span", {}, "drawn labels dated around today with the expected verdict"))),
+      h("h3", { style: "font-size:.95rem;margin:16px 0 6px" }, "Drawn labels dated around today"),
+      h("p", { class: "small-note" }, "No real photo carries a future date, so these are drawn pictures of a label. The verdict must flip exactly at today."),
+      table([["Printed date is"], ["Printed"], ["Read"], ["Expected"], ["Got"], [""]],
+        t.generated.rows.map(r => [days(r.offset_days), r.printed, r.date_read || "none", r.expected, r.verdict || "error",
+          h("span", { class: `pill ${r.verdict === r.expected ? "ok" : "no"}` }, r.verdict === r.expected ? "as expected" : "differs")])),
+      h("details", {}, h("summary", {}, `The ${t.real.n} real label photos`),
+        table([["Photo"], ["Printed"], ["Read"], ["Expected"], ["Got"], [""]],
+          t.real.rows.map(r => [r.source, r.printed, r.date_read || "none", r.expected, r.verdict || "error",
+            h("span", { class: `pill ${r.verdict === r.expected ? "ok" : "no"}` }, r.verdict === r.expected ? "as expected" : "differs")])))));
+  }
+
   if (d.end_to_end) {
     const s = d.end_to_end.summary;
     out.push(h("div", { class: "card block" },
-      h("h3", {}, "End to end, on real photos"),
-      h("p", { class: "note" }, `${s.n} cases run through this app: a real label photo, a real food photo, and a compare date. The expected verdict comes from the true printed date and the true condition of the food.`),
+      h("h3", {}, "Every verdict rule, on real photos with set dates"),
+      h("p", { class: "note" }, `${s.n} test cases run through this app: a real label photo and a real food photo. Real photos only carry past dates, so each case sets its own compare date (shown in the table) to cover both sides of every rule. The page itself never does this: it always compares with today. The expected verdict comes from the true printed date and the true condition of the food.`),
       h("div", { class: "tiles" },
         h("div", { class: `tile ${s.verdict_correct === s.n ? "good" : "warn"}` }, h("b", {}, `${s.verdict_correct} / ${s.n}`), h("span", {}, "verdicts as expected")),
         h("div", { class: "tile" }, h("b", {}, `${s.date_correct} / ${s.n}`), h("span", {}, "dates read correctly")),
         h("div", { class: "tile" }, h("b", {}, `${s.spoilage_correct} / ${s.spoilage_n}`), h("span", {}, "food photos judged correctly")),
         h("div", { class: "tile" }, h("b", {}, `${s.mean_seconds.toFixed(0)} s`), h("span", {}, "average per case"))),
-      table([["Case"], ["Printed"], ["Read"], ["Food photo"], ["Spoilage seen"], ["Expected"], ["Got"], [""]],
-        d.end_to_end.cases.map(c => [c.title, c.label_answer, c.date_read || "none", c.food_kind || "none",
+      table([["Case"], ["Printed"], ["Read"], ["Set compare date"], ["Food photo"], ["Spoilage seen"], ["Expected"], ["Got"], [""]],
+        d.end_to_end.cases.map(c => [c.title, c.label_answer, c.date_read || "none", c.compare_with || "", c.food_kind || "none",
           c.spoilage_seen === true ? "yes" : c.spoilage_seen === false ? "no" : "-", c.expected_verdict, c.verdict,
           h("span", { class: `pill ${c.ok ? "ok" : "no"}` }, c.ok ? "as expected" : "differs")]))));
   }
@@ -513,7 +549,6 @@ async function loadFailures() {
 /* ------------------------------------------------------------------ start */
 wireDrop("label");
 wireDrop("food");
-$("#compare").value = new Date().toLocaleDateString("en-CA");
 showTab();
 pollStatus();
 loadSamples();

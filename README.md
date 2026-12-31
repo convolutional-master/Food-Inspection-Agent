@@ -54,11 +54,12 @@ It needs:
 
 ### The page
 
-- **Inspect**: drop a label photo and, if you have one, a photo of the food itself. Pick the
-  date to compare with (today by default). Or click one of the real sample photos. You get the
-  verdict, the reasons, the marked-up photos, and every step the date agent took.
+- **Inspect**: drop a label photo and, if you have one, a photo of the food itself. Or click
+  one of the real sample photos. The printed date is always compared with **today's date**. You
+  get the verdict, the reasons, the marked-up photos, and every step the date agent took.
 - **History**: every inspection is saved in `results/inspections/<id>/` with the photos as
   uploaded, the marked-up photos and `report.json`. Filter by verdict, open one, delete one.
+  Test runs made with a set date are kept under their own filter and carry a warning.
 - **Measured results**: the numbers below, read live from `results/`.
 - **Failure cases**: the test photos it got wrong, and spoilage outlines against the truth.
 
@@ -92,6 +93,11 @@ outline the food and the suspect areas, which are drawn on the photo when the an
 3. A date that is missing, unconfirmed, without a year, or ambiguous between day-first and
    month-first with the two readings on different sides of today, is **needs human review**.
 4. Otherwise **in date**.
+
+**The compare date is today.** A printed date before today is never "in date". The page has no
+way to choose another date. Test scripts can send `compare_with` to the API to cover both sides
+of a rule with real photos, which only carry past dates; those runs are saved as test runs,
+show a warning on the report, and stay out of the main History list.
 
 Code writes the first words of the summary (the verdict). The planner adds two sentences of
 explanation from the facts. Its text is dropped if it contradicts the verdict or claims the
@@ -208,11 +214,48 @@ Where the look is weak: it finds only 46% of apples with first mould spots and 2
 with gangrene. Overall one spoiled item in five is not flagged, so this is an aid for a person,
 not a replacement.
 
-### End to end
+### Against today's date
 
-20 cases through the running app over its HTTP API: a real label photo, a real food photo and a
-compare date, half sent as file uploads and half through the page's sample route. The expected
-verdict comes from the true printed date and the true condition of the food.
+`scripts/10_today_check.py`, run on 2026-12-31 through the app with no compare date sent,
+exactly as the page does. A printed date before today must never come back "in date".
+
+| Check | Result |
+|---|---|
+| Past dates wrongly called "in date" | **0 of 40** |
+| Real label photos (30, all dated before today) | 30 of 30 "expired" |
+| Drawn labels dated around today (10) | 7 of 10 with the expected verdict; the other 3 went to a person |
+| Compared with today | 40 of 40 |
+
+No real photo carries a future date, so the second part uses drawn pictures of a label
+(saved in `results/today_check/`). The verdict flips exactly at today:
+
+| Printed date is | Printed | Got |
+|---|---|---|
+| 400 days ago | `2025.11.26` | expired |
+| 30 days ago | `2026-12-01` | expired |
+| 1 day ago | `2026.12.30` | expired |
+| today | `2026.12.31` | in date |
+| 1 day ahead | `2027.01.01`, `2027-01-01` | in date |
+| 200 days ahead | `2027.07.19` | in date |
+| 1 day ago, today, 30 days ahead, with a month name | `30 DEC 2026`, `31 DEC 2026`, `30 JAN 2027` | needs human review |
+
+The three month-name labels were read correctly but not confirmed. The text finder split
+`30 DEC 2026` into three boxes, the agent zoomed on `30` alone, and the specialist reader could
+not read the whole date from that crop. An unconfirmed reading goes to a person, so this errs
+on the safe side. It is a weakness for widely spaced dates and it is not fixed.
+
+**What was wrong before.** Until 2026-12-31 the page had a compare-date box, and each sample
+photo carried its own old test date. Clicking the sample with the label `05/2022` compared it
+with 2022-05-11 and reported "in date". The verdict code was right; the page fed it the wrong
+day. The box is gone, samples are checked against today, and 4 unit tests now check the rule
+against the real today.
+
+### Every verdict rule, on real photos with set dates
+
+20 test cases through the running app over its HTTP API: a real label photo and a real food
+photo, half sent as file uploads and half by sample id. Real photos only carry past dates, so
+each case sets its own compare date to cover both sides of every rule. The expected verdict
+comes from the true printed date and the true condition of the food.
 
 | | |
 |---|---|
@@ -220,15 +263,15 @@ verdict comes from the true printed date and the true condition of the food.
 | Dates read correctly | 19 of 20 (the miss is the no-year label; its verdict was still right) |
 | Food photos judged correctly | 13 of 18 |
 | Saved to disk with photos and report | 20 of 20 |
-| Time per case | 37 s on average, with the GPU shared with other jobs |
+| Time per case | 38 s on average, with the GPU shared with other jobs |
 
 The four wrong verdicts all come from the spoilage look: an apple with first mould spots and a
 mouldy lemon were passed as "in date", and two clean lemons were sent to a person.
 
 A browser test (`scripts/ui_test.py`) drives the page itself in headless Chrome: it attaches two
 photos through the file inputs, clicks Inspect, waits for the verdict, opens the saved copy from
-History, and checks that no JavaScript error was logged. 16 of 16 checks pass. There are also
-73 unit tests.
+History, and checks that the page compares with today and that no JavaScript error was logged.
+20 of 20 checks pass. There are also 77 unit tests.
 
 ### Speed and memory
 
@@ -304,6 +347,8 @@ These are judgment calls. Say if you want any of them changed.
 6. **Hand-drawn masks were replaced by two public sets that already have masks.** No bread data.
 7. **The web page is FastAPI plus plain HTML, CSS and JavaScript**, not Streamlit, so it can
    queue jobs, save every inspection and be driven by tests.
+8. **The page always compares with today.** Only test scripts can set another date, and those
+   runs are marked as test runs.
 
 ## Next: the fine-tuning question
 
@@ -367,6 +412,7 @@ scripts\08_spoilage_combined.py --split test
 scripts\09_challenger.py --part ...     the InternVL3.5 check
 scripts\07_end_to_end_test.py           20 real cases through the running app (start it first)
 scripts\ui_test.py                      drives the page in headless Chrome (start the app first)
+scripts\10_today_check.py               real and drawn labels against today's date (start the app first)
 scripts\screenshots.py                  pictures of the running page
 python -m unittest discover -s tests -t .
 ```

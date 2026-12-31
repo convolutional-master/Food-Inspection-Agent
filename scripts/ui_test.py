@@ -15,6 +15,7 @@ from __future__ import annotations
 import argparse
 import asyncio
 import base64
+from datetime import date
 import json
 import subprocess
 import sys
@@ -28,7 +29,7 @@ import websockets
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from food_agent.samples import test_cases  # noqa: E402
+from food_agent.samples import expected_on, test_cases  # noqa: E402
 
 CHROME = [Path(r"C:\Program Files\Google\Chrome\Application\chrome.exe"),
           Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")]
@@ -108,8 +109,11 @@ async def run(base: str, port: int) -> int:
         # ---- upload through the page's own file inputs -----------------------------------
         await page.set_file("#drop-label input", case["label_path"])
         await page.set_file("#drop-food input", case["food_path"])
-        await page.js(f"(() => {{ const c = document.querySelector('#compare'); c.value = '{case['compare_with']}'; "
-                      "c.dispatchEvent(new Event('change', {bubbles: true})); return true; })()")
+        today = date.today()
+        expected = expected_on(case, today)
+        check("the page has no box for another compare date", await page.js("!document.querySelector('#compare')"))
+        check("the page says it checks against today",
+              await page.js("document.querySelector('#today').textContent") == today.isoformat(), today.isoformat())
         check("both photos show a preview",
               await page.js("document.querySelectorAll('.drop.has img:not([hidden])').length === 2"))
         check("Inspect is enabled", await page.js("!document.querySelector('#go').disabled"))
@@ -124,8 +128,12 @@ async def run(base: str, port: int) -> int:
             "const e = document.querySelector('#report:not([hidden]) .err'); "
             "return s ? s.textContent : e ? 'ERROR: ' + e.textContent : ''; })()", 400, "the verdict")
         check("a verdict appeared", not verdict.startswith("ERROR"), verdict)
-        check("the verdict is the expected one", verdict == case["expected_verdict"],
-              f"got {verdict!r}, expected {case['expected_verdict']!r}")
+        check("the verdict is the expected one against today", verdict == expected,
+              f"got {verdict!r}, expected {expected!r} (label {case['label_answer']}, today {today})")
+        check("the report says it compared with today",
+              await page.js("[...document.querySelectorAll('#report .fact')].some(f => "
+                            f"f.textContent.includes('day of the check') && f.textContent.includes('{today.isoformat()}'))"))
+        check("no test-run banner on a normal inspection", await page.js("!document.querySelector('#report .test-banner')"))
         check("the reasons are listed", await page.js("document.querySelectorAll('#report .why li').length >= 2"))
         check("two marked-up photos are shown",
               await page.js("[...document.querySelectorAll('#report .shot img')].filter(i => i.naturalWidth > 0).length === 2"))

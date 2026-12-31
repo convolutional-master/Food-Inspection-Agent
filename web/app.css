@@ -237,3 +237,11 @@ td.num, th.num { text-align: right; font-family: var(--mono); }
   .primary { margin-left: 0; width: 100%; }
   .stamp { font-size: 1.2rem; }
 }
+
+/* ---- the date is always checked against today; set-date test runs are marked ---- */
+.today-line { flex: 1 1 100%; margin: 0; color: var(--muted); font-size: .88rem; }
+.today-line b { font: 600 .92rem var(--mono); color: var(--ink); }
+.test-banner { border: 1px solid var(--amber); background: var(--amber-soft); color: var(--ink); border-radius: 10px; padding: 10px 14px; margin: 0 0 16px; font-size: .92rem; }
+.test-banner b { color: var(--amber); }
+.fact.warn { border-color: var(--amber); background: var(--amber-soft); }
+.testpill { align-self: flex-start; border: 1px solid var(--amber); background: var(--amber-soft); color: var(--amber); border-radius: 999px; padding: 1px 9px; font-size: .72rem; font-weight: 600; }

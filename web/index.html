@@ -60,9 +60,8 @@
           </label>
         </div>
         <div class="controls">
-          <label class="field">Compare the date with
-            <input type="date" name="compare_with" id="compare">
-          </label>
+          <p class="today-line">The printed date is checked against today, <b id="today">today's date</b>.
+            A date before today is never "in date".</p>
           <label class="check"><input type="checkbox" id="spoilage" checked> Check for visible spoilage</label>
           <button class="primary" id="go" type="submit" disabled>Inspect</button>
         </div>
@@ -70,7 +69,7 @@
 
         <div class="samples-head">
           <h3>Or try a real photo</h3>
-          <span>From the test data. Each sets its own compare date.</span>
+          <span>From the test data. Checked against today, like any upload.</span>
         </div>
         <div class="samples" id="samples"></div>
       </form>

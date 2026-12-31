@@ -63,6 +63,9 @@ def _case(case_id: str, title: str, label, food_kind: str | None, food_index: in
     expected = decide(parse_printed_date(photo["answer"], today), today, finding)
     return {
         "id": case_id, "title": title,
+        # What the page shows. The page checks against today, so the name says what is in the
+        # photos and not what the verdict should be.
+        "page_title": f"Label {photo['answer']}, {food_kind or 'no food photo'}",
         "label_path": str(photo["full"]["image"]), "label_source": photo["source"],
         "label_answer": photo["answer"],
         "food_path": str(item_path(item)) if item else None, "food_kind": food_kind,
@@ -103,6 +106,14 @@ def test_cases() -> list[dict]:
         plan.append((noyear[0], "fresh fruit", 5, 0, "Printed date has no year"))
     return [_case(f"case{n:02d}", title, label, kind, idx, days)
             for n, (label, kind, idx, days, title) in enumerate(plan, 1)]
+
+
+def expected_on(case: dict, today: date) -> str:
+    """The verdict a case should get when compared with ``today``, from the true label and food."""
+    spoiled = bool(case["food_truth_spoiled"])
+    finding = SpoilageFinding(checked=case["food_path"] is not None, spoiled_fraction=1.0 if spoiled else 0.0,
+                              regions=1 if spoiled else 0)
+    return decide(parse_printed_date(case["label_answer"], today), today, finding).verdict
 
 
 def demo_cases() -> list[dict]:
